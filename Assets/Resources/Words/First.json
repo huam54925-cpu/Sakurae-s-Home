@@ -1,0 +1,976 @@
+{
+  "version": "0.1.0",
+  "model": "gpt-oss-20b-abliterated:Q4_K_M",
+  "language": "zh-CN",
+  "format": "pink.scene-choices.v1",
+  "scenes": [
+    {
+      "id": "xf01",
+      "title": "窗上的两位选手",
+      "category": "日常",
+      "place": "阳光房",
+      "season": "夏",
+      "state": "听雨",
+      "style": "俏皮",
+      "lines": [
+        "快看，窗上这两滴雨，谁先跑到窗框呀？"
+      ],
+      "choices": [
+        {
+          "id": "xf01_a",
+          "label": "押左边",
+          "lines": [
+            "哎，左边那滴拐弯了！谁把终点挪过去的？"
+          ]
+        },
+        {
+          "id": "xf01_b",
+          "label": "右边穿了跑鞋",
+          "lines": [
+            "怪不得跑这么快。可它哪来的脚呀？"
+          ]
+        },
+        {
+          "id": "xf01_c",
+          "label": "等它们合流",
+          "lines": [
+            "那冠军就有两个名字了。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf02",
+      "title": "抱枕的座位",
+      "category": "心情",
+      "place": "樱花客厅",
+      "season": "不限",
+      "state": "沙发抱枕",
+      "style": "口语",
+      "lines": [
+        "糟了。我给抱枕留的座位，好像比给你的还大。"
+      ],
+      "choices": [
+        {
+          "id": "xf02_a",
+          "label": "那我坐哪儿",
+          "lines": [
+            "等一下，我把它抱起来。……好啦。"
+          ]
+        },
+        {
+          "id": "xf02_b",
+          "label": "让它坐中间",
+          "lines": [
+            "那它可得坐直一点，别老往你那边倒。"
+          ]
+        },
+        {
+          "id": "xf02_c",
+          "label": "我也想抱",
+          "lines": [
+            "来，分你一只角。慢点儿，另一头还在我怀里呢。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf03",
+      "title": "镜头里漏了谁",
+      "category": "旅行",
+      "place": "海边电车",
+      "season": "夏",
+      "state": "取景",
+      "style": "口语",
+      "lines": [
+        "照片里有海，有电车，咱们也得留点痕迹。"
+      ],
+      "choices": [
+        {
+          "id": "xf03_a",
+          "label": "把我影子拍进去",
+          "lines": [
+            "站近一点。好，两道影子正好牵着手。"
+          ]
+        },
+        {
+          "id": "xf03_b",
+          "label": "拍我的手",
+          "lines": [
+            "手再往左一点……别动，电车开到你掌心里啦。"
+          ]
+        },
+        {
+          "id": "xf03_c",
+          "label": "我来喊三二一",
+          "lines": [
+            "那我听到三就笑。你一数到二，我就忍不住了。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "xf04",
+      "title": "叶子的一生",
+      "category": "诗笺",
+      "place": "红叶溪桥",
+      "season": "秋",
+      "state": "看溪水",
+      "style": "三行诗",
+      "lines": [
+        "桥下的叶子",
+        "比我早一步",
+        "到了桥那头"
+      ],
+      "choices": [
+        {
+          "id": "xf04_a",
+          "label": "它要去看海",
+          "lines": [
+            "那我托它问问，海浪拍手的时候，声音有多大？"
+          ]
+        },
+        {
+          "id": "xf04_b",
+          "label": "石头会留它",
+          "lines": [
+            "也许那块石头，只是想搭一小段船。"
+          ]
+        },
+        {
+          "id": "xf04_c",
+          "label": "它在等你",
+          "lines": [
+            "等等我，鞋带偏偏这时候松了。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf05",
+      "title": "那一小块太阳",
+      "category": "日常",
+      "place": "粉色卧室",
+      "season": "春",
+      "state": "整理床铺",
+      "style": "口语",
+      "lines": [
+        "被子上这块阳光，叠进去有点可惜。"
+      ],
+      "choices": [
+        {
+          "id": "xf05_a",
+          "label": "晒一晒手",
+          "lines": [
+            "你摸，这里暖得像小熊抱抱。"
+          ]
+        },
+        {
+          "id": "xf05_b",
+          "label": "留个枕头给它",
+          "lines": [
+            "枕头也给它？那我枕哪儿呀？"
+          ]
+        },
+        {
+          "id": "xf05_c",
+          "label": "再赖五分钟",
+          "lines": [
+            "那就五分钟。太阳挪到床沿就起来。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf06",
+      "title": "给喷嚏让路",
+      "category": "健康",
+      "place": "樱粉湖畔",
+      "season": "春",
+      "state": "花粉过敏",
+      "style": "口语",
+      "lines": [
+        "阿嚏！花粉弄得鼻尖好痒。你带手帕了吗？"
+      ],
+      "choices": [
+        {
+          "id": "xf06_a",
+          "label": "我找找手帕",
+          "lines": [
+            "嗯，我先捂一下鼻子。阿……这次没打出来。"
+          ]
+        },
+        {
+          "id": "xf06_b",
+          "label": "我们回屋吧",
+          "lines": [
+            "好，回屋隔着窗看。花瓣飞得再近也不怕。"
+          ]
+        },
+        {
+          "id": "xf06_c",
+          "label": "想说什么来着",
+          "lines": [
+            "我刚想说，今天的花好漂……阿嚏！"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Concern"
+      }
+    },
+    {
+      "id": "xf07",
+      "title": "蝉声太热了",
+      "category": "健康",
+      "place": "粉色卧室",
+      "season": "夏",
+      "state": "暑热未开空调",
+      "style": "有点生气",
+      "lines": [
+        "热得我都快冒烟了，快把空调开起来吧！"
+      ],
+      "choices": [
+        {
+          "id": "xf07_a",
+          "label": "我去找遥控器",
+          "lines": [
+            "快点呀，我的刘海都黏在额头上了。"
+          ]
+        },
+        {
+          "id": "xf07_b",
+          "label": "先给你扇风",
+          "lines": [
+            "风再大一点……哎，别扇了，你也出汗了。"
+          ]
+        },
+        {
+          "id": "xf07_c",
+          "label": "我也热",
+          "lines": [
+            "那你怎么还忍得住呀？遥控器在枕头边上。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Angry"
+      }
+    },
+    {
+      "id": "xf08",
+      "title": "两只手的暖和",
+      "category": "健康",
+      "place": "樱花客厅",
+      "season": "秋",
+      "state": "生理期已喝温水",
+      "style": "安静",
+      "lines": [
+        "温水喝完了，肚子舒服了点。我想再捧一会儿杯子。"
+      ],
+      "choices": [
+        {
+          "id": "xf08_a",
+          "label": "还疼吗",
+          "lines": [
+            "还疼一点。刚才得弯着腰，现在能靠着坐啦。"
+          ]
+        },
+        {
+          "id": "xf08_b",
+          "label": "毯子够长吗",
+          "lines": [
+            "够啦。你把那一角搭在膝盖上试试。"
+          ]
+        },
+        {
+          "id": "xf08_c",
+          "label": "陪你安静坐着",
+          "lines": [
+            "嗯。你坐这边，别压着毯子就好。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "xf09",
+      "title": "小声一点的早安",
+      "category": "健康",
+      "place": "粉色卧室",
+      "season": "冬",
+      "state": "感冒待休养",
+      "style": "困倦",
+      "lines": [
+        "暖气开了。我想裹着被子睡一天……鼻音很重吗？"
+      ],
+      "choices": [
+        {
+          "id": "xf09_a",
+          "label": "我把灯调暗",
+          "lines": [
+            "好，床头那盏留一点点亮，能看见你就行。"
+          ]
+        },
+        {
+          "id": "xf09_b",
+          "label": "我就在这儿",
+          "lines": [
+            "你在这儿就好。我睡着了，你也歇会儿。"
+          ]
+        },
+        {
+          "id": "xf09_c",
+          "label": "明天再说早安",
+          "lines": [
+            "那明天咱们再说早安。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Concern"
+      }
+    },
+    {
+      "id": "xf10",
+      "title": "又是同一种",
+      "category": "健康",
+      "place": "粉糖厨房",
+      "season": "秋",
+      "state": "连续吃了布丁",
+      "style": "委屈",
+      "lines": [
+        "我喜欢布丁，可是我想试试别的口味。"
+      ],
+      "choices": [
+        {
+          "id": "xf10_a",
+          "label": "换三明治呢",
+          "lines": [
+            "想吃！这次能切成两个小三角吗？"
+          ]
+        },
+        {
+          "id": "xf10_b",
+          "label": "这次你挑",
+          "lines": [
+            "那我想吃咸的。甜的嘛……明天再说。"
+          ]
+        },
+        {
+          "id": "xf10_c",
+          "label": "布丁也会腻呀",
+          "lines": [
+            "连着吃了好几回。我都快忘了别的味道了。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Pout"
+      }
+    },
+    {
+      "id": "xf11",
+      "title": "迟到的花瓣",
+      "category": "旅行",
+      "place": "樱山鸟居",
+      "season": "春",
+      "state": "取景",
+      "style": "俏皮",
+      "lines": [
+        "这片花瓣也想跟我们来个合影呀。"
+      ],
+      "choices": [
+        {
+          "id": "xf11_a",
+          "label": "让它站中间",
+          "lines": [
+            "好，我往旁边挪挪。它个子小，站前排。"
+          ]
+        },
+        {
+          "id": "xf11_b",
+          "label": "给它取个名",
+          "lines": [
+            "它这么嫩，叫小芽吧！"
+          ]
+        },
+        {
+          "id": "xf11_c",
+          "label": "等它飞过去",
+          "lines": [
+            "嘘，别按快门。它好像还没想好往哪儿飞。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "xf12",
+      "title": "一排小太阳",
+      "category": "旅行",
+      "place": "向日葵小径",
+      "season": "夏",
+      "state": "看花",
+      "style": "俏皮",
+      "lines": [
+        "我要是站进向日葵里，你怎么认出我呀？"
+      ],
+      "choices": [
+        {
+          "id": "xf12_a",
+          "label": "你会眨眼",
+          "lines": [
+            "那我闭上眼睛……不行，这样我就看不见你了。"
+          ]
+        },
+        {
+          "id": "xf12_b",
+          "label": "花都比你高",
+          "lines": [
+            "我踮起脚尖也不行吗？你再量量。"
+          ]
+        },
+        {
+          "id": "xf12_c",
+          "label": "我认得你声音",
+          "lines": [
+            "那我只好学向日葵说话了。……它怎么说来着？"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "xf13",
+      "title": "桥上的邮局",
+      "category": "旅行",
+      "place": "红叶溪桥",
+      "season": "秋",
+      "state": "看红叶",
+      "style": "想象",
+      "lines": [
+        "这张红叶明信片，想寄给谁呀？"
+      ],
+      "choices": [
+        {
+          "id": "xf13_a",
+          "label": "明年的自己",
+          "lines": [
+            "到明年再拆。看看那时候的我，还记不记得这片红。"
+          ]
+        },
+        {
+          "id": "xf13_b",
+          "label": "写给这座桥",
+          "lines": [
+            "写给桥呀？那就夹在它的木板缝里，等风来念。"
+          ]
+        },
+        {
+          "id": "xf13_c",
+          "label": "给第一场雪",
+          "lines": [
+            "那得等到冬天。邮票就用一小片霜吧。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "xf14",
+      "title": "灯下的雪",
+      "category": "旅行",
+      "place": "雪灯小镇",
+      "season": "冬",
+      "state": "取景",
+      "style": "轻声",
+      "lines": [
+        "灯下那片雪，你看见了吗？别的都往下，就它往上。"
+      ],
+      "choices": [
+        {
+          "id": "xf14_a",
+          "label": "是风托着它",
+          "lines": [
+            "风可真偏心，挑了最小的一片坐秋千。"
+          ]
+        },
+        {
+          "id": "xf14_b",
+          "label": "它忘带东西了",
+          "lines": [
+            "是不是忘了关天上的窗户？雪还在往外跑呢。"
+          ]
+        },
+        {
+          "id": "xf14_c",
+          "label": "再等它一会",
+          "lines": [
+            "好。你看着左边，我看着右边，别又跟丢了。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "xf15",
+      "title": "不想马上笑",
+      "category": "心情",
+      "place": "樱花客厅",
+      "season": "不限",
+      "state": "闹别扭",
+      "style": "小脾气",
+      "lines": [
+        "我还在生气。你先把那个鬼脸收回去嘛。"
+      ],
+      "choices": [
+        {
+          "id": "xf15_a",
+          "label": "我先转过去",
+          "lines": [
+            "转过去也没用。玻璃上还照着呢。"
+          ]
+        },
+        {
+          "id": "xf15_b",
+          "label": "脸酸了怎么办",
+          "lines": [
+            "那就歇一会儿。……我忍着不笑，脸也酸了。"
+          ]
+        },
+        {
+          "id": "xf15_c",
+          "label": "那我认真听",
+          "lines": [
+            "其实我刚才那句话还没说完。你愿意听完吗？"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Pout"
+      }
+    },
+    {
+      "id": "xf16",
+      "title": "今天先不讲",
+      "category": "心情",
+      "place": "阳光房",
+      "season": "不限",
+      "state": "低落",
+      "style": "留白",
+      "lines": [
+        "今天有点闷闷的。先别问我为什么，好吗？"
+      ],
+      "choices": [
+        {
+          "id": "xf16_a",
+          "label": "那就不讲",
+          "lines": [
+            "谢谢你。等我想好怎么说，再叫你。"
+          ]
+        },
+        {
+          "id": "xf16_b",
+          "label": "要我坐近点吗",
+          "lines": [
+            "嗯，靠近一点就好。"
+          ]
+        },
+        {
+          "id": "xf16_c",
+          "label": "我也有点累",
+          "lines": [
+            "那我们都歇一会儿。谁也不用找话说。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Concern"
+      }
+    },
+    {
+      "id": "xf17",
+      "title": "想被夸一下",
+      "category": "心情",
+      "place": "粉糖厨房",
+      "season": "不限",
+      "state": "羞怯",
+      "style": "调皮",
+      "lines": [
+        "你看，这两个三角叠起来，边边正好对上了！"
+      ],
+      "choices": [
+        {
+          "id": "xf17_a",
+          "label": "两个角真齐",
+          "lines": [
+            "我刚才连呼吸都停了，就怕那一刀切歪。"
+          ]
+        },
+        {
+          "id": "xf17_b",
+          "label": "这半个归你",
+          "lines": [
+            "那你拿另一半。等等，哪半边的草莓多一点？"
+          ]
+        },
+        {
+          "id": "xf17_c",
+          "label": "你是不是在等夸",
+          "lines": [
+            "被你发现了。那……刚才那句能算夸我吗？"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "xf18",
+      "title": "一个人的安可",
+      "category": "日常",
+      "place": "樱花客厅",
+      "season": "不限",
+      "state": "听歌",
+      "style": "口语",
+      "lines": [
+        "歌都放完了，我的脚尖还在打拍子。"
+      ],
+      "choices": [
+        {
+          "id": "xf18_a",
+          "label": "再听一次",
+          "lines": [
+            "这一遍你看着我的脚，快到副歌时提醒我。"
+          ]
+        },
+        {
+          "id": "xf18_b",
+          "label": "刚才快半拍",
+          "lines": [
+            "是脚尖抢跑了。我可一直在等鼓点呢。"
+          ]
+        },
+        {
+          "id": "xf18_c",
+          "label": "听听安静",
+          "lines": [
+            "嘘。冰箱也停了，真会挑时候。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf19",
+      "title": "杯子的小天气",
+      "category": "诗笺",
+      "place": "粉糖厨房",
+      "season": "冬",
+      "state": "观察杯口",
+      "style": "三行诗",
+      "lines": [
+        "杯口的云",
+        "轻轻飘",
+        "停在我的鼻尖"
+      ],
+      "choices": [
+        {
+          "id": "xf19_a",
+          "label": "云会下雨吗",
+          "lines": [
+            "也许已经下过了。你看杯盖里这一小滴。"
+          ]
+        },
+        {
+          "id": "xf19_b",
+          "label": "吹一口风",
+          "lines": [
+            "小心，你一吹，我这里就放晴啦。"
+          ]
+        },
+        {
+          "id": "xf19_c",
+          "label": "把手放旁边",
+          "lines": [
+            "指尖暖了吧？轮到我了。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf20",
+      "title": "枕头收走了",
+      "category": "诗笺",
+      "place": "粉色卧室",
+      "season": "不限",
+      "state": "夜晚",
+      "style": "三行诗",
+      "lines": [
+        "没说完的半句话",
+        "枕头替我收着",
+        "晚安"
+      ],
+      "choices": [
+        {
+          "id": "xf20_a",
+          "label": "明早还给你",
+          "lines": [
+            "明早先别告诉我。让我猜猜，昨晚说到哪儿了。"
+          ]
+        },
+        {
+          "id": "xf20_b",
+          "label": "它会偷听吗",
+          "lines": [
+            "我检查过了。枕头两边翘起来的，好像真是耳朵。"
+          ]
+        },
+        {
+          "id": "xf20_c",
+          "label": "留给梦吧",
+          "lines": [
+            "那我先睡啦。得赶在梦开头，把下半句接上。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf21",
+      "title": "袖口的春天",
+      "category": "诗笺",
+      "place": "阳光房",
+      "season": "春",
+      "state": "看花",
+      "style": "三行诗",
+      "lines": [
+        "袖口里",
+        "一片花瓣",
+        "把春天折小了"
+      ],
+      "choices": [
+        {
+          "id": "xf21_a",
+          "label": "再变一次",
+          "lines": [
+            "看好啦，卷起来是冬天，放下来……春天！"
+          ]
+        },
+        {
+          "id": "xf21_b",
+          "label": "借我半个春天",
+          "lines": [
+            "把手伸过来。我们两个的袖口碰一下。"
+          ]
+        },
+        {
+          "id": "xf21_c",
+          "label": "轻点别弄皱",
+          "lines": [
+            "我轻轻的。倒是这阵风，老想偷看。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "xf22",
+      "title": "取个圆名字",
+      "category": "毛球",
+      "place": "樱花客厅",
+      "season": "不限",
+      "state": "观察毛球",
+      "style": "俏皮",
+      "lines": [
+        "一松手就变圆了。咱们给它起个小名吧？"
+      ],
+      "choices": [
+        {
+          "id": "xf22_a",
+          "label": "叫年糕",
+          "lines": [
+            "年糕不错！可我一喊它，肚子也要答应了。"
+          ]
+        },
+        {
+          "id": "xf22_b",
+          "label": "叫弹簧",
+          "lines": [
+            "弹簧呀……那叫它的时候，得把尾音弹回来。"
+          ]
+        },
+        {
+          "id": "xf22_c",
+          "label": "让它自己选",
+          "lines": [
+            "那就看它往哪边滚。左边年糕，右边弹簧。"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "xf23",
+      "title": "谁把毛梳反了",
+      "category": "毛球",
+      "place": "阳光房",
+      "season": "不限",
+      "state": "毛球在手背",
+      "style": "调皮",
+      "lines": [
+        "毛球滚过手背，毛尖全歪到一边了。像我刚睡醒的刘海。"
+      ],
+      "choices": [
+        {
+          "id": "xf23_a",
+          "label": "反过来滚呢",
+          "lines": [
+            "那它的刘海就该换个方向翘了。试试？"
+          ]
+        },
+        {
+          "id": "xf23_b",
+          "label": "给它梳梳",
+          "lines": [
+            "慢点，先从边上那撮开始。它最不听话。"
+          ]
+        },
+        {
+          "id": "xf23_c",
+          "label": "你也有呆毛",
+          "lines": [
+            "啊？在哪边？"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "xf24",
+      "title": "晚一拍的道别",
+      "category": "日常",
+      "place": "粉色卧室",
+      "season": "不限",
+      "state": "准备睡觉",
+      "style": "困倦",
+      "lines": [
+        "等一下，小熊那边的被角，盖好了吗？"
+      ],
+      "choices": [
+        {
+          "id": "xf24_a",
+          "label": "它盖好啦",
+          "lines": [
+            "那我就放心啦。晚安，这回是真的。"
+          ]
+        },
+        {
+          "id": "xf24_b",
+          "label": "小熊还不困",
+          "lines": [
+            "要不让它数我们？一个，两个……糟了，数完了。"
+          ]
+        },
+        {
+          "id": "xf24_c",
+          "label": "你先闭眼睛",
+          "lines": [
+            "好，我闭眼。小熊要是踢被子，记得告诉我……"
+          ]
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    }
+  ]
+}

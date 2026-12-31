@@ -1,0 +1,9 @@
+Asset: Blanket_01
+Style: Japanese healing pastel anime (PinkCompanion_URP 0.8.0)
+Units: 1 unit = 1 meter, Y-up, +Z forward, root scale (1,1,1)
+Dimensions (approx): Folded 44x12x32 cm / Draped 62x25x56 cm
+Triangles: Folded:184, Draped:1760
+Texture: Blanket_01_BaseColor.png (1024x1024, sRGB)
+Movable/Named Parts: Blanket_Fold_0/1 (Folded), Blanket_Draped (Draped)
+Grip Node: Grip
+Source: Original procedural modeling in Blender 4.2.0

@@ -1,0 +1,9 @@
+Asset: ClothBag_01
+Style: Japanese healing pastel anime (PinkCompanion_URP 0.8.0)
+Units: 1 unit = 1 meter, Y-up, +Z forward, root scale (1,1,1)
+Dimensions (approx): 20 x 20 x 16 cm
+Triangles: 2908
+Texture: ClothBag_01_BaseColor.png (1024x1024, sRGB)
+Movable/Named Parts: ClothBag_Body, Drawstring (movable), Drawstring_Bead_-1/1
+Grip Node: Grip (top pouch opening)
+Source: Original procedural modeling in Blender 4.2.0

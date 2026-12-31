@@ -1,0 +1,394 @@
+{
+  "palette": [
+    {
+      "material": "M_Ground_Cream",
+      "hex_srgb": "#FFE4D7",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FFE4D7",
+        "#FFEAD6",
+        "#FFE1BF",
+        "#F5DDD9"
+      ]
+    },
+    {
+      "material": "M_Track_Peach",
+      "hex_srgb": "#E88DAA",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#E88DAA",
+        "#E993A8",
+        "#C97379",
+        "#D894B2"
+      ]
+    },
+    {
+      "material": "M_Track_Border",
+      "hex_srgb": "#FFE1DC",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FFE1DC",
+        "#FFE2D1",
+        "#FFDCAC",
+        "#FFF5FF"
+      ]
+    },
+    {
+      "material": "M_Grass_Spring",
+      "hex_srgb": "#B5D8BD",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#B5D8BD",
+        "#92D0A5",
+        "#DBBE88",
+        "#E1EBF3"
+      ]
+    },
+    {
+      "material": "M_Grass_Outer",
+      "hex_srgb": "#A0C8AE",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#A0C8AE",
+        "#7FBD98",
+        "#CCAA80",
+        "#CADBE8"
+      ]
+    },
+    {
+      "material": "M_Foliage_Mint",
+      "hex_srgb": "#9BD3B9",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#9BD3B9",
+        "#7BC8A2",
+        "#F0AF61",
+        "#BDD6E2"
+      ]
+    },
+    {
+      "material": "M_Foliage_Sage",
+      "hex_srgb": "#6D9F90",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#6D9F90",
+        "#4D9280",
+        "#AE654D",
+        "#708FA1"
+      ]
+    },
+    {
+      "material": "M_Foliage_Sakura",
+      "hex_srgb": "#FFB6D1",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FFB6D1",
+        "#9CDB9A",
+        "#F08371",
+        "#FFE3ED"
+      ]
+    },
+    {
+      "material": "M_Flower_Sakura",
+      "hex_srgb": "#FF93B9",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FF93B9",
+        "#F996AD",
+        "#C75854",
+        "#DE82A7"
+      ]
+    },
+    {
+      "material": "M_Flower_Center",
+      "hex_srgb": "#FFDD8C",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FFDD8C",
+        "#FFE593",
+        "#F9D792",
+        "#FFF0BA"
+      ]
+    },
+    {
+      "material": "M_Wood_Warm",
+      "hex_srgb": "#956455",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#956455",
+        "#8D594D",
+        "#885249",
+        "#865F63"
+      ]
+    },
+    {
+      "material": "M_Wood_Light",
+      "hex_srgb": "#E1AC91",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#E1AC91",
+        "#DDAA85",
+        "#D39A6C",
+        "#D7A68F"
+      ]
+    },
+    {
+      "material": "M_Celadon_Blue",
+      "hex_srgb": "#68969E",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Mailbox_Coral",
+      "hex_srgb": "#DF5476",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Mailbox_Flag",
+      "hex_srgb": "#F6D79A",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Metal_Soft",
+      "hex_srgb": "#7A7787",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Wall_Plaster",
+      "hex_srgb": "#FFF0E6",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FFF0E6",
+        "#FFF2E5",
+        "#FFE5CB",
+        "#FFF6F5"
+      ]
+    },
+    {
+      "material": "M_Roof_Terracotta",
+      "hex_srgb": "#CE7F90",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#CE7F90",
+        "#CA8078",
+        "#B0695F",
+        "#D5C4D6"
+      ]
+    },
+    {
+      "material": "M_Roof_Slate",
+      "hex_srgb": "#957C94",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#957C94",
+        "#7F849F",
+        "#93636A",
+        "#B1BDDA"
+      ]
+    },
+    {
+      "material": "M_Lamp_Glow",
+      "hex_srgb": "#FFF3D6",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Rope_Natural",
+      "hex_srgb": "#E3CFAF",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Pebble_Light",
+      "hex_srgb": "#EFE4D4",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Chalk_Box",
+      "hex_srgb": "#F3D6B3",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Chalk_Pink",
+      "hex_srgb": "#F5B5C8",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Chalk_Mint",
+      "hex_srgb": "#98CDB1",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Chalk_Cream",
+      "hex_srgb": "#FFF6E8",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Bottle_Body",
+      "hex_srgb": "#8FCEE0",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Bottle_Cap",
+      "hex_srgb": "#F5B5C8",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Puddle_Water",
+      "hex_srgb": "#9CCCD9",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Pavilion_Floor",
+      "hex_srgb": "#F5D4C1",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#F5D4C1",
+        "#F1D1B9",
+        "#F2C49B",
+        "#F2D5D3"
+      ]
+    },
+    {
+      "material": "M_Stone_Warm",
+      "hex_srgb": "#FFEEE7",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Fountain_Tile",
+      "hex_srgb": "#62B8D1",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Basket_Wicker",
+      "hex_srgb": "#C9976B",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Snack_Box",
+      "hex_srgb": "#F9E4D2",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Glass_Chime",
+      "hex_srgb": "#A9D7E3",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Vending_Body",
+      "hex_srgb": "#FFE0EA",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Ceramic_Cream",
+      "hex_srgb": "#FAF1E6",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Planter_Soil",
+      "hex_srgb": "#7B5B4A",
+      "season_swappable": false,
+      "texture": null
+    },
+    {
+      "material": "M_Hopscotch_Chalk",
+      "hex_srgb": "#FFF6E8/#F5B5C8",
+      "season_swappable": false,
+      "texture": "Textures/T_Hopscotch_Chalk.png"
+    },
+    {
+      "material": "M_Sakura_Emblem",
+      "hex_srgb": "#F5B5C8/#F7D88B",
+      "season_swappable": false,
+      "texture": "Textures/T_Sakura_Emblem.png"
+    },
+    {
+      "material": "M_Sakura_Petals",
+      "hex_srgb": "#F5B5C8",
+      "season_swappable": false,
+      "texture": "Textures/T_Sakura_Petals.png"
+    },
+    {
+      "material": "M_Picnic_Mat",
+      "hex_srgb": "#FDEFD9/#F5C4D1",
+      "season_swappable": false,
+      "texture": "Textures/T_Picnic_Mat.png"
+    },
+    {
+      "material": "M_NoticeBoard_Face",
+      "hex_srgb": "#D6B28C/#FCF5E8",
+      "season_swappable": false,
+      "texture": "Textures/T_NoticeBoard.png"
+    },
+    {
+      "material": "M_RoseCanopy",
+      "hex_srgb": "#D46C94",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#D46C94",
+        "#D9668C",
+        "#AD4E68",
+        "#C4779E"
+      ]
+    },
+    {
+      "material": "M_EdgeBlossom",
+      "hex_srgb": "#FFD3DE",
+      "season_swappable": true,
+      "texture": null,
+      "seasons": [
+        "#FFD3DE",
+        "#73B999",
+        "#E69A52",
+        "#F5F4FF"
+      ]
+    },
+    {
+      "material": "M_Selection",
+      "hex_srgb": "#D45076",
+      "season_swappable": false,
+      "texture": null
+    }
+  ],
+  "order": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+  ]
+}

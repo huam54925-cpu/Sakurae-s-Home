@@ -1,0 +1,9 @@
+Asset: Toothbrush_01
+Style: Japanese healing pastel anime (PinkCompanion_URP 0.8.0)
+Units: 1 unit = 1 meter, Y-up, +Z forward, root scale (1,1,1)
+Dimensions (approx): 1.8 x 18.5 x 2.2 cm
+Triangles: 1020
+Texture: Toothbrush_01_BaseColor.png (512x512, sRGB)
+Movable/Named Parts: Toothbrush_Body, Toothbrush_GripPad, Toothbrush_Cap, Toothbrush_Bristles
+Grip Node: Grip (handle center)
+Source: Original procedural modeling in Blender 4.2.0

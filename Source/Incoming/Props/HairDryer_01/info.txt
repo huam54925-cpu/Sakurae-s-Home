@@ -1,0 +1,9 @@
+Asset: HairDryer_01
+Style: Japanese healing pastel anime (PinkCompanion_URP 0.8.0)
+Units: 1 unit = 1 meter, Y-up, +Z forward, root scale (1,1,1)
+Dimensions (approx): 8.9 x 21.0 x 19.0 cm
+Triangles: 3384
+Texture: HairDryer_01_BaseColor.png (1024x1024, sRGB)
+Movable/Named Parts: HairDryer_Body, HairDryer_Handle, HairDryer_Collar, HairDryer_RearCap, Nozzle (detachable), Switch (movable)
+Grip Node: Grip (handle center)
+Source: Original procedural modeling in Blender 4.2.0

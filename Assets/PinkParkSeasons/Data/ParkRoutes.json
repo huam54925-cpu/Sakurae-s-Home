@@ -1,0 +1,1084 @@
+{
+  "courses": [
+    {
+      "id": "lap",
+      "start": "Run_00",
+      "condition": "dry",
+      "steps": [
+        {
+          "to": "Run_00",
+          "action": "warmup",
+          "seconds": 1.25,
+          "lift": 0,
+          "feet": "",
+          "focus": "Run_01",
+          "ease": "linear"
+        },
+        {
+          "to": "Run_01",
+          "action": "jog",
+          "seconds": 1.01898,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_02",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_03",
+          "action": "jog",
+          "seconds": 0.69591,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_04",
+          "action": "jog",
+          "seconds": 0.69587,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_05",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_06",
+          "action": "jog",
+          "seconds": 0.6968,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_07",
+          "action": "jog",
+          "seconds": 0.69809,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_08",
+          "action": "jog",
+          "seconds": 0.69813,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_09",
+          "action": "jog",
+          "seconds": 0.69813,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_10",
+          "action": "jog",
+          "seconds": 0.69809,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_11",
+          "action": "jog",
+          "seconds": 0.6968,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_12",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_13",
+          "action": "jog",
+          "seconds": 0.69587,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_14",
+          "action": "jog",
+          "seconds": 0.69591,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_15",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_16",
+          "action": "jog",
+          "seconds": 0.69589,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_17",
+          "action": "jog",
+          "seconds": 0.69589,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_18",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_19",
+          "action": "jog",
+          "seconds": 0.69591,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_20",
+          "action": "jog",
+          "seconds": 0.69587,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_21",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_22",
+          "action": "jog",
+          "seconds": 0.6968,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_23",
+          "action": "jog",
+          "seconds": 0.69809,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_24",
+          "action": "jog",
+          "seconds": 0.69813,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_25",
+          "action": "jog",
+          "seconds": 0.69813,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_26",
+          "action": "jog",
+          "seconds": 0.69809,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_27",
+          "action": "jog",
+          "seconds": 0.6968,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_28",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_29",
+          "action": "jog",
+          "seconds": 0.69587,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_30",
+          "action": "jog",
+          "seconds": 0.69591,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_31",
+          "action": "jog",
+          "seconds": 0.69588,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_00",
+          "action": "jog",
+          "seconds": 1.01898,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "ring"
+        },
+        {
+          "to": "Run_00",
+          "action": "catchBreath",
+          "seconds": 1.5,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        }
+      ],
+      "duration": 25.68598,
+      "length": 54.833
+    },
+    {
+      "id": "dash",
+      "start": "Dash_Start",
+      "condition": "dry",
+      "steps": [
+        {
+          "to": "Dash_Start",
+          "action": "ready",
+          "seconds": 0.68,
+          "lift": 0,
+          "feet": "",
+          "focus": "Dash_End",
+          "ease": "linear"
+        },
+        {
+          "to": "Dash_End",
+          "action": "accelerate",
+          "seconds": 3.63,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "build"
+        },
+        {
+          "to": "Dash_Stop",
+          "action": "brake",
+          "seconds": 1.116,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "out"
+        },
+        {
+          "to": "Dash_Stop",
+          "action": "catchBreath",
+          "seconds": 1.2,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        }
+      ],
+      "duration": 6.626,
+      "length": 10.24
+    },
+    {
+      "id": "jump",
+      "start": "Jump_Free",
+      "condition": "dry",
+      "steps": [
+        {
+          "to": "Jump_Free",
+          "action": "bend",
+          "seconds": 0.33,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "jump",
+          "seconds": 0.41,
+          "lift": 0.206,
+          "feet": "both",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "land",
+          "seconds": 0.58,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "bend",
+          "seconds": 0.33,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "jump",
+          "seconds": 0.41,
+          "lift": 0.206,
+          "feet": "both",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "land",
+          "seconds": 0.58,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "bend",
+          "seconds": 0.33,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "jump",
+          "seconds": 0.41,
+          "lift": 0.206,
+          "feet": "both",
+          "focus": "Warmup",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "land",
+          "seconds": 0.58,
+          "lift": 0,
+          "feet": "",
+          "focus": "Warmup",
+          "ease": "linear"
+        }
+      ],
+      "duration": 3.96,
+      "length": 0.0
+    },
+    {
+      "id": "hop",
+      "start": "Hop_Start",
+      "condition": "dry",
+      "steps": [
+        {
+          "to": "Hop_Start",
+          "action": "balance",
+          "seconds": 0.6,
+          "lift": 0,
+          "feet": "",
+          "focus": "Hop_01",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_01",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "left",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_01",
+          "action": "land",
+          "seconds": 0.25,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_02",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "right",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_02",
+          "action": "land",
+          "seconds": 0.25,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_03",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "left",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_03",
+          "action": "land",
+          "seconds": 0.25,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_04+Hop_05",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "both",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_04+Hop_05",
+          "action": "land",
+          "seconds": 0.31,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_06",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "right",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_06",
+          "action": "land",
+          "seconds": 0.25,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_07+Hop_08",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "both",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_07+Hop_08",
+          "action": "land",
+          "seconds": 0.31,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_09",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "left",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_09",
+          "action": "land",
+          "seconds": 0.25,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_Home",
+          "action": "jump",
+          "seconds": 0.345,
+          "lift": 0.146,
+          "feet": "both",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_Home",
+          "action": "land",
+          "seconds": 0.31,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Hop_Home",
+          "action": "bow",
+          "seconds": 0.8,
+          "lift": 0,
+          "feet": "",
+          "focus": "Shelter_Center",
+          "ease": "linear"
+        }
+      ],
+      "duration": 6.34,
+      "length": 4.47
+    },
+    {
+      "id": "puddle",
+      "start": "Puddle_Start",
+      "condition": "afterRain",
+      "steps": [
+        {
+          "to": "Puddle_Takeoff",
+          "action": "approach",
+          "seconds": 0.91,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "build"
+        },
+        {
+          "to": "Puddle_Land",
+          "action": "jump",
+          "seconds": 0.405,
+          "lift": 0.201,
+          "feet": "both",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Puddle_Stop",
+          "action": "brake",
+          "seconds": 0.8,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "out"
+        },
+        {
+          "to": "Puddle_Stop",
+          "action": "land",
+          "seconds": 0.44,
+          "lift": 0,
+          "feet": "",
+          "focus": "Bench_Approach",
+          "ease": "linear"
+        }
+      ],
+      "duration": 2.555,
+      "length": 2.87
+    },
+    {
+      "id": "water",
+      "start": "Run_00",
+      "condition": "fair",
+      "steps": [
+        {
+          "to": "Entry_Spawn",
+          "action": "walk",
+          "seconds": 1.52,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Warmup",
+          "action": "walk",
+          "seconds": 2.064,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Dash_End",
+          "action": "walk",
+          "seconds": 1.2877,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Cool_Down",
+          "action": "walk",
+          "seconds": 4.10045,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Queue",
+          "action": "walk",
+          "seconds": 1.55002,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Approach",
+          "action": "walk",
+          "seconds": 0.94566,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Approach",
+          "action": "select",
+          "seconds": 1.1,
+          "lift": 0,
+          "feet": "",
+          "focus": "Vend_Select",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Approach",
+          "action": "dispense",
+          "seconds": 0.7,
+          "lift": 0,
+          "feet": "",
+          "focus": "Vend_Pickup",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Approach",
+          "action": "crouch",
+          "seconds": 0.85,
+          "lift": 0,
+          "feet": "",
+          "focus": "Vend_Pickup",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Approach",
+          "action": "takeBottle",
+          "seconds": 0.45,
+          "lift": 0,
+          "feet": "",
+          "focus": "Vend_Pickup",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Approach",
+          "action": "stand",
+          "seconds": 0.93,
+          "lift": 0,
+          "feet": "",
+          "focus": "Vend_Select",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Queue",
+          "action": "walk",
+          "seconds": 0.94566,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Bench_Approach",
+          "action": "walk",
+          "seconds": 1.55614,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Bench_Approach",
+          "action": "rest",
+          "seconds": 2.6,
+          "lift": 0,
+          "feet": "",
+          "focus": "Seat_Bench",
+          "ease": "linear"
+        },
+        {
+          "to": "Vend_Queue",
+          "action": "walk",
+          "seconds": 1.55614,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "TrashBin_Approach",
+          "action": "walk",
+          "seconds": 1.16023,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "TrashBin_Approach",
+          "action": "recycle",
+          "seconds": 1.15,
+          "lift": 0,
+          "feet": "",
+          "focus": "Recycle_Slot",
+          "ease": "linear"
+        }
+      ],
+      "duration": 24.466,
+      "length": 20.857
+    },
+    {
+      "id": "rain",
+      "start": "Entry_Spawn",
+      "condition": "rain",
+      "steps": [
+        {
+          "to": "Entry_Spawn",
+          "action": "umbrellaOpen",
+          "seconds": 0.8,
+          "lift": 0,
+          "feet": "",
+          "focus": "Shelter_Entry",
+          "ease": "linear"
+        },
+        {
+          "to": "Warmup",
+          "action": "walk",
+          "seconds": 2.064,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Shelter_Entry",
+          "action": "walk",
+          "seconds": 8.336,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Shelter_Entry",
+          "action": "umbrellaFold",
+          "seconds": 0.74,
+          "lift": 0,
+          "feet": "",
+          "focus": "Shelter_Center",
+          "ease": "linear"
+        },
+        {
+          "to": "Shelter_Center",
+          "action": "walk",
+          "seconds": 1.44,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Shelter_Center",
+          "action": "windChime",
+          "seconds": 3,
+          "lift": 0,
+          "feet": "",
+          "focus": "WindChime_Pivot",
+          "ease": "linear"
+        }
+      ],
+      "duration": 16.38,
+      "length": 14.8
+    },
+    {
+      "id": "letter",
+      "start": "Entry_Spawn",
+      "condition": "any",
+      "steps": [
+        {
+          "to": "Notice_Approach",
+          "action": "walk",
+          "seconds": 2.18284,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Notice_Approach",
+          "action": "read",
+          "seconds": 2,
+          "lift": 0,
+          "feet": "",
+          "focus": "Notice_View",
+          "ease": "linear"
+        },
+        {
+          "to": "Entry_Spawn",
+          "action": "walk",
+          "seconds": 2.18284,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Mail_Approach",
+          "action": "walk",
+          "seconds": 2.22884,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Mail_Approach",
+          "action": "post",
+          "seconds": 2,
+          "lift": 0,
+          "feet": "",
+          "focus": "Mail_Slot",
+          "ease": "linear"
+        },
+        {
+          "to": "Entry_Spawn",
+          "action": "walk",
+          "seconds": 2.22884,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        }
+      ],
+      "duration": 12.82336,
+      "length": 11.029
+    },
+    {
+      "id": "picnic",
+      "start": "Entry_Spawn",
+      "condition": "dry",
+      "steps": [
+        {
+          "to": "Warmup",
+          "action": "walk",
+          "seconds": 2.064,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Picnic_Approach",
+          "action": "walk",
+          "seconds": 2.58969,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Picnic_Approach",
+          "action": "snack",
+          "seconds": 2.2,
+          "lift": 0,
+          "feet": "",
+          "focus": "Seat_Picnic",
+          "ease": "linear"
+        },
+        {
+          "to": "Swing_Approach",
+          "action": "walk",
+          "seconds": 2.10071,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Swing_Approach",
+          "action": "watchSwing",
+          "seconds": 2,
+          "lift": 0,
+          "feet": "",
+          "focus": "Seat_Swing",
+          "ease": "linear"
+        }
+      ],
+      "duration": 10.9544,
+      "length": 8.443
+    },
+    {
+      "id": "fountain",
+      "start": "Shelter_Center",
+      "condition": "fair",
+      "steps": [
+        {
+          "to": "Shelter_Entry",
+          "action": "walk",
+          "seconds": 1.44,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Jump_Free",
+          "action": "walk",
+          "seconds": 1.78885,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Fountain_Approach",
+          "action": "walk",
+          "seconds": 2.86478,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Fountain_Approach",
+          "action": "turnKnob",
+          "seconds": 1.5,
+          "lift": 0,
+          "feet": "",
+          "focus": "Fountain_Knob",
+          "ease": "linear"
+        },
+        {
+          "to": "Fountain_Approach",
+          "action": "rinse",
+          "seconds": 1.9,
+          "lift": 0,
+          "feet": "",
+          "focus": "Fountain_Spout",
+          "ease": "linear"
+        },
+        {
+          "to": "Cat_View",
+          "action": "walk",
+          "seconds": 1.4686,
+          "lift": 0,
+          "feet": "",
+          "focus": "",
+          "ease": "linear"
+        },
+        {
+          "to": "Cat_View",
+          "action": "look",
+          "seconds": 1.7,
+          "lift": 0,
+          "feet": "",
+          "focus": "Spot_Cat",
+          "ease": "linear"
+        }
+      ],
+      "duration": 12.66223,
+      "length": 9.453
+    }
+  ]
+}

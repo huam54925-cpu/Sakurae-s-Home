@@ -1,0 +1,101 @@
+﻿Name,Parent,Blender_X_m,Blender_Y_m,Blender_Z_m,Blender_Fwd_X,Blender_Fwd_Y,Blender_Fwd_Z,Unity_X_m,Unity_Y_m,Unity_Z_m,Units,Coord_Note,Local_Axis,Range,Notes,Unity_Fwd_X,Unity_Fwd_Y,Unity_Fwd_Z
+Mailbox_Door,Mailbox_Root,2.65,-6.963,0.875,0.0,1.0,0.0,-2.65,0.875,6.963,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local X,0 to +105 deg outward,Hinged at bottom front edge,-0.0,0.0,-1.0
+Mailbox_Flag,Mailbox_Root,2.798,-6.82,0.97,0.0,1.0,0.0,-2.798,0.97,6.82,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local X,0 (down/horizontal) to +90 deg (up),Side mail indicator flag,-0.0,0.0,-1.0
+WindChime_Pivot,Pavilion_WindChime,1.18,5.32,2.65,0.0,1.0,0.0,-1.18,2.65,-5.32,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local X/Y,-15 to +15 deg,Pavilion hanging glass wind chime sway,-0.0,0.0,-1.0
+Picnic_BasketLid,Picnic_Basket,-3.880282,-4.110829,0.186,0.207912,-0.978148,0.0,3.880282,0.186,4.110829,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local X,0 (closed) to -95 deg (open),Hinged picnic basket lid,-0.207912,0.0,0.978148
+Grip.001,Prop_ChalkStick,-1.44,-3.26,0.0075,0.529919,0.848048,0.0,1.44,0.0075,3.26,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Grip for Prop_ChalkStick,-0.529919,0.0,-0.848048
+Grip,Prop_Pebble,-1.42,-3.48,0.013,0.0,1.0,0.0,1.42,0.013,3.48,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Pickup grip for Prop_Pebble,-0.0,0.0,-1.0
+Prop_Pinwheel_E_Blades,Prop_Pinwheel_E,3.39,-6.6262,0.54,0.0,1.0,0.0,-3.39,0.54,6.6262,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local Y,0 to 360 deg continuous,Wind-driven 5-petal sakura pinwheel,-0.0,0.0,-1.0
+Prop_Pinwheel_W_Blades,Prop_Pinwheel_W,-3.39,-6.6262,0.54,0.0,1.0,0.0,3.39,0.54,6.6262,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local Y,0 to 360 deg continuous,Wind-driven 5-petal celadon pinwheel,-0.0,0.0,-1.0
+Bottle_Cap,Prop_WaterBottle,3.945,0.115,0.625,0.0,1.0,0.0,-3.945,0.625,-0.115,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local Z,0 to 360 deg plus 0.055 m lift,Unscrew/lift cap off Bottle_Body,-0.0,0.0,-1.0
+Drink_Spout,Prop_WaterBottle,3.945,0.115,0.665,0.0,1.0,0.0,-3.945,0.665,-0.115,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Grip_Bottle,Prop_WaterBottle,3.945,0.115,0.55,0.0,1.0,0.0,-3.945,0.55,-0.115,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Fountain_Knob,Prop_WaterFountain,-2.55,5.29,0.935,0.0,1.0,0.0,2.55,0.935,-5.29,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local Z,0 to +90 deg,Water fountain turnable faucet knob,-0.0,0.0,-1.0
+Fountain_Spout,Prop_WaterFountain,-2.55,5.19,0.94,0.0,-1.0,0.0,2.55,0.94,-5.19,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Swing_Pivot,Swing_Root,-3.65,0.6,2.55,0.0,1.0,0.0,3.65,2.55,-0.6,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",Local X,-25 to +25 deg,"Rotates ropes, seat, Seat_Swing, Grip_Swing_L/R",-0.0,0.0,-1.0
+Grip_Swing_L,Swing_Pivot,-3.38,0.6,0.93,0.0,-1.0,0.0,3.38,0.93,-0.6,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Grip_Swing_R,Swing_Pivot,-3.92,0.6,0.93,0.0,-1.0,0.0,3.92,0.93,-0.6,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Seat_Swing,Swing_Pivot,-3.65,0.6,0.47,0.0,-1.0,0.0,3.65,0.47,-0.6,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Bench_Approach,06_Anchors,3.1,0.48,0.0,1.0,-0.0,0.0,-3.1,0.0,-0.48,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-1.0,0.0,0.0
+Dash_End,06_Anchors,1.05,-4.5,0.0,0.0,-1.0,0.0,-1.05,0.0,4.5,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Dash_Start,06_Anchors,1.05,4.0,0.0,0.0,-1.0,0.0,-1.05,0.0,-4.0,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Entry_Spawn,06_Anchors,0.0,-8.3,0.0,0.0,1.0,0.0,-0.0,0.0,8.3,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Fountain_Approach,06_Anchors,-2.55,4.53,0.0,0.0,1.0,0.0,2.55,0.0,-4.53,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_01,06_Anchors,-0.75,-2.95,0.0,0.0,1.0,0.0,0.75,0.0,2.95,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_02,06_Anchors,-0.75,-2.41,0.0,0.0,1.0,0.0,0.75,0.0,2.41,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_03,06_Anchors,-0.75,-1.87,0.0,0.0,1.0,0.0,0.75,0.0,1.87,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_04,06_Anchors,-1.0,-1.33,0.0,0.0,1.0,0.0,1.0,0.0,1.33,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_05,06_Anchors,-0.5,-1.33,0.0,0.0,1.0,0.0,0.5,0.0,1.33,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_06,06_Anchors,-0.75,-0.79,0.0,0.0,1.0,0.0,0.75,0.0,0.79,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_07,06_Anchors,-1.0,-0.25,0.0,0.0,1.0,0.0,1.0,0.0,0.25,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_08,06_Anchors,-0.5,-0.25,0.0,0.0,1.0,0.0,0.5,0.0,0.25,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_09,06_Anchors,-0.75,0.29,0.0,0.0,1.0,0.0,0.75,0.0,-0.29,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_Home,06_Anchors,-0.75,0.92,0.0,0.0,1.0,0.0,0.75,0.0,-0.92,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Hop_Start,06_Anchors,-0.75,-3.55,0.0,0.0,1.0,0.0,0.75,0.0,3.55,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Jump_Free,06_Anchors,0.4,2.5,0.0,0.0,-1.0,0.0,-0.4,0.0,-2.5,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Mail_Approach,06_Anchors,2.65,-7.44,0.0,0.0,1.0,0.0,-2.65,0.0,7.44,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Mail_Letter,06_Anchors,2.65,-6.8,0.895,0.0,1.0,0.0,-2.65,0.895,6.8,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Mail_Slot,06_Anchors,2.65,-6.993,0.98,0.0,1.0,0.0,-2.65,0.98,6.993,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Notice_Approach,06_Anchors,-2.65,-7.65,0.0,0.0,1.0,0.0,2.65,0.0,7.65,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Notice_View,06_Anchors,-2.65,-6.84,0.82,0.0,-1.0,0.0,2.65,0.82,6.84,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Picnic_Approach,06_Anchors,-2.42,-3.57,0.0,-0.990268,0.139173,0.0,2.42,0.0,3.57,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,0.990268,0.0,-0.139173
+Place_Bag,06_Anchors,4.0,1.106,0.45,0.0,1.0,0.0,-4.0,0.45,-1.106,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Place_Bottle,06_Anchors,3.945,0.115,0.45,-1.0,-0.0,0.0,-3.945,0.45,-0.115,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,1.0,0.0,0.0
+Place_PicnicBasket,06_Anchors,-3.903152,-4.003233,0.006,0.207912,-0.978148,0.0,3.903152,0.006,4.003233,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.207912,0.0,0.978148
+Place_SnackBox,06_Anchors,-3.639063,-3.542086,0.006,-0.469472,-0.882948,0.0,3.639063,0.006,3.542086,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,0.469472,0.0,0.882948
+Place_Towel,06_Anchors,3.945,0.9,0.45,-1.0,-0.0,0.0,-3.945,0.45,-0.9,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,1.0,0.0,0.0
+Place_UmbrellaClosed,06_Anchors,1.05,5.45,0.08,0.0,-1.0,0.0,-1.05,0.08,-5.45,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Place_UmbrellaStand,06_Anchors,1.05,5.45,0.0,0.0,-1.0,0.0,-1.05,0.0,-5.45,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Puddle_Land,06_Anchors,2.83,-1.49,0.0,0.0,1.0,0.0,-2.83,0.0,1.49,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Puddle_Takeoff,06_Anchors,2.83,-2.31,0.0,0.0,1.0,0.0,-2.83,0.0,2.31,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Run_00,06_Anchors,0.0,-10.2,0.0,1.0,-0.0,0.0,-0.0,0.0,10.2,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-1.0,0.0,0.0
+Run_01,06_Anchors,1.6955,-9.9637,0.0,0.961882,0.273466,0.0,-1.6955,0.0,9.9637,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.961882,0.0,-0.273466
+Run_02,06_Anchors,3.2617,-9.2727,0.0,0.850433,0.526084,0.0,-3.2617,0.0,9.2727,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.850433,0.0,-0.526084
+Run_03,06_Anchors,4.5793,-8.1797,0.0,0.674149,0.738595,0.0,-4.5793,0.0,8.1797,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.674149,0.0,-0.738595
+Run_04,06_Anchors,5.5477,-6.7681,0.0,0.446471,0.894798,0.0,-5.5477,0.0,6.7681,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.446471,0.0,-0.894798
+Run_05,06_Anchors,6.0933,-5.1455,0.0,0.184755,0.982785,0.0,-6.0933,0.0,5.1455,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.184755,0.0,-0.982785
+Run_06,06_Anchors,6.2,-3.4347,0.0,0.0,1.0,0.0,-6.2,0.0,3.4347,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.0,0.0,-1.0
+Run_07,06_Anchors,6.2,-1.7174,0.0,0.0,1.0,0.0,-6.2,0.0,1.7174,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.0,0.0,-1.0
+Run_08,06_Anchors,6.2,0.0,0.0,0.0,1.0,0.0,-6.2,0.0,-0.0,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.0,0.0,-1.0
+Run_09,06_Anchors,6.2,1.7174,0.0,0.0,1.0,0.0,-6.2,0.0,-1.7174,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.0,0.0,-1.0
+Run_10,06_Anchors,6.2,3.4347,0.0,0.0,1.0,0.0,-6.2,0.0,-3.4347,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.0,0.0,-1.0
+Run_11,06_Anchors,6.0933,5.1455,0.0,-0.184755,0.982785,0.0,-6.0933,0.0,-5.1455,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.184755,0.0,-0.982785
+Run_12,06_Anchors,5.5477,6.7681,0.0,-0.446471,0.894798,0.0,-5.5477,0.0,-6.7681,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.446471,0.0,-0.894798
+Run_13,06_Anchors,4.5793,8.1797,0.0,-0.674149,0.738595,0.0,-4.5793,0.0,-8.1797,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.674149,0.0,-0.738595
+Run_14,06_Anchors,3.2617,9.2727,0.0,-0.850433,0.526084,0.0,-3.2617,0.0,-9.2727,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.850433,0.0,-0.526084
+Run_15,06_Anchors,1.6955,9.9637,0.0,-0.961882,0.273466,0.0,-1.6955,0.0,-9.9637,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.961882,0.0,-0.273466
+Run_16,06_Anchors,0.0,10.2,0.0,-1.0,-0.0,0.0,-0.0,0.0,-10.2,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),1.0,0.0,0.0
+Run_17,06_Anchors,-1.6955,9.9637,0.0,-0.961882,-0.273466,0.0,1.6955,0.0,-9.9637,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.961882,0.0,0.273466
+Run_18,06_Anchors,-3.2617,9.2727,0.0,-0.850433,-0.526084,0.0,3.2617,0.0,-9.2727,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.850433,0.0,0.526084
+Run_19,06_Anchors,-4.5793,8.1797,0.0,-0.674149,-0.738595,0.0,4.5793,0.0,-8.1797,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.674149,0.0,0.738595
+Run_20,06_Anchors,-5.5477,6.7681,0.0,-0.446471,-0.894798,0.0,5.5477,0.0,-6.7681,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.446471,0.0,0.894798
+Run_21,06_Anchors,-6.0933,5.1455,0.0,-0.184755,-0.982785,0.0,6.0933,0.0,-5.1455,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.184755,0.0,0.982785
+Run_22,06_Anchors,-6.2,3.4347,0.0,-0.0,-1.0,0.0,6.2,0.0,-3.4347,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.0,0.0,1.0
+Run_23,06_Anchors,-6.2,1.7174,0.0,-0.0,-1.0,0.0,6.2,0.0,-1.7174,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.0,0.0,1.0
+Run_24,06_Anchors,-6.2,0.0,0.0,-0.0,-1.0,0.0,6.2,0.0,-0.0,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.0,0.0,1.0
+Run_25,06_Anchors,-6.2,-1.7174,0.0,-0.0,-1.0,0.0,6.2,0.0,1.7174,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.0,0.0,1.0
+Run_26,06_Anchors,-6.2,-3.4347,0.0,-0.0,-1.0,0.0,6.2,0.0,3.4347,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),0.0,0.0,1.0
+Run_27,06_Anchors,-6.0933,-5.1455,0.0,0.184755,-0.982785,0.0,6.0933,0.0,5.1455,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.184755,0.0,0.982785
+Run_28,06_Anchors,-5.5477,-6.7681,0.0,0.446471,-0.894798,0.0,5.5477,0.0,6.7681,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.446471,0.0,0.894798
+Run_29,06_Anchors,-4.5793,-8.1797,0.0,0.674149,-0.738595,0.0,4.5793,0.0,8.1797,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.674149,0.0,0.738595
+Run_30,06_Anchors,-3.2617,-9.2727,0.0,0.850433,-0.526084,0.0,3.2617,0.0,9.2727,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.850433,0.0,0.526084
+Run_31,06_Anchors,-1.6955,-9.9637,0.0,0.961882,-0.273466,0.0,1.6955,0.0,9.9637,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,CCW closed running loop (Run_00 -> Run_31 -> Run_00),-0.961882,0.0,0.273466
+Seat_Bench,06_Anchors,3.96,0.48,0.45,-1.0,-0.0,0.0,-3.96,0.45,-0.48,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,1.0,0.0,0.0
+Seat_Picnic,06_Anchors,-3.23,-3.84,0.01,0.990268,0.139173,0.0,3.23,0.01,3.84,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.990268,0.0,-0.139173
+Shelter_Center,06_Anchors,0.0,6.5,0.0,0.0,-1.0,0.0,-0.0,0.0,-6.5,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Shelter_Entry,06_Anchors,0.0,4.7,0.0,0.0,1.0,0.0,-0.0,0.0,-4.7,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+Spot_Bird,06_Anchors,-2.37,-6.8,1.26,0.0,-1.0,0.0,2.37,1.26,6.8,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,1.0
+Spot_Cat,06_Anchors,-4.1,3.08,0.38,0.945519,-0.325568,0.0,4.1,0.38,-3.08,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.945519,0.0,0.325568
+Swing_Approach,06_Anchors,-3.65,-1.25,0.0,0.0,1.0,0.0,3.65,0.0,1.25,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-0.0,0.0,-1.0
+TrashBin_Approach,06_Anchors,4.075,2.16,0.0,1.0,-0.0,0.0,-4.075,0.0,-2.16,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,,-1.0,0.0,0.0
+Vend_Approach,06_Anchors,3.67,2.95,0.0,0.0,1.0,0.0,-3.67,0.0,-2.95,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Look north. Right hand selects the highlighted top row drink.,-0.0,0.0,-1.0
+Vend_Select,BG_VendingMachine,3.7956,3.3442,1.2328,0.0,-1.0,0.0,-3.7956,1.2328,-3.3442,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,"Touch point on the illustrated drink, not a separate button.",-0.0,0.0,1.0
+Vend_Pickup,BG_VendingMachine,3.63,3.3212,0.5428,0.0,-1.0,0.0,-3.63,0.5428,-3.3212,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Bottle grip in front of the lower panel. Crouch before pickup.,-0.0,0.0,1.0
+Vend_Queue,06_Anchors,2.64,2.37,0.0,0.0,1.0,0.0,-2.64,0.0,-2.37,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Turn off the central path here.,-0.0,0.0,-1.0
+Recycle_Slot,06_Anchors,4.495,2.0,0.68,-1.0,-0.0,0.0,-4.495,0.68,-2.0,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,"Empty bottle return, west face.",1.0,0.0,0.0
+Puddle_Start,06_Anchors,2.83,-3.55,0.0,0.0,1.0,0.0,-2.83,0.0,3.55,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Begin the approach after the rain.,-0.0,0.0,-1.0
+Puddle_Stop,06_Anchors,2.83,-0.68,0.0,0.0,1.0,0.0,-2.83,0.0,0.68,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Recover balance after landing.,-0.0,0.0,-1.0
+Dash_Stop,06_Anchors,1.05,-6.24,0.0,0.0,-1.0,0.0,-1.05,0.0,6.24,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Ease out over the last 1.74 m.,-0.0,0.0,1.0
+Warmup,06_Anchors,0.0,-5.72,0.0,0.0,1.0,0.0,-0.0,0.0,5.72,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Turn towards the pavilion and warm up.,-0.0,0.0,-1.0
+Cat_View,06_Anchors,-3.45,2.93,0.0,-0.981627,-0.190809,0.0,3.45,0.0,-2.93,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Look at the stump outside the swing arc.,0.981627,0.0,0.190809
+Cool_Down,06_Anchors,2.38,0.45,0.0,1.0,-0.0,0.0,-2.38,0.0,-0.45,meters,"Blender XYZ to Unity (-X, Z, -Y), keep imported root rotation",None,Static,Slow walk before sitting.,-1.0,0.0,0.0

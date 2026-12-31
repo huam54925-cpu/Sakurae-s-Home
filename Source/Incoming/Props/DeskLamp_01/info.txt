@@ -1,0 +1,9 @@
+Asset: DeskLamp_01
+Style: Japanese healing pastel anime (PinkCompanion_URP 0.8.0)
+Units: 1 unit = 1 meter, Y-up, +Z forward, root scale (1,1,1)
+Dimensions (approx): 19.0 x 36.0 x 19.0 cm
+Triangles: 3612
+Texture: DeskLamp_01_BaseColor.png (1024x1024, sRGB)
+Movable/Named Parts: DeskLamp_Base, DeskLamp_StemLow, DeskLamp_Joint, DeskLamp_StemTop, Switch (movable), Shade (pivoting), Bulb (glowing)
+Grip Node: None (tabletop)
+Source: Original procedural modeling in Blender 4.2.0

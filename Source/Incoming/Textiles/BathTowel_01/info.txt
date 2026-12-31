@@ -1,0 +1,9 @@
+Asset: BathTowel_01
+Style: Japanese healing pastel anime (PinkCompanion_URP 0.8.0)
+Units: 1 unit = 1 meter, Y-up, +Z forward, root scale (1,1,1)
+Dimensions (approx): Folded 36x10x25 cm / Hanging 56x64x7 cm
+Triangles: Folded:184, Hanging:1928
+Texture: BathTowel_01_BaseColor.png (1024x1024, sRGB)
+Movable/Named Parts: BathTowel_Layer_0/1 (Folded), BathTowel_Hanging (Hanging)
+Grip Node: Grip
+Source: Original procedural modeling in Blender 4.2.0
