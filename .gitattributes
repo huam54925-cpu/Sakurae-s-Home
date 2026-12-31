@@ -1,0 +1,13 @@
+* -text
+*.cs text eol=lf
+*.java text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+*.fbx binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.bin binary
+*.mp4 binary

@@ -1,0 +1,6 @@
+Low Poly Lake Scene
+Author: EdwinRC (https://sketchfab.com/Edwin3D)
+Source: https://sketchfab.com/3d-models/low-poly-lake-scene-5fa5d2f996ef472fa41baafe79f64ec2
+License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+For PinkCompanion the original GLB landscape, cabin, wooden pier, wildlife and boat were adapted to a pastel palette. The shore deck was widened and leveled, underwater geometry was omitted, and the water, sky, lighting and distant hills were replaced or added.

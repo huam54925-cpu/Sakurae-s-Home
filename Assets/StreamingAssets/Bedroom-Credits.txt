@@ -1,0 +1,7 @@
+Pink Bedroom (MiSide)
+By zHairezt (https://sketchfab.com/zHairezt)
+Source: https://sketchfab.com/3d-models/pink-bedroom-miside-a912fef978f34d15bb2ff6f832444390
+License as supplied in the GLB: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Local adaptation for PinkCompanion: coordinate and scale conversion, regrouped geometry, baked contact shading, mobile texture compression, flat tints for missing images, adjusted glass and foliage and new lighting. View-dependent highlight planes omitted.

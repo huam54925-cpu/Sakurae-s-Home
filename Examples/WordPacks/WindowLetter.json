@@ -1,0 +1,40 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_window_letter",
+  "name": "写给窗边的信",
+  "version": "1.0.0",
+  "scenes": [
+    {
+      "id": "letter",
+      "title": "信封上的字",
+      "category": "日常",
+      "place": "不限",
+      "season": "不限",
+      "state": "平常",
+      "style": "口语",
+      "lines": ["假如我给风写信，地址那一栏该怎么填呀？"],
+      "choices": [
+        {"id": "addr", "label": "窗户左边", "lines": ["那我把窗户留一条缝，刚够它把回信塞进来。"], "next": "reply"},
+        {"id": "travel", "label": "写上四季", "lines": ["地址这么长，邮差要走整整一年呢。"]},
+        {"id": "together", "label": "我帮你念", "lines": ["好，那我负责听。漏掉一个字，我就替你补上。"]}
+      ],
+      "presentation": {"mood": "Curious", "action": "TiltHead", "keepCurrentPose": false}
+    },
+    {
+      "id": "reply",
+      "title": "风的回信",
+      "category": "诗笺",
+      "place": "不限",
+      "season": "不限",
+      "state": "平常",
+      "style": "三行诗",
+      "lines": ["窗纸轻响", "风的回信", "只写了一个逗号"],
+      "choices": [
+        {"id": "listen", "label": "它还在想", "lines": ["我等一等。", "句号可以晚一点到。"]},
+        {"id": "sign", "label": "添上名字", "lines": ["风的名字……念出来，倒像是在吹口哨。"]},
+        {"id": "retry", "label": "换个地址", "lines": ["好，这回我把信封翻个面。"], "next": "letter"}
+      ],
+      "presentation": {"mood": "Smile", "keepCurrentPose": true}
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Level 4 (Miside)
+Author: Ghost73 (https://sketchfab.com/Ghost73_2)
+Source: https://sketchfab.com/3d-models/level-4-miside-e3e4288237864cb39285f3376e024e6f
+License listed in the supplied GLB: CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Local adaptation for the PinkCompanion preview uses the supplied archive's original glTF and images. The living room, kitchen and bathroom were isolated, converted to Unity coordinates, batched by surface, recolored using a pastel shader and fitted with walkable areas and cameras. Original character objects were omitted.
+This attribution identifies the supplied scene and does not grant rights in other content.
