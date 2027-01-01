@@ -1,0 +1,21 @@
+{
+  "scenes": 34,
+  "branches": 102,
+  "keep": 97,
+  "revise": 5,
+  "empty_alternative": 36,
+  "viewed_alternatives": 0,
+  "sft_candidates": 49,
+  "deferred": 23,
+  "regression": 30,
+  "rewritten_pairs": 4,
+  "active_dpo": 0,
+  "automatic_training": false,
+  "trained": false,
+  "edited_text_in_game": [
+    "biscuit_a",
+    "biscuit_b",
+    "heart_c",
+    "sky_a"
+  ]
+}

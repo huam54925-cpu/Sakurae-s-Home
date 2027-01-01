@@ -1,0 +1,23 @@
+{"id": "leaf_a", "group_id": "leaf", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["热不等于着急，后半句偏通用"], "source": "reviews.jsonl"}
+{"id": "lantern_a", "group_id": "lantern", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["选中句从同情境的早版开场重配，先分开复核"], "source": "reviews.jsonl"}
+{"id": "lantern_b", "group_id": "lantern", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["选中句从同情境的早版开场重配，先分开复核"], "source": "reviews.jsonl"}
+{"id": "lantern_c", "group_id": "lantern", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["选中句从同情境的早版开场重配，先分开复核"], "source": "reviews.jsonl"}
+{"id": "bookmark_b", "group_id": "bookmark", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["选中句从同情境的早版开场重配，先分开复核"], "source": "reviews.jsonl"}
+{"id": "bookmark_c", "group_id": "bookmark", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["过长且重复求确认", "选中句从同情境的早版开场重配，先分开复核", "超过本次润色软上限"], "source": "reviews.jsonl"}
+{"id": "map_b", "group_id": "map", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["双方都想绕湖，语气却像在迁就"], "source": "reviews.jsonl"}
+{"id": "ribbon_b", "group_id": "ribbon", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["泛泛接梗"], "source": "reviews.jsonl"}
+{"id": "curtain_a", "group_id": "curtain", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["两个着连用"], "source": "reviews.jsonl"}
+{"id": "curtain_c", "group_id": "curtain", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["通用陪伴尾句"], "source": "reviews.jsonl"}
+{"id": "path_c", "group_id": "path", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["刚答应休息又劝慢走"], "source": "reviews.jsonl"}
+{"id": "photo_a", "group_id": "photo", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["甜度与距离待定"], "source": "reviews.jsonl"}
+{"id": "yarn_b", "group_id": "yarn", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["搭配生硬"], "source": "reviews.jsonl"}
+{"id": "pulloff_c", "group_id": "pulloff", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["关心没有落到玩家身上"], "source": "reviews.jsonl"}
+{"id": "sheet_a", "group_id": "sheet", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["已提出帮助，反问多余"], "source": "reviews.jsonl"}
+{"id": "sheet_c", "group_id": "sheet", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["让手酸的人整天不动反应过度"], "source": "reviews.jsonl"}
+{"id": "stones_b", "group_id": "stones", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["还没有扔第一颗"], "source": "reviews.jsonl"}
+{"id": "rail_a", "group_id": "rail", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["自然一点的意思略含混"], "source": "reviews.jsonl"}
+{"id": "film_b", "group_id": "film", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["休息套话可简化"], "source": "reviews.jsonl"}
+{"id": "steps_b", "group_id": "steps", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["夸奖回应过于郑重"], "source": "reviews.jsonl"}
+{"id": "steps_c", "group_id": "steps", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["重复坐着歇着陪着"], "source": "reviews.jsonl"}
+{"id": "petal_a", "group_id": "petal", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["玩家已经猜过"], "source": "reviews.jsonl"}
+{"id": "petal_b", "group_id": "petal", "train_allowed": false, "rag_allowed": false, "review_status": "candidate", "reasons": ["拿掉会看到答案，猜不出的表述含混"], "source": "reviews.jsonl"}

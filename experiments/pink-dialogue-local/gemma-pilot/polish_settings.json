@@ -1,0 +1,23 @@
+{
+  "model": "gemma4/e4b-it-q4_K_M",
+  "digest": "sha256:370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+  "adapter": null,
+  "sampling": {
+    "temperature": 0.68,
+    "top_p": 0.9,
+    "top_k": 45,
+    "min_p": 0.04,
+    "repeat_penalty": 1.03,
+    "stream": false,
+    "cache_prompt": true,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_tokens": 64,
+    "stop": [
+      "\n"
+    ]
+  },
+  "seconds": 26.6,
+  "peak_mib": 3231
+}
