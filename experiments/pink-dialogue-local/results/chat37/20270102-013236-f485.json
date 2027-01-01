@@ -1,0 +1,12 @@
+{
+  "tasks": 111,
+  "finished": 111,
+  "load_s": 5.796,
+  "total_s": 192.834,
+  "gpu": {
+    "samples": 374,
+    "first_mib": 0,
+    "max_mib": 0,
+    "last_mib": 0
+  }
+}

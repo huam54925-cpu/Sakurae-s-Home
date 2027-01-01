@@ -1,0 +1,343 @@
+{
+  "history": {
+    "full": {
+      "revised": 107,
+      "verbatim": 13
+    },
+    "replay": {
+      "revised": 31,
+      "verbatim": 5
+    },
+    "old_format": 70,
+    "same_not_happened": 1,
+    "old_starts_woba": 33,
+    "old_over28": 45
+  },
+  "test_branches": 36,
+  "extra_probe": "p01_story",
+  "user_evaluation": null,
+  "reviewer": "Codex, same-task editorial screening, not independent human review",
+  "codes": {
+    "A": "原句可用",
+    "M": "需要润色",
+    "T": "语气不合",
+    "L": "前提或逻辑",
+    "R": "人物错位",
+    "D": "答非所问",
+    "W": "语病或措辞",
+    "F": "格式未过"
+  },
+  "old": {
+    "n": 108,
+    "format_pass": 59,
+    "first_format": 21,
+    "first_hit": 3,
+    "first_passing_format_hit": 3,
+    "any_hit": 5,
+    "all_fail_ids": [
+      "st01_1_a",
+      "st01_1_b",
+      "st01_1_c",
+      "st66_1_a",
+      "st66_1_b",
+      "sf176_a",
+      "sf176_c",
+      "sf211_c",
+      "nt086_a",
+      "nt086_b",
+      "nt086_c",
+      "nt126_a",
+      "nt126_b",
+      "nt126_c",
+      "sc036_a",
+      "sc036_b",
+      "sc036_c",
+      "sc126_a",
+      "sc126_b",
+      "gs011_a",
+      "gs011_b",
+      "gs011_c",
+      "gs086_a",
+      "gs086_b",
+      "gs086_c",
+      "mm036_a",
+      "mm036_b",
+      "mm036_c",
+      "mm076_a",
+      "mm076_b",
+      "mm076_c"
+    ],
+    "two_hit": 4,
+    "hit_counts": {
+      "0": 31,
+      "1": 3,
+      "2": 2
+    },
+    "grades": {
+      "F": 49,
+      "L": 21,
+      "M": 6,
+      "D": 14,
+      "W": 9,
+      "A": 7,
+      "R": 2
+    },
+    "first_grades": {
+      "F": 15,
+      "L": 9,
+      "M": 1,
+      "W": 2,
+      "A": 3,
+      "R": 1,
+      "D": 5
+    },
+    "starts_ni": 7,
+    "starts_woba": 25,
+    "distinct": 108,
+    "probe": [
+      "L"
+    ],
+    "by_category": {
+      "共同回忆": 0,
+      "夜间清醒生活": 0,
+      "朋友与来访": 0,
+      "沙发与居家陪伴": 3,
+      "电脑与电视": 1,
+      "连续剧情": 1
+    },
+    "sessions": [
+      {
+        "tasks": 72,
+        "finished": 72,
+        "load_s": 14.077,
+        "total_s": 208.334,
+        "gpu": {
+          "samples": 408,
+          "first_mib": 0,
+          "max_mib": 4205,
+          "last_mib": 0
+        }
+      }
+    ],
+    "by_candidate_hit": [
+      3,
+      2,
+      2
+    ],
+    "pair_hits": {
+      "12": 4,
+      "13": 4,
+      "23": 4
+    },
+    "complete_scenes": 0,
+    "stop_on_hit_requests": 101
+  },
+  "cpu37": {
+    "n": 108,
+    "format_pass": 107,
+    "first_format": 35,
+    "first_hit": 3,
+    "first_passing_format_hit": 3,
+    "any_hit": 7,
+    "all_fail_ids": [
+      "st01_1_a",
+      "st01_1_b",
+      "st01_1_c",
+      "st66_1_a",
+      "st66_1_b",
+      "sf176_c",
+      "sf211_a",
+      "sf211_b",
+      "sf211_c",
+      "nt086_a",
+      "nt086_b",
+      "nt086_c",
+      "nt126_a",
+      "nt126_c",
+      "sc036_a",
+      "sc036_b",
+      "sc036_c",
+      "sc126_c",
+      "gs011_a",
+      "gs011_b",
+      "gs011_c",
+      "gs086_a",
+      "gs086_b",
+      "gs086_c",
+      "mm036_a",
+      "mm036_b",
+      "mm036_c",
+      "mm076_a",
+      "mm076_c"
+    ],
+    "two_hit": 6,
+    "hit_counts": {
+      "0": 29,
+      "1": 7
+    },
+    "grades": {
+      "T": 40,
+      "D": 15,
+      "L": 12,
+      "M": 7,
+      "W": 20,
+      "A": 7,
+      "R": 6,
+      "F": 1
+    },
+    "first_grades": {
+      "T": 12,
+      "D": 7,
+      "W": 6,
+      "A": 3,
+      "F": 1,
+      "L": 3,
+      "M": 3,
+      "R": 1
+    },
+    "starts_ni": 53,
+    "starts_woba": 0,
+    "distinct": 108,
+    "probe": [
+      "T",
+      "W",
+      "L"
+    ],
+    "by_category": {
+      "共同回忆": 1,
+      "夜间清醒生活": 1,
+      "朋友与来访": 0,
+      "沙发与居家陪伴": 2,
+      "电脑与电视": 2,
+      "连续剧情": 1
+    },
+    "sessions": [
+      {
+        "tasks": 111,
+        "finished": 111,
+        "load_s": 13.749,
+        "total_s": 240.536,
+        "gpu": {
+          "samples": 466,
+          "first_mib": 0,
+          "max_mib": 0,
+          "last_mib": 0
+        }
+      }
+    ],
+    "by_candidate_hit": [
+      3,
+      3,
+      1
+    ],
+    "pair_hits": {
+      "12": 6,
+      "13": 4,
+      "23": 4
+    },
+    "complete_scenes": 0,
+    "stop_on_hit_requests": 99,
+    "first36_request_s": 110.43,
+    "first_two36_request_s": 163.26,
+    "median_request_s": 1.648,
+    "time36_request_s": 218.07
+  },
+  "chat37": {
+    "n": 108,
+    "format_pass": 106,
+    "first_format": 36,
+    "first_hit": 11,
+    "first_passing_format_hit": 11,
+    "any_hit": 25,
+    "all_fail_ids": [
+      "st01_1_b",
+      "st66_1_b",
+      "sf176_c",
+      "sf211_b",
+      "sf211_c",
+      "nt126_a",
+      "nt126_b",
+      "gs011_a",
+      "gs086_b",
+      "mm036_b",
+      "mm076_c"
+    ],
+    "two_hit": 23,
+    "hit_counts": {
+      "1": 15,
+      "0": 11,
+      "2": 10
+    },
+    "grades": {
+      "A": 35,
+      "M": 40,
+      "D": 6,
+      "W": 10,
+      "L": 9,
+      "T": 2,
+      "F": 2,
+      "R": 4
+    },
+    "first_grades": {
+      "A": 11,
+      "D": 3,
+      "M": 15,
+      "L": 4,
+      "T": 1,
+      "W": 1,
+      "R": 1
+    },
+    "starts_ni": 3,
+    "starts_woba": 0,
+    "distinct": 108,
+    "probe": [
+      "M",
+      "M",
+      "A"
+    ],
+    "by_category": {
+      "共同回忆": 4,
+      "夜间清醒生活": 4,
+      "朋友与来访": 4,
+      "沙发与居家陪伴": 3,
+      "电脑与电视": 6,
+      "连续剧情": 4
+    },
+    "sessions": [
+      {
+        "tasks": 111,
+        "finished": 111,
+        "load_s": 5.796,
+        "total_s": 192.834,
+        "gpu": {
+          "samples": 374,
+          "first_mib": 0,
+          "max_mib": 0,
+          "last_mib": 0
+        }
+      }
+    ],
+    "by_candidate_hit": [
+      11,
+      16,
+      8
+    ],
+    "pair_hits": {
+      "12": 23,
+      "13": 18,
+      "23": 19
+    },
+    "complete_scenes": 3,
+    "stop_on_hit_requests": 74,
+    "first36_request_s": 92.54,
+    "first_two36_request_s": 136.01,
+    "median_request_s": 1.319,
+    "time36_request_s": 178.61
+  },
+  "paired_A_B_any": {
+    "01": 19,
+    "00": 10,
+    "11": 6,
+    "10": 1
+  }
+}

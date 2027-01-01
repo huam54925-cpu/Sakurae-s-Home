@@ -1,0 +1,12 @@
+{
+  "total_release_utterances": 5000,
+  "local_model_generated_total": 132,
+  "local_model_batch_generated": 120,
+  "local_model_pilot_generated": 12,
+  "local_model_verbatim_adopted": 13,
+  "local_model_revised_by_agent": 107,
+  "agent_authored_and_reviewed": 4880,
+  "combinatorial_generated": 0,
+  "rejected_or_discarded": 119,
+  "notes": "12 pilot calibration branches were excluded from release; among 120 batch single-branch local model generations, 13 were adopted verbatim and 107 were revised by agent with full before/after records in audit/local_edits.jsonl; 0 combinatorial/template-swapped utterances."
+}

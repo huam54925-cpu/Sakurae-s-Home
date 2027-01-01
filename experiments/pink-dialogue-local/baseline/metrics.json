@@ -1,0 +1,54 @@
+{
+  "model": "gpt-oss-20b-abliterated:Q4_K_M",
+  "sha256": "67cbe975b6d742aa022cde70e571ee1e6dd24966d8171a4c5599492d43ee16f3",
+  "method": "frozen GGUF + sparse output.weight LoRA, teacher forcing, all-vocab CE",
+  "seed": 1230,
+  "rank": 8,
+  "alpha": 8,
+  "lr_B": 0.001,
+  "lr_A": 0.000125,
+  "weight_decay": 0.01,
+  "batch_target_tokens": 96,
+  "train_examples": 696,
+  "valid_examples": 56,
+  "train_tokens": 14357,
+  "valid_tokens": 1247,
+  "updated_vocab": 1393,
+  "parameters": 34184,
+  "base_top1_all": 0.32478851079940796,
+  "epochs": [
+    {
+      "epoch": 0,
+      "train_nll": 3.367100477218628,
+      "valid_nll": 3.590092420578003,
+      "valid_ppl": 36.23742485546959
+    },
+    {
+      "epoch": 1,
+      "train_nll": 3.3458240032196045,
+      "valid_nll": 3.5710573196411133,
+      "valid_ppl": 35.554165402592325
+    },
+    {
+      "epoch": 2,
+      "train_nll": 3.2678065299987793,
+      "valid_nll": 3.55163836479187,
+      "valid_ppl": 34.87040115042473
+    },
+    {
+      "epoch": 3,
+      "train_nll": 3.20711088180542,
+      "valid_nll": 3.5429017543792725,
+      "valid_ppl": 34.56707897382365
+    },
+    {
+      "epoch": 4,
+      "train_nll": 3.15398907661438,
+      "valid_nll": 3.535115957260132,
+      "valid_ppl": 34.29899170074707
+    }
+  ],
+  "chosen": 4,
+  "parent_sha256": "7e7d54408bfeeace004c9675b51ae022c7a101e17cb0d080b0408ecb6684cdf9",
+  "optimizer_reset": true
+}

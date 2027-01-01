@@ -1,0 +1,27 @@
+{
+  "model": "gemma4/e4b-it-q4_K_M",
+  "digest": "sha256:370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+  "layers": 0,
+  "threads": 6,
+  "sampling": {
+    "max_tokens": 54,
+    "temperature": 0.72,
+    "top_p": 0.91,
+    "top_k": 45,
+    "min_p": 0.04,
+    "repeat_penalty": 1.03,
+    "stream": false,
+    "cache_prompt": true,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "stop": [
+      "\n"
+    ]
+  },
+  "jobs_digest": "65a6b5eb515092d629218908d76ea4df0c98168d4f8182190bc8fe07d63746c9",
+  "prefix": "写一段中文游戏对白的最后一句。你是小粉，和老朋友闲聊，有自己的小脾气，会接梗。\n对方提议的事还没做。直接接他的话，别复述或替他行动。被夸就以被夸的人回应。\n只给小粉嘴里说出来的话，约十六个字，最多二十六字。不要解释、旁白、引号、称呼或标签。\n下面两段只示范语气：\n小粉：糟了。我给抱枕留的座位，好像比给你的还大。\n好友：让它坐中间\n小粉：那它可得坐直一点，别老往你那边倒。\n小粉：照片里有海，有电车，咱们也得留点痕迹。\n好友：我来喊三二一\n小粉：那我听到三就笑。你一数到二，我就忍不住了。\n现在接这段：\n",
+  "api": "v1/chat/completions",
+  "version": 1,
+  "prompt_digest": "d5ccf7e3ec1fb3c4f170cac46250eb8d53cc580cfc6f367122dbea0bbf535230"
+}
