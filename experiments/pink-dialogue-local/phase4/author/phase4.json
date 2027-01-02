@@ -1,0 +1,5383 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_gemma_phase4",
+  "name": "小粉·第四册·今天听我的",
+  "version": "0.1.1",
+  "scenes": [
+    {
+      "id": "ph4_004",
+      "title": "长袜的第二份差事",
+      "category": "日常",
+      "place": "卧室地毯边",
+      "season": "不限",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "你瞧我给椅子腿穿的这只袜子，是不是挺暖和的？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_004_a",
+          "label": "真合脚",
+          "lines": [
+            "这只袜子可不是随便挑的哦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_004_b",
+          "label": "穿完了吗",
+          "lines": [
+            "就这一只够了，先试试看它会不会滑呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_004_c",
+          "label": "椅子也怕冷",
+          "lines": [
+            "我这手也有点凉呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_005",
+      "title": "茶印地图",
+      "category": "日常",
+      "place": "卧室窗边小桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我打算把这些茶印当成迷宫，看看能画出什么新大陆来呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_005_a",
+          "label": "画好了吗",
+          "lines": [
+            "还没呢，我得先好好研究一下这些印子呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_005_b",
+          "label": "别弄脏桌子",
+          "lines": [
+            "我只在杯垫上画呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_005_c",
+          "label": "我能起名字吗",
+          "lines": [
+            "你有什么好听的名字吗？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_r004",
+      "title": "早上的小抄",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我一睁眼就得把脑子里冒出来的东西记在纸条上呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r004_a",
+          "label": "怕忘了吗",
+          "lines": [
+            "不然就真忘了呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r004_b",
+          "label": "给我看看",
+          "lines": [
+            "这个是我的小秘密。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r004_c",
+          "label": "每天都写吗",
+          "lines": [
+            "只有特别想说的话才会写下来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_007",
+      "title": "给抽屉铺底",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我把这块软布垫在发夹抽屉里，免得清早有声音。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_007_a",
+          "label": "用哪块布",
+          "lines": [
+            "就用我那块旧手帕吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_007_b",
+          "label": "听得见吗",
+          "lines": [
+            "安静多了，你听听看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_007_c",
+          "label": "这么怕吵",
+          "lines": [
+            "我就是喜欢那种安静的早晨呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_008",
+      "title": "毛线没织成围巾",
+      "category": "日常",
+      "place": "卧室圆地毯旁",
+      "season": "冬",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这团毛线，我真该把它改成杯套才对吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_008_a",
+          "label": "接着织呀",
+          "lines": [
+            "改成杯套肯定比做围巾酷多了吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_008_b",
+          "label": "杯套多大",
+          "lines": [
+            "就我这个杯子大小就行了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_008_c",
+          "label": "教我起针",
+          "lines": [
+            "你想看我怎么织吗，我教你。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_009",
+      "title": "窗台上的刻度",
+      "category": "日常",
+      "place": "粉色房间窗边",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你瞅瞅，我的豆苗比昨天还高了呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_009_a",
+          "label": "天天量吗",
+          "lines": [
+            "我今天才想起要量一下它。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_009_b",
+          "label": "会开花吗",
+          "lines": [
+            "它能开花吗，我真有点好奇呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_009_c",
+          "label": "借我尺子",
+          "lines": [
+            "我先自己量一下，你等着。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_010",
+      "title": "翻到哪儿算哪儿",
+      "category": "日常",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我总喜欢先把拼图里的屋顶找出来看看呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_010_a",
+          "label": "边角更简单",
+          "lines": [
+            "我就是喜欢先看看那些好看的屋顶嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_010_b",
+          "label": "找到几块",
+          "lines": [
+            "我还没数呢，你先看看这块的边沿怎么样？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_010_c",
+          "label": "给我看看",
+          "lines": [
+            "看这里，这片屋顶的颜色最亮眼呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_011",
+      "title": "磨圆的肥皂",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我打算把这些小香皂头攒起来揉成一块新皂呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_011_a",
+          "label": "能粘紧吗",
+          "lines": [
+            "还真不知道能不能粘住呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_011_b",
+          "label": "丢掉省事",
+          "lines": [
+            "这些小头可不能浪费了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_011_c",
+          "label": "什么味道",
+          "lines": [
+            "柠檬那个味道，我超爱。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_012",
+      "title": "藏在裙边的小袋",
+      "category": "日常",
+      "place": "卧室地毯边",
+      "season": "不限",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "我这裙子上的小口袋，能刚好塞下这顶针呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_012_a",
+          "label": "装什么呢",
+          "lines": [
+            "你看，正好能装下我这枚顶针呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_012_b",
+          "label": "缝得真齐",
+          "lines": [
+            "这针脚我可没偷懒呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_012_c",
+          "label": "再缝一个吧",
+          "lines": [
+            "今天就到这儿了，我不想再动针了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_013",
+      "title": "早上换条分缝",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "镜子里这分缝，真让我有点不太认识自己呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_013_a",
+          "label": "挺好看的",
+          "lines": [
+            "嗯，这感觉有点新奇呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_013_b",
+          "label": "换回来吧",
+          "lines": [
+            "今晚再看看这新样子怎么样？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_013_c",
+          "label": "哪边更好",
+          "lines": [
+            "我更喜欢这个侧面的感觉。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_014",
+      "title": "瓶盖的去处",
+      "category": "日常",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我这瓶盖串起来，打算做个镇纸试试看。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_014_a",
+          "label": "压得住吗",
+          "lines": [
+            "我先拿张薄纸试试看？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_014_b",
+          "label": "给我一个",
+          "lines": [
+            "这串得保持完整才好看呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_014_c",
+          "label": "真会想",
+          "lines": [
+            "这镇纸肯定特别有意思吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_015",
+      "title": "每天多走一小段",
+      "category": "日常",
+      "place": "湖畔小径",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看这个弯道边，居然长了野薄荷。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_015_a",
+          "label": "你怎么认的",
+          "lines": [
+            "嗯，这味道闻起来特别清凉呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_015_b",
+          "label": "想摘点吗",
+          "lines": [
+            "我还是看着它自然地在那儿开着就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_015_c",
+          "label": "我也想看",
+          "lines": [
+            "走，我带你过去看看这个。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_016",
+      "title": "醒来先伸脚",
+      "category": "日常",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我的脚总是喜欢先探出被子看看冷不冷呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_016_a",
+          "label": "冷不冷",
+          "lines": [
+            "这会儿还没踩出去呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_016_b",
+          "label": "别磨蹭啦",
+          "lines": [
+            "再赖一会儿好不好呀？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_016_c",
+          "label": "我也这样",
+          "lines": [
+            "真巧，我们都有这种小习惯啊。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_017",
+      "title": "托盘往哪歪",
+      "category": "日常",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我这托盘左边垫了纸，你瞅瞅它歪不歪？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_017_a",
+          "label": "垫哪边了",
+          "lines": [
+            "左下角我垫了纸，你看它现在是不是稳多了？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_017_b",
+          "label": "平了吗",
+          "lines": [
+            "我得再垫个小纸片看看效果呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_017_c",
+          "label": "换个新的",
+          "lines": [
+            "我还是想试试这个方法。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_018",
+      "title": "听纸变脆",
+      "category": "日常",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你听到了吗，这薄纸被我揉起来的声音好特别。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_018_a",
+          "label": "有区别吗",
+          "lines": [
+            "这声音比别的纸脆多了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_018_b",
+          "label": "别揉了",
+          "lines": [
+            "行，我不揉了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_018_c",
+          "label": "还挺解闷",
+          "lines": [
+            "比我想象的还有趣呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_019",
+      "title": "被搁下的练习",
+      "category": "日常",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我的左手写出来的这些字，简直像小虫子爬过一样呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_019_a",
+          "label": "再练一行",
+          "lines": [
+            "我先歇会儿，再试试看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_019_b",
+          "label": "我看挺好",
+          "lines": [
+            "你真觉得这些歪歪扭扭的还好看呢？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_019_c",
+          "label": "为什么练",
+          "lines": [
+            "我就是想看看换个手会不会有不一样的地方呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_020",
+      "title": "只剩下空罐",
+      "category": "日常",
+      "place": "粉色房间小桌旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我给这个空果酱罐装了彩笔，你看它是不是挺可爱的。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_020_a",
+          "label": "贴纸别撕",
+          "lines": [
+            "这个罐子原样放着，感觉它还挺好看的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_020_b",
+          "label": "味道还在吗",
+          "lines": [
+            "果酱味道早就洗干净了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_020_c",
+          "label": "我也想要",
+          "lines": [
+            "下次我再给你弄一个，你想要什么颜色的呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_021",
+      "title": "不想收的垫子",
+      "category": "日常",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这软垫摆成圈子，像个小小的阅读岛呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_021_a",
+          "label": "能坐吗",
+          "lines": [
+            "你坐这边来，这个角度光线正好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_021_b",
+          "label": "挡路啦",
+          "lines": [
+            "我把它挪到一边去吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_021_c",
+          "label": "看完了没",
+          "lines": [
+            "还有一章没看完呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_022",
+      "title": "沿着墙找颜色",
+      "category": "日常",
+      "place": "粉色卧室台灯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这块粉色纸在灯光下和窗外看起来完全不一样呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_022_a",
+          "label": "更喜欢哪边",
+          "lines": [
+            "我更喜欢灯光下那种暖暖的粉色。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_022_b",
+          "label": "全都一样吧",
+          "lines": [
+            "你看这块纸在两种光下颜色变了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_022_c",
+          "label": "准备贴墙上",
+          "lines": [
+            "我只是想看看它在不同光下的变化罢了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_023",
+      "title": "天气瓶没动静",
+      "category": "日常",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这瓶子听不出什么声音，就听着窗外的雨声咯。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_023_a",
+          "label": "敲敲它",
+          "lines": [
+            "就这样听着雨声挺好的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_023_b",
+          "label": "听见了吗",
+          "lines": [
+            "这雨声还挺有意思的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_023_c",
+          "label": "真有耐心",
+          "lines": [
+            "我就是单纯发呆了，你别多想。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_024",
+      "title": "折角的小标签",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "看，这片干叶的标签角是不是挺显眼的呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_024_a",
+          "label": "写了什么",
+          "lines": [
+            "写了那个月份的字呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_024_b",
+          "label": "怎么不藏好",
+          "lines": [
+            "这样夹着才方便我下次一眼找到它啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_024_c",
+          "label": "挺整齐",
+          "lines": [
+            "我特意留的，你看清楚了吗？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_025",
+      "title": "睡前倒扣的杯",
+      "category": "日常",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我睡前总是把床头的空杯子倒扣着呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_025_a",
+          "label": "怕落灰吗",
+          "lines": [
+            "怕它积灰嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_025_b",
+          "label": "半夜喝什么",
+          "lines": [
+            "需要的时候我自己起来倒就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_025_c",
+          "label": "放着不管吧",
+          "lines": [
+            "这个杯子我还是习惯倒扣着呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_r001",
+      "title": "晒一晒布袋",
+      "category": "日常",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我把这个空布袋都翻过来了，里布怎么有点湿湿的呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r001_a",
+          "label": "放回去吧",
+          "lines": [
+            "等它彻底干透再说吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r001_b",
+          "label": "里面有东西吗",
+          "lines": [
+            "没有了，就这么晾着晒干就好了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r001_c",
+          "label": "我帮你拿着",
+          "lines": [
+            "你拿着也没关系，放着晒也行啊。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_r002",
+      "title": "指腹的金粉",
+      "category": "日常",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你看我指尖这点金光，是不是特别亮呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r002_a",
+          "label": "快去洗吧",
+          "lines": [
+            "再留一会儿，这金粉好漂亮呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r002_b",
+          "label": "是画上的吗",
+          "lines": [
+            "是刚从画上蹭下来的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r002_c",
+          "label": "别抹我脸上",
+          "lines": [
+            "那我让它就待在指尖上吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_r003",
+      "title": "想给本子换封面",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我打算拿张素纸把这本旧本子包起来试试看。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r003_a",
+          "label": "用花纸吧",
+          "lines": [
+            "素纸的质感才更适合它呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r003_b",
+          "label": "要我帮忙吗",
+          "lines": [
+            "我自己来就行，你别管着。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r003_c",
+          "label": "为什么换",
+          "lines": [
+            "就是觉得它有点旧了，想换个新气象。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph4_026",
+      "title": "早餐倒过来",
+      "category": "主意",
+      "place": "粉色房间矮桌旁",
+      "season": "不限",
+      "state": "早晨",
+      "style": "口语",
+      "lines": [
+        "我先挑个桃子咬一口怎么样？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_026_a",
+          "label": "先吃面包吧",
+          "lines": [
+            "不要嘛，我今天就是想先啃口桃子。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_026_b",
+          "label": "给我留一口",
+          "lines": [
+            "嗯，给你留个。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_026_c",
+          "label": "为什么呀",
+          "lines": [
+            "想吃点清爽的开个好头呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_027",
+      "title": "走一条窄路",
+      "category": "主意",
+      "place": "湖畔小径",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我们走那条更窄的路好不好？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_027_a",
+          "label": "宽路更近",
+          "lines": [
+            "我还是想走那条窄路看看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_027_b",
+          "label": "我得赶回去",
+          "lines": [
+            "行，你先回吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_027_c",
+          "label": "你带路",
+          "lines": [
+            "我先走着，你跟在我身后就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_028",
+      "title": "空着的花瓶",
+      "category": "主意",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这个空瓶子，我想单独给它一个位置呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_028_a",
+          "label": "插点花吧",
+          "lines": [
+            "不插，我先看看它自己长什么样。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_028_b",
+          "label": "放哪儿好",
+          "lines": [
+            "放在这个窗台边上最合适吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_028_c",
+          "label": "我能转一下吗",
+          "lines": [
+            "好，你转过来吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_r006",
+      "title": "换我定顺序",
+      "category": "主意",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我先来，要不你听我编个开场？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r006_a",
+          "label": "就你先吧",
+          "lines": [
+            "我从那棵歪脖子树开始讲吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r006_b",
+          "label": "想好结尾了吗",
+          "lines": [
+            "我还没想好呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r006_c",
+          "label": "我不想编了",
+          "lines": [
+            "那咱们就歇会儿吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_030",
+      "title": "用手撕的边",
+      "category": "主意",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你看这纸，咱们就一起把这小山撕起来？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_030_a",
+          "label": "我去拿剪刀",
+          "lines": [
+            "你不用拿剪刀，我就是要这些不规则的边。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_030_b",
+          "label": "我撕大山",
+          "lines": [
+            "那我来负责这片小的，你看着办吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_030_c",
+          "label": "开始吧",
+          "lines": [
+            "你先挑一下最想用的那种颜色呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_031",
+      "title": "低一点的风铃",
+      "category": "主意",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我得把这风铃挂低一点才好。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_031_a",
+          "label": "再高些吧",
+          "lines": [
+            "这样挂才方便我伸手够到呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_031_b",
+          "label": "要我帮忙挂吗",
+          "lines": [
+            "不用了，我弄得过来。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_031_c",
+          "label": "会吵吗",
+          "lines": [
+            "先轻轻摇一摇试试看它声音怎么样？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_032",
+      "title": "椅子朝湖面",
+      "category": "主意",
+      "place": "湖滨步道歇脚处",
+      "season": "不限",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "你坐这边吧，正好能看看湖面呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_032_a",
+          "label": "我想看小路",
+          "lines": [
+            "那你看看小路，我看着湖面也挺好的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_032_b",
+          "label": "为什么看湖",
+          "lines": [
+            "水面上的光影变化总是有意思的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_032_c",
+          "label": "我想站会",
+          "lines": [
+            "那我就在这里坐着，你站着就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_033",
+      "title": "今天不写名字",
+      "category": "主意",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我干脆只印个手印，不写名字了。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_033_a",
+          "label": "还是签上吧",
+          "lines": [
+            "手印就挺好的，不需要名字。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_033_b",
+          "label": "印在正面呢",
+          "lines": [
+            "背面就好，正面太显眼了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_033_c",
+          "label": "能印我的手吗",
+          "lines": [
+            "不，这幅画只留我的印记呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_034",
+      "title": "给下午换个开头",
+      "category": "主意",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "咱们不整理柜子了，玩点纸牌怎么样？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_034_a",
+          "label": "先收拾吧",
+          "lines": [
+            "先玩会儿再说，柜子等会收拾不就行。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_034_b",
+          "label": "玩什么",
+          "lines": [
+            "要不试试配对的那种？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_034_c",
+          "label": "我不想玩",
+          "lines": [
+            "行吧，那不玩啦，我把牌收起来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_035",
+      "title": "换个地方读",
+      "category": "主意",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这圆地毯上坐着会更舒服些吧？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_035_a",
+          "label": "回桌边吧",
+          "lines": [
+            "哎呀，书桌那边坐得腰好酸，我还是想换个姿势。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_035_b",
+          "label": "我拿靠垫",
+          "lines": [
+            "你拿的靠垫应该很舒服的吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_035_c",
+          "label": "不看了呢",
+          "lines": [
+            "那我就合上书，在这光里待一会儿吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_036",
+      "title": "不合规矩的画笔",
+      "category": "主意",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你拿牙刷蘸点色，我们一起甩出星星好不好？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_036_a",
+          "label": "怕弄脏桌子",
+          "lines": [
+            "你看，这张垫纸可就够大了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_036_b",
+          "label": "用笔点吧",
+          "lines": [
+            "我还是想试试用牙刷的感觉。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_036_c",
+          "label": "我来甩",
+          "lines": [
+            "你先看我怎么甩，再轮到你。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_038",
+      "title": "长椅那头的阴影",
+      "category": "主意",
+      "place": "小公园步道",
+      "season": "夏",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这儿晒得太热了，我们去阴凉那边坐吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_038_a",
+          "label": "刚才还想晒",
+          "lines": [
+            "其实我更喜欢这阴凉的地方。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_038_b",
+          "label": "我坐晒的那头",
+          "lines": [
+            "好吧，那你就坐在那边吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_038_c",
+          "label": "干脆别坐",
+          "lines": [
+            "不行，我想坐下歇歇脚，你就陪我待这儿吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_039",
+      "title": "纸船留在屋里",
+      "category": "主意",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "咱就拿这地毯当海，让小船漂起来？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_039_a",
+          "label": "放真水里吧",
+          "lines": [
+            "不行，我的小船怕水呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_039_b",
+          "label": "缺个码头",
+          "lines": [
+            "要不要把那个枕头当成我们的码头呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_039_c",
+          "label": "我当船长",
+          "lines": [
+            "船长你想让它去哪里漂呀？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_040",
+      "title": "不要照着描",
+      "category": "主意",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "今天我打算就凭印象把那个小陶碗画出来。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_040_a",
+          "label": "给你看一眼",
+          "lines": [
+            "不用看，我自己心里有它的形状。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_040_b",
+          "label": "画歪了呢",
+          "lines": [
+            "就让它歪着，这样更有味道了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_040_c",
+          "label": "也给我张纸",
+          "lines": [
+            "你也要试试吗？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_041",
+      "title": "我想占用桌角",
+      "category": "主意",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你那块桌角，能借我搭一下积木吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_041_a",
+          "label": "整张桌给你",
+          "lines": [
+            "整张桌？不用了，一小角就行。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_041_b",
+          "label": "别碰我的东西",
+          "lines": [
+            "我只搭我的，不会碰你的东西。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_041_c",
+          "label": "搭什么呀",
+          "lines": [
+            "我想搭个有拱门的小屋呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_042",
+      "title": "绕开最亮的灯",
+      "category": "主意",
+      "place": "小公园步道",
+      "season": "不限",
+      "state": "日落",
+      "style": "口语",
+      "lines": [
+        "你过来帮我换到离那盏灯远一点的地方好吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_042_a",
+          "label": "这边看得清",
+          "lines": [
+            "那这边也够清楚啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_042_b",
+          "label": "走慢点吧",
+          "lines": [
+            "嗯，就这么慢慢走吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_042_c",
+          "label": "你不喜欢灯",
+          "lines": [
+            "我只是觉得那光有点晃眼睛。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_043",
+      "title": "今天我来读题",
+      "category": "主意",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这次我来念题目好不好呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_043_a",
+          "label": "让我出题吧",
+          "lines": [
+            "不行，今天还是我想出题。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_043_b",
+          "label": "别太难了",
+          "lines": [
+            "我先出些简单的，你觉得行吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_043_c",
+          "label": "换个游戏",
+          "lines": [
+            "你想玩什么新游戏呀？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_044",
+      "title": "先挑最酸的",
+      "category": "主意",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我先挑那个青色的李子尝尝看呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_044_a",
+          "label": "红的甜呀",
+          "lines": [
+            "我就喜欢那种微微有点涩口的酸味儿。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_044_b",
+          "label": "小心酸掉牙",
+          "lines": [
+            "酸了就咋样，我才不怕呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_044_c",
+          "label": "能分我一个吗",
+          "lines": [
+            "你自己挑一个尝尝看呗。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_045",
+      "title": "不肯对折的纸",
+      "category": "主意",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这张卡片我真舍不得折，信封先放着吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_045_a",
+          "label": "折一下就好",
+          "lines": [
+            "可它要是被折了，就再也回不去了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_045_b",
+          "label": "我帮你量",
+          "lines": [
+            "那就麻烦你帮我量一下尺寸吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_045_c",
+          "label": "换成小卡片",
+          "lines": [
+            "这张大卡片我还是更喜欢它现在的样子。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_046",
+      "title": "慢慢绕线",
+      "category": "主意",
+      "place": "卧室地毯边",
+      "season": "不限",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "你先别碰我的线，我得自己绕好这团呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_046_a",
+          "label": "交给我吧",
+          "lines": [
+            "你别管了，我自己摸索着就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_046_b",
+          "label": "陪你坐着",
+          "lines": [
+            "你就在旁边陪着就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_046_c",
+          "label": "散了怎么办",
+          "lines": [
+            "没事儿，我能自己把这团弄好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_047",
+      "title": "只看水纹",
+      "category": "主意",
+      "place": "湖边小木桥",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你看桥底下那水纹，咱们就静静看会儿好不好？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_047_a",
+          "label": "我还想聊天",
+          "lines": [
+            "就让我先安静看一会儿嘛，等水纹散了我们再接着说。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_047_b",
+          "label": "能靠过来吗",
+          "lines": [
+            "来吧，我把这边让给你。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_047_c",
+          "label": "那我先走",
+          "lines": [
+            "嗯，你先走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_048",
+      "title": "给窗帘打个结",
+      "category": "主意",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我拿发带把这窗帘给扎住吧？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_048_a",
+          "label": "干脆关窗",
+          "lines": [
+            "还是开着吧，光线正好呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_048_b",
+          "label": "我帮你扶住",
+          "lines": [
+            "你扶着这边的窗帘就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_048_c",
+          "label": "发带会皱",
+          "lines": [
+            "我这旧的没关系的。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_r007",
+      "title": "偏要靠窗坐",
+      "category": "主意",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我坐到窗边去看看那片湿漉漉的天空好吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r007_a",
+          "label": "中间更宽",
+          "lines": [
+            "我就喜欢靠窗边看这片天。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r007_b",
+          "label": "我也过来",
+          "lines": [
+            "过来呀，我给你腾半边，刚好一起看雨后的天。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r007_c",
+          "label": "坐一会就走",
+          "lines": [
+            "没关系呀，就坐这一小会儿也挺好的。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_050",
+      "title": "散步到这里",
+      "category": "主意",
+      "place": "湖边木栈道",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这栈道走得够了，我们现在就往回走吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_050_a",
+          "label": "再往前一点",
+          "lines": [
+            "我真的觉得到这里就差不多了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_050_b",
+          "label": "要坐坐吗",
+          "lines": [
+            "就坐一会儿，你看那水面。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_050_c",
+          "label": "听你的",
+          "lines": [
+            "那我带路往回走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_r005",
+      "title": "今天换支粗笔",
+      "category": "主意",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我用这支粗笔先勾个大形状试试？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r005_a",
+          "label": "细笔不是更好",
+          "lines": [
+            "但我觉得用粗笔勾勒的轮廓才更有意思呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r005_b",
+          "label": "我也试试",
+          "lines": [
+            "你先来画，我等着看你弄出什么奇形怪状的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r005_c",
+          "label": "画个小点吧",
+          "lines": [
+            "不，我还是想先画个大形状才行。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph4_r022",
+      "title": "鞋尖的起跑线",
+      "category": "玩笑",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你先喊一声，我们的小车就出发了？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r022_a",
+          "label": "先别动",
+          "lines": [
+            "好，我就等你一声令下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r022_b",
+          "label": "怎么才算赢",
+          "lines": [
+            "碰着靠垫的先赢呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r022_c",
+          "label": "今天不比",
+          "lines": [
+            "那就只是各自推着玩好了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_052",
+      "title": "藏在哪只耳朵后",
+      "category": "玩笑",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你猜我耳朵哪边夹着这朵小花呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_052_a",
+          "label": "你的右耳",
+          "lines": [
+            "你猜错了，它在我的左耳后面呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_052_b",
+          "label": "你的左耳",
+          "lines": [
+            "你猜对了，正好是左边。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_052_c",
+          "label": "我先不猜",
+          "lines": [
+            "是吗，你真不急着看呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_053",
+      "title": "垫子里的响动",
+      "category": "玩笑",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你听这垫子声音，猜猜下面藏了啥？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_053_a",
+          "label": "是纸吗",
+          "lines": [
+            "你猜对了，它就是一张纸。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_053_b",
+          "label": "是干叶子",
+          "lines": [
+            "错啦，是我偷偷藏的这张脆纸呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_053_c",
+          "label": "别再响了",
+          "lines": [
+            "好，我不再按了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_054",
+      "title": "积木塔的高低",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我搭了四层，你搭了五层，这局是你赢啦。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_054_a",
+          "label": "差几层",
+          "lines": [
+            "就差这一层呀，你可真厉害。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_054_b",
+          "label": "给你补一层",
+          "lines": [
+            "那可不行，这局已经定了，哪有事后补层的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_054_c",
+          "label": "要再比吗",
+          "lines": [
+            "来呀，推倒重搭，这回我可要搭高一点。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_055",
+      "title": "杯下的小星星",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜猜哪个杯子底下藏着小星星呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_055_a",
+          "label": "我选蓝杯",
+          "lines": [
+            "那小星星其实在白杯下面呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_055_b",
+          "label": "我选白杯",
+          "lines": [
+            "你猜对了，是白杯下面的星星。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_055_c",
+          "label": "别揭晓",
+          "lines": [
+            "行，我就不告诉你它在哪儿了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_056",
+      "title": "平分的两幅画",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我们俩的鸟画都是三星，这局就平了。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_056_a",
+          "label": "你赢了吧",
+          "lines": [
+            "不对啊，咱们是平局嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_056_b",
+          "label": "给你加一颗",
+          "lines": [
+            "哼，那就是我赢，真加一颗那可不算数哦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_056_c",
+          "label": "再画一局",
+          "lines": [
+            "好啊，你来定主题吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_057",
+      "title": "一本正经的假胡子",
+      "category": "玩笑",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我这黑毛线胡子看起来还行吧？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_057_a",
+          "label": "太威风了",
+          "lines": [
+            "这个角度是不是更显气势呢？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_057_b",
+          "label": "你笑场了",
+          "lines": [
+            "你这话说得我快憋不住了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_057_c",
+          "label": "借我试试",
+          "lines": [
+            "你想拿去试试？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_058",
+      "title": "瞧我转了多久",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我的陀螺转得比你的要久一点呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_058_a",
+          "label": "我居然输了",
+          "lines": [
+            "你看，我的这个转得更稳一些呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_058_b",
+          "label": "怎么转的",
+          "lines": [
+            "我刚才手腕稍微用力了一下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_058_c",
+          "label": "下回我赢",
+          "lines": [
+            "你敢不敢再来一局？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_059",
+      "title": "猜我画的天气",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你猜我这斜线画的是什么天气啊？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_059_a",
+          "label": "是雪吧",
+          "lines": [
+            "不是雪呀，是雨呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_059_b",
+          "label": "我猜下雨",
+          "lines": [
+            "你猜对了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_059_c",
+          "label": "给点提示",
+          "lines": [
+            "我只画了斜线呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_060",
+      "title": "空盘里的算术",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "原本三块，我拿走两块，你猜剩几块？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_060_a",
+          "label": "还剩一块",
+          "lines": [
+            "没错，就剩一块呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_060_b",
+          "label": "都没了吧",
+          "lines": [
+            "还有一块呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_060_c",
+          "label": "我能吃剩下的吗",
+          "lines": [
+            "你想吃就吃吧，剩下的给你。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_061",
+      "title": "比谁更像猫",
+      "category": "玩笑",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "咱俩来玩模仿猫叫，谁先笑谁就输了？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_061_a",
+          "label": "我先学",
+          "lines": [
+            "你先来试试看，我等着呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_061_b",
+          "label": "怎么算输",
+          "lines": [
+            "谁先笑谁就得认输。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_061_c",
+          "label": "算了不玩",
+          "lines": [
+            "好吧，那就别玩了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_062",
+      "title": "答案在背面",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜一下这张卡背面画的是什么形状呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_062_a",
+          "label": "背面也是圆",
+          "lines": [
+            "不对哦，背面是三角形的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_062_b",
+          "label": "是三角形",
+          "lines": [
+            "你猜对了，真厉害。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_062_c",
+          "label": "能看到正面吗",
+          "lines": [
+            "你看，它是一个圆圈。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_063",
+      "title": "吹动纸条的秘诀",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜我这纸片是咋自己飘起来的？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_063_a",
+          "label": "你在吹气",
+          "lines": [
+            "哎呀，你一下子就看出来了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_063_b",
+          "label": "是魔法吗",
+          "lines": [
+            "哎呀，其实只是我轻轻地吹了一下而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_063_c",
+          "label": "再来一遍",
+          "lines": [
+            "行，再来一次你看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r024",
+      "title": "无声的口型",
+      "category": "玩笑",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你能不能先给我看看一个超级夸张的哈欠？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r024_a",
+          "label": "你先做",
+          "lines": [
+            "我先来一个超大的，你看着点。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r024_b",
+          "label": "可以出声吗",
+          "lines": [
+            "你得无声的，不然这个游戏就没意思了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r024_c",
+          "label": "我真困了",
+          "lines": [
+            "你先歇一会儿吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_066",
+      "title": "撑到最后的纸桥",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我的桥可比你的强多了，六个纽扣稳稳当当呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_066_a",
+          "label": "多撑了几枚",
+          "lines": [
+            "我这不就多撑了两枚嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_066_b",
+          "label": "我的也很结实",
+          "lines": [
+            "你的也挺厉害的嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_066_c",
+          "label": "把诀窍说说",
+          "lines": [
+            "我多折了几道，故意让它更结实点。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_068",
+      "title": "两条线的交点",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我画的这两条线，你猜它们交叉会是几个点呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_068_a",
+          "label": "有两个",
+          "lines": [
+            "你猜错了，只有一个交点呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_068_b",
+          "label": "只有一个",
+          "lines": [
+            "你猜的那个数，好像是没错的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_068_c",
+          "label": "别考我了",
+          "lines": [
+            "行吧，我不考你了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_069",
+      "title": "圆滚滚的影子",
+      "category": "玩笑",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这个墙上的圆影，你猜是从哪里来的呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_069_a",
+          "label": "是个橘子",
+          "lines": [
+            "其实是我这只拳头呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_069_b",
+          "label": "是你的拳头",
+          "lines": [
+            "嗯，你猜对了，就是我的拳头。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_069_c",
+          "label": "能变个别的吗",
+          "lines": [
+            "要不我试试让它变成一只兔子影呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_070",
+      "title": "夹子朝哪边",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你猜纸下这个小夹子开口到底朝哪边呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_070_a",
+          "label": "开口朝左",
+          "lines": [
+            "你猜错了呀，它其实是朝右的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_070_b",
+          "label": "开口向右",
+          "lines": [
+            "你这次猜对了，它确实是朝右的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_070_c",
+          "label": "先别掀开",
+          "lines": [
+            "行，不掀也行。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_072",
+      "title": "最后一个字",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我先说湖水，你接个以水开头的词？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_072_a",
+          "label": "水杯",
+          "lines": [
+            "水杯这个词还行吧？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_072_b",
+          "label": "湖面行吗",
+          "lines": [
+            "水滴呢，你得接个以水开头的词呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_072_c",
+          "label": "你来示范",
+          "lines": [
+            "我用水壶，你接着说来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_073",
+      "title": "橡皮滚到哪",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我的橡皮停在中间，你那个滚到边上了呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_073_a",
+          "label": "远的才赢吧",
+          "lines": [
+            "这次是离桌边越近才算赢的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_073_b",
+          "label": "让你得意一下",
+          "lines": [
+            "你看，我就说我这个最完美嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_073_c",
+          "label": "不比了",
+          "lines": [
+            "好吧，这次就不比了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_075",
+      "title": "空盒子的赌注",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜盒子里面到底有没有东西呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_075_a",
+          "label": "有东西",
+          "lines": [
+            "你猜错了，它其实是空的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_075_b",
+          "label": "什么也没有",
+          "lines": [
+            "你的判断很准，里面确实是空的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_075_c",
+          "label": "我不猜了",
+          "lines": [
+            "那我就直接告诉你它里面什么都没有。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r009",
+      "title": "小鼓猜材质",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你觉得我这敲击声是啥做的呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r009_a",
+          "label": "是木头",
+          "lines": [
+            "你猜得真准呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r009_b",
+          "label": "是铁吗",
+          "lines": [
+            "不是铁，这可是木头的声音呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r009_c",
+          "label": "不猜了",
+          "lines": [
+            "是木头啦。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r010",
+      "title": "单脚站稳",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "哎呀，我先落地了，这局输啦。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r010_a",
+          "label": "再来一次",
+          "lines": [
+            "要不我们再来一局？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r010_b",
+          "label": "谁赢了",
+          "lines": [
+            "你赢了啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r010_c",
+          "label": "我也快倒了",
+          "lines": [
+            "我先脚软了，认输了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r011",
+      "title": "纸面迷宫",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你觉得这个迷宫的哪边能走通呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r011_a",
+          "label": "走左边",
+          "lines": [
+            "这里好像是死胡同，你试试右边好吗。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r011_b",
+          "label": "走右边",
+          "lines": [
+            "没错，就是右边呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r011_c",
+          "label": "我想自己找",
+          "lines": [
+            "你先自己摸索着找吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r023",
+      "title": "小手帕的挑战",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你那帕子怎么一下子就打好了，快教教我呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r023_a",
+          "label": "想学吗",
+          "lines": [
+            "你教我一个最简单的手法好吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r023_b",
+          "label": "先认输",
+          "lines": [
+            "行吧，我认输了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r023_c",
+          "label": "我慢点演示",
+          "lines": [
+            "你动作真好看，我得好好看看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_076",
+      "title": "别急着收第二只杯",
+      "category": "默契",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你再坐一会儿，我把这杯子给你添点水。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_076_a",
+          "label": "我留下喝点",
+          "lines": [
+            "你想喝点啥呀？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_076_b",
+          "label": "今天喝不下",
+          "lines": [
+            "那就你歇着，我陪你在这儿坐着。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_076_c",
+          "label": "现在必须走",
+          "lines": [
+            "好的，那我就收起这些空杯子吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_r015",
+      "title": "一同等水凉",
+      "category": "默契",
+      "place": "卧室窗边小桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你陪我慢慢喝点这茶，等它凉下来？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r015_a",
+          "label": "我就坐这",
+          "lines": [
+            "那就好，我正好也想慢慢品一杯。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r015_b",
+          "label": "赶时间呢",
+          "lines": [
+            "那行吧，你先去忙你的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r015_c",
+          "label": "要帮你吹吗",
+          "lines": [
+            "我自己等一会儿就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_078",
+      "title": "还有几针",
+      "category": "默契",
+      "place": "卧室地毯边",
+      "season": "不限",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "你能再陪我会儿吗，我这袖口还差几针呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_078_a",
+          "label": "我看着你缝",
+          "lines": [
+            "你看着我就挺好的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_078_b",
+          "label": "手伸过来",
+          "lines": [
+            "我把针先放下，你过来吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_078_c",
+          "label": "今天等不了",
+          "lines": [
+            "行，那你先走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_079",
+      "title": "想听你随口说",
+      "category": "默契",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你今天有没有什么特别想跟我说说的事呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_079_a",
+          "label": "都是小事",
+          "lines": [
+            "就算小事，你随便聊点我听着也挺开心的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_079_b",
+          "label": "不想说话",
+          "lines": [
+            "那我们就安静地看看窗外的光吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_079_c",
+          "label": "那你先说",
+          "lines": [
+            "我画了很久，有点累了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_080",
+      "title": "借一段回程",
+      "category": "默契",
+      "place": "湖畔小径",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "咱们一起走到小径出口那边吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_080_a",
+          "label": "走慢点吧",
+          "lines": [
+            "好呀，慢慢走也挺好的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_080_b",
+          "label": "我在这儿歇",
+          "lines": [
+            "那我就在这儿再坐一会儿看看水吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_080_c",
+          "label": "我想单独走",
+          "lines": [
+            "行，那你慢慢走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_081",
+      "title": "枕头分界线",
+      "category": "默契",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你坐那边，这枕头好像正好能分一下。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_081_a",
+          "label": "我能挨近点吗",
+          "lines": [
+            "嗯，你靠过来，枕头还能留着呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_081_b",
+          "label": "不用分这么清",
+          "lines": [
+            "我这枕头可真够大的，是不是占了你半块地？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_081_c",
+          "label": "这边刚好",
+          "lines": [
+            "这样坐着感觉还挺舒服的呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_082",
+      "title": "收音机的沙沙声",
+      "category": "默契",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你听听这个收音机，沙沙声挺有意思的。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_082_a",
+          "label": "这也能听",
+          "lines": [
+            "就是这种声音，我还挺喜欢的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_082_b",
+          "label": "关了吧",
+          "lines": [
+            "行，我就关掉它。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_082_c",
+          "label": "听着像下雨",
+          "lines": [
+            "是吗？这沙沙声也够像一场小雨的呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_083",
+      "title": "我和树之间",
+      "category": "默契",
+      "place": "小公园步道",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你站我旁边，我们看看影子多长。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_083_a",
+          "label": "这样近吗",
+          "lines": [
+            "就是这么个距离，正好能一起看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_083_b",
+          "label": "为什么看影子",
+          "lines": [
+            "我想看看两个影子凑到一块儿是什么感觉。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_083_c",
+          "label": "我不想站了",
+          "lines": [
+            "那我们找个地方坐下来就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_084",
+      "title": "一起拆线头",
+      "category": "默契",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你能不能帮我把这块巾子扶一下？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_084_a",
+          "label": "我来帮你剪",
+          "lines": [
+            "你帮我扶着，我自己试试剪掉。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_084_b",
+          "label": "拿哪一边",
+          "lines": [
+            "你就拿这没有松线的边儿帮我扶一下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_084_c",
+          "label": "现在没空",
+          "lines": [
+            "那我慢慢自己弄就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_085",
+      "title": "走到光线交界",
+      "category": "默契",
+      "place": "粉色卧室台灯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你看这墙边光线和暮色交接的地方是不是有点特别。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_085_a",
+          "label": "你指给我看",
+          "lines": [
+            "就是这条边，灯光和外面晚霞打架的地方。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_085_b",
+          "label": "我坐这看",
+          "lines": [
+            "你坐这儿看就行，光影正好呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_085_c",
+          "label": "没兴趣呀",
+          "lines": [
+            "行，那我就自己看看这光影吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_087",
+      "title": "椅脚下的小石头",
+      "category": "默契",
+      "place": "湖滨步道歇脚处",
+      "season": "不限",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "咱们就坐这石头边上来，聊点没用的事呗。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_087_a",
+          "label": "聊那块石头",
+          "lines": [
+            "这圆石它像不像一只打盹的小兽？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_087_b",
+          "label": "能不说话吗",
+          "lines": [
+            "那我们就坐在这里安静地待着吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_087_c",
+          "label": "我得先走了",
+          "lines": [
+            "你先去吧，路上小心点。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_088",
+      "title": "特意留了书签",
+      "category": "默契",
+      "place": "粉色房间小桌旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你看我这个橘子书签，要不要收下呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_088_a",
+          "label": "你舍得吗",
+          "lines": [
+            "给你，你拿走吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_088_b",
+          "label": "我会用的",
+          "lines": [
+            "真的吗，你喜欢这个橘子图案呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_088_c",
+          "label": "还是你留着吧",
+          "lines": [
+            "那我先收起来就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_089",
+      "title": "陪我挑一小段",
+      "category": "默契",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看看我写甜点那一段，是不是特别好看呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_089_a",
+          "label": "都给我看吧",
+          "lines": [
+            "就那段就好，别看别的了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_089_b",
+          "label": "写的是什么",
+          "lines": [
+            "上面写的就是小蛋糕的甜味儿呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_089_c",
+          "label": "我不看也行",
+          "lines": [
+            "行，那我就把它收起来了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_090",
+      "title": "拉链卡住的片刻",
+      "category": "默契",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你等等我，这个拉链卡住了呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_090_a",
+          "label": "我帮你拉",
+          "lines": [
+            "你别碰，我自己来弄就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_090_b",
+          "label": "慢慢来吧",
+          "lines": [
+            "嗯，那就慢慢来吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_090_c",
+          "label": "来不及了",
+          "lines": [
+            "那你先走吧，我弄完再跟上。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_091",
+      "title": "想让你听到这一声",
+      "category": "默契",
+      "place": "小公园花架下",
+      "season": "夏",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你站到盆边，听听水滴下来的声音好不好听？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_091_a",
+          "label": "我也想听",
+          "lines": [
+            "就站在这儿，听着吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_091_b",
+          "label": "要等很久吗",
+          "lines": [
+            "我也不知道呢，得看水滴得多慢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_091_c",
+          "label": "今天不等了",
+          "lines": [
+            "行，你不用等了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_092",
+      "title": "心事先不问",
+      "category": "默契",
+      "place": "粉色卧室窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你先别问我，就陪我一会儿呗。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_092_a",
+          "label": "我不问",
+          "lines": [
+            "你真好，就这样陪着我就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_092_b",
+          "label": "说一点也行",
+          "lines": [
+            "就这么待着，不说话也行。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_092_c",
+          "label": "我得回去了",
+          "lines": [
+            "那好吧，我先不打扰你了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_094",
+      "title": "靠近听一段雨",
+      "category": "默契",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你靠过来试试，窗外的雨声是不是更清晰点？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_094_a",
+          "label": "有什么不一样",
+          "lines": [
+            "你仔细听，是不是能听见水滴砸下去的声音？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_094_b",
+          "label": "这儿就听得见",
+          "lines": [
+            "那你就在这儿待着，我再靠过来听一下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_094_c",
+          "label": "我怕打雷",
+          "lines": [
+            "那我们都站远点就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_095",
+      "title": "收藏一个表情",
+      "category": "默契",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我能给你画你笑起来的瞬间吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_095_a",
+          "label": "只许你自己看",
+          "lines": [
+            "嗯，就给我自己看就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_095_b",
+          "label": "不想被画",
+          "lines": [
+            "好吧，我不画了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_095_c",
+          "label": "画夸张一点",
+          "lines": [
+            "夸张一点？行，我试试画出那种样子。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_096",
+      "title": "枕边的低声请求",
+      "category": "默契",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你今天有没有什么好玩的小事给我听听呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_096_a",
+          "label": "我也困了",
+          "lines": [
+            "那我先睡了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_096_b",
+          "label": "明天说行吗",
+          "lines": [
+            "明天再说吧，我现在有点困了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_096_c",
+          "label": "想听哪一件",
+          "lines": [
+            "给我讲个让你笑到肚子疼的小事？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_097",
+      "title": "把鞋带系好再走",
+      "category": "默契",
+      "place": "湖边木栈道",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你先等我一下，我的鞋带好像松了。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_097_a",
+          "label": "我蹲下帮你",
+          "lines": [
+            "你别动手，我自己弄就行。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_097_b",
+          "label": "我在原地等",
+          "lines": [
+            "你真就一直在这儿等着我啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_097_c",
+          "label": "我先往前走",
+          "lines": [
+            "你先走吧，我慢慢跟上。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_r016",
+      "title": "慢慢说给你听",
+      "category": "默契",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你愿不愿意听我讲讲今早的趣事呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r016_a",
+          "label": "说吧",
+          "lines": [
+            "我早上发现我的袜子穿反了呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r016_b",
+          "label": "以后再听",
+          "lines": [
+            "那下次我再给你讲吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r016_c",
+          "label": "你闯祸了",
+          "lines": [
+            "就那样一小事而已嘛。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_099",
+      "title": "只给你看草稿",
+      "category": "默契",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你看看我的湖边速写，是不是还有点不对劲？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_099_a",
+          "label": "我喜欢没上色的",
+          "lines": [
+            "真的吗？你喜欢这种样子啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_099_b",
+          "label": "让我添几笔",
+          "lines": [
+            "不，我还想再把它弄得更像一点。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_099_c",
+          "label": "等你画完吧",
+          "lines": [
+            "好吧，下次我再给你看看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_100",
+      "title": "听你说到句末",
+      "category": "默契",
+      "place": "小公园步道",
+      "season": "不限",
+      "state": "日落",
+      "style": "口语",
+      "lines": [
+        "你再聊会儿呗，我还不急着走呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_100_a",
+          "label": "我说完啦",
+          "lines": [
+            "嗯，那咱们就走吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_100_b",
+          "label": "真不着急吗",
+          "lines": [
+            "嗯，我就是想听你多说几句。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_100_c",
+          "label": "一边走一边说",
+          "lines": [
+            "行啊，你慢慢说，我陪着你走。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_r013",
+      "title": "为你留个书角",
+      "category": "默契",
+      "place": "粉色房间小桌旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你坐那儿看书，我在这边看书，正好。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r013_a",
+          "label": "我没带书",
+          "lines": [
+            "我的书你拿过去看看呗。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r013_b",
+          "label": "想聊天呢",
+          "lines": [
+            "那我们先聊会儿，书可以放着呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r013_c",
+          "label": "今晚得走",
+          "lines": [
+            "那好吧，你先走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_r014",
+      "title": "有点想听笑声",
+      "category": "默契",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你笑起来的样子真好看，我有点想听。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r014_a",
+          "label": "现在笑不出",
+          "lines": [
+            "行，不勉强你。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r014_b",
+          "label": "你先来",
+          "lines": [
+            "我先来试着笑一下吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r014_c",
+          "label": "我笑得很怪",
+          "lines": [
+            "我喜欢你那种有点怪的笑声。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Shy"
+      }
+    },
+    {
+      "id": "ph4_101",
+      "title": "船尾留下的白线",
+      "category": "回响",
+      "place": "湖岸草坡",
+      "season": "夏",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看那条白线，是不是快要消失了？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_101_a",
+          "label": "船还在吗",
+          "lines": [
+            "看不见了，就这么没了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_101_b",
+          "label": "像在拉拉链",
+          "lines": [
+            "那水痕就像被轻轻拉开的丝带一样。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_101_c",
+          "label": "等它消失吧",
+          "lines": [
+            "就这样看着它慢慢散去，挺好看的。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_102",
+      "title": "门柱外的一点红",
+      "category": "回响",
+      "place": "鸟居外侧的石阶",
+      "season": "秋",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "这湿石阶上的红点，只有凑近才能看到呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_102_a",
+          "label": "我看不见",
+          "lines": [
+            "你往这边走走，应该能看到了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_102_b",
+          "label": "是叶子吗",
+          "lines": [
+            "不，那是红色的门柱影。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_102_c",
+          "label": "想守个秘密",
+          "lines": [
+            "你站到我旁边，这个小秘密就藏起来了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_103",
+      "title": "只剩半扇春天",
+      "category": "回响",
+      "place": "樱树下的湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你往花枝稀疏的地方瞧瞧，水面透出来的颜色真好看。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_103_a",
+          "label": "花后面呢",
+          "lines": [
+            "这块被花挡住的，看不见水色呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_103_b",
+          "label": "我更想看花",
+          "lines": [
+            "那这片花开得是不是特别浓？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_103_c",
+          "label": "像一扇小窗",
+          "lines": [
+            "这小窗的边框是不是也带着花瓣的颜色呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_104",
+      "title": "湿木板的两种蓝",
+      "category": "回响",
+      "place": "湖边木栈道",
+      "season": "夏",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你脚边这块木板，反光好像比那边要深一点呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_104_a",
+          "label": "哪边深",
+          "lines": [
+            "就是我脚边这块，颜色明显更深。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_104_b",
+          "label": "雨还下吗",
+          "lines": [
+            "嗯，刚才的雨好像真的停了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_104_c",
+          "label": "走慢一点",
+          "lines": [
+            "好，我放慢脚步呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_105",
+      "title": "开花的抽屉",
+      "category": "回响",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我的抽屉里怎么梦里有小白花呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_105_a",
+          "label": "现在还有花吗",
+          "lines": [
+            "现在空空如也，啥花都没有了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_105_b",
+          "label": "花是什么颜色",
+          "lines": [
+            "梦里是纯白色的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_105_c",
+          "label": "可以送我吗",
+          "lines": [
+            "梦里的花，我才舍得给你呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_106",
+      "title": "被风吹乱的字",
+      "category": "回响",
+      "place": "湖畔小径",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "刚才那些叶子排的山字，你还记得吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_106_a",
+          "label": "是什么字来着",
+          "lines": [
+            "就是那个山字呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_106_b",
+          "label": "还在吗",
+          "lines": [
+            "哎，那些叶子都吹散啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_106_c",
+          "label": "再摆一个",
+          "lines": [
+            "你想让它们组成什么字呀？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_r018",
+      "title": "一条细细的岸",
+      "category": "回响",
+      "place": "湖岸草坡",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "那对岸的细线，像没被谁接住的线头呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r018_a",
+          "label": "能把它拉过来吗",
+          "lines": [
+            "就停在那儿，哪能拉过来呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r018_b",
+          "label": "那边远吗",
+          "lines": [
+            "那条线看起来挺远，几乎看不清了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r018_c",
+          "label": "我们走吧",
+          "lines": [
+            "好，我们这就走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_108",
+      "title": "关灯前的暗号",
+      "category": "回响",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "要不我们试试合上手心当个暗号？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_108_a",
+          "label": "我记住了",
+          "lines": [
+            "就这么定了？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_108_b",
+          "label": "今晚就用",
+          "lines": [
+            "那就这么说定了，晚安啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_108_c",
+          "label": "不想用暗号",
+          "lines": [
+            "行，不用暗号也行。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_109",
+      "title": "远灯变成了两盏",
+      "category": "回响",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你看着那盏灯，雨水把影子拉了好几道呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_109_a",
+          "label": "真有两盏吗",
+          "lines": [
+            "就一盏，水珠把它弄花了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_109_b",
+          "label": "擦掉雨水吧",
+          "lines": [
+            "不急着擦呢，我还想看看它怎么晃动。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_109_c",
+          "label": "我也看到了",
+          "lines": [
+            "原来你也能看到那些水珠里的光影啊。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_110",
+      "title": "倒过来的石阶",
+      "category": "回响",
+      "place": "鸟居外侧的石阶",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你觉得那水洼里映着的鸟居，是不是通往别处的呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_110_a",
+          "label": "能走下去吗",
+          "lines": [
+            "就只能在梦里走下去啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_110_b",
+          "label": "水快干了",
+          "lines": [
+            "哎，这水快没了，真可惜呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_110_c",
+          "label": "我们走吧",
+          "lines": [
+            "行，我们走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_111",
+      "title": "影子里的花期",
+      "category": "回响",
+      "place": "樱树下的湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你刚才看到我手背上的花影了吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_111_a",
+          "label": "留住了吗",
+          "lines": [
+            "它就这么悄悄溜走了，你看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_111_b",
+          "label": "落在我手上吗",
+          "lines": [
+            "是我的手背上啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_111_c",
+          "label": "我想再看",
+          "lines": [
+            "我再伸一下手，看看它会不会留下来呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_112",
+      "title": "水边的旧船钉",
+      "category": "回响",
+      "place": "湖边木栈道",
+      "season": "秋",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你脚下的钉子，怎么闪着小光呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_112_a",
+          "label": "哪来的星星",
+          "lines": [
+            "那不过是木板上被磨亮的钉子而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_112_b",
+          "label": "你怎么发现的",
+          "lines": [
+            "我一直都喜欢看脚下的东西。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_112_c",
+          "label": "不告诉别人",
+          "lines": [
+            "就我们俩知道这个小星光吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_113",
+      "title": "换季的小径",
+      "category": "回响",
+      "place": "小公园步道",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这片叶子的边角，是不是已经偷偷变黄了呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_113_a",
+          "label": "怎么知道的",
+          "lines": [
+            "看那叶尖，是不是才刚刚染上一点金边呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_113_b",
+          "label": "还热着呢",
+          "lines": [
+            "看来这秋意才刚刚悄悄探头呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_113_c",
+          "label": "我喜欢夏天",
+          "lines": [
+            "夏天确实好，但这黄也挺好看的呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_r019",
+      "title": "梦里的薄荷",
+      "category": "回响",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我梦里枕头闻着薄荷味呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r019_a",
+          "label": "现在还有吗",
+          "lines": [
+            "现在闻起来，一点儿都没有呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r019_b",
+          "label": "凉不凉",
+          "lines": [
+            "梦里感觉挺凉爽的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r019_c",
+          "label": "再睡会吧",
+          "lines": [
+            "嗯，我还是不打算再睡了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_115",
+      "title": "一枚藏起来的春天",
+      "category": "回响",
+      "place": "粉色房间的书桌",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看看我夹在书页里的这片樱花，是不是特别好看。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_115_a",
+          "label": "夹在哪儿",
+          "lines": [
+            "夹在最后那页里呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_115_b",
+          "label": "能拿走吗",
+          "lines": [
+            "这片它就留在我书里了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_115_c",
+          "label": "替你保密",
+          "lines": [
+            "你真会帮我，我就放心了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_116",
+      "title": "黄昏的双层窗",
+      "category": "回响",
+      "place": "粉色卧室台灯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这窗户把屋子和湖边粘在一起了呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_116_a",
+          "label": "房间真搬家啦",
+          "lines": [
+            "就是个玻璃的戏法而已嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_116_b",
+          "label": "站哪儿能看见",
+          "lines": [
+            "你站到我这儿来瞧瞧嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_116_c",
+          "label": "我更喜欢屋里",
+          "lines": [
+            "嗯，屋里的粉色光线确实更舒服呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_117",
+      "title": "落在长椅上的雨点",
+      "category": "回响",
+      "place": "湖滨步道歇脚处",
+      "season": "夏",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "这块被叶子挡着的木头，还真挺干的呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_117_a",
+          "label": "真的没湿吗",
+          "lines": [
+            "就这一小块是干的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_117_b",
+          "label": "是怎么挡住的",
+          "lines": [
+            "是刚才树叶遮着那里。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_117_c",
+          "label": "现在坐坐吗",
+          "lines": [
+            "就坐这块干的就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_118",
+      "title": "桥洞下的一声",
+      "category": "回响",
+      "place": "湖边小木桥",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "桥底下刚才那声，像没说完似的呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_118_a",
+          "label": "是谁在唱",
+          "lines": [
+            "那声音是我自己哼出来的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_118_b",
+          "label": "我没听清",
+          "lines": [
+            "再哼一声听听看，会不会更清楚点呢？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_118_c",
+          "label": "别再试啦",
+          "lines": [
+            "行，我就不哼了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_119",
+      "title": "给明天留个记号",
+      "category": "回响",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我把湖岸线末尾那个点点给点上，行不行？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_119_a",
+          "label": "点在哪儿",
+          "lines": [
+            "就在那片最尽头的湖岸线上。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_119_b",
+          "label": "别破坏画面",
+          "lines": [
+            "行，我不点了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_119_c",
+          "label": "用什么色",
+          "lines": [
+            "我用最深的宝石蓝点下去，你看如何？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_120",
+      "title": "错过半边的虹",
+      "category": "回响",
+      "place": "湖边木栈道",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你刚才是不是也看到那道很淡的彩虹了？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_120_a",
+          "label": "我没注意",
+          "lines": [
+            "那道彩虹真短啊，就像一抹水上的影子。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_120_b",
+          "label": "是完整的吗",
+          "lines": [
+            "我只看到一小片而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_120_c",
+          "label": "等它回来",
+          "lines": [
+            "那好吧，就看着它会不会再出现吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_121",
+      "title": "梦里寄来的贝壳",
+      "category": "回响",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我梦里那个淡紫色的贝壳，真好看。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_121_a",
+          "label": "有什么声音",
+          "lines": [
+            "什么声音？我没留意到呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_121_b",
+          "label": "还找得到吗",
+          "lines": [
+            "醒来发现哪儿也没了淡紫色贝壳呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_121_c",
+          "label": "画下来好吗",
+          "lines": [
+            "我试试画出那种紫色的感觉吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_122",
+      "title": "石缝里的细草",
+      "category": "回响",
+      "place": "鸟居外侧的石阶",
+      "season": "夏",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看石缝里那根草，它真的能托住这滴水吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_122_a",
+          "label": "碰一下会掉吗",
+          "lines": [
+            "它可能一碰就没了呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_122_b",
+          "label": "怎么还没干",
+          "lines": [
+            "这草叶下面有点儿阴凉呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_122_c",
+          "label": "要走了",
+          "lines": [
+            "那你就走吧，它会自己下来的。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_123",
+      "title": "一棵树的两张脸",
+      "category": "回响",
+      "place": "湖畔小径",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这棵树，湖边是秋天，小路那边还是夏天啊。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_123_a",
+          "label": "湖边什么颜色",
+          "lines": [
+            "靠湖那边的叶子已经红了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_123_b",
+          "label": "路这边呢",
+          "lines": [
+            "小路那边的叶子还是绿色的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_123_c",
+          "label": "喜欢哪一面",
+          "lines": [
+            "我更喜欢这两种颜色就这样并排站着呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_124",
+      "title": "收进掌心的暮色",
+      "category": "回响",
+      "place": "湖边木栈道",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "我刚才围的那个框里，天色还没完全收回去呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_124_a",
+          "label": "还能装进去吗",
+          "lines": [
+            "你真觉得它能被装进去吗。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_124_b",
+          "label": "让我也试试",
+          "lines": [
+            "你试试看，看能圈到什么颜色。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_124_c",
+          "label": "光快没了",
+          "lines": [
+            "这片亮色真舍不得让它就这样消失啊。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph4_125",
+      "title": "我们的无名小湾",
+      "category": "回响",
+      "place": "湖岸草坡",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看对岸那处小湾，要不要咱们把它当成个没人知道的秘密呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_125_a",
+          "label": "那就不取名",
+          "lines": [
+            "那就这么定了，谁也别告诉别人。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_125_b",
+          "label": "非得取一个呢",
+          "lines": [
+            "就叫无名湾得了呗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_125_c",
+          "label": "不用约定了",
+          "lines": [
+            "行，就当它只是个好看的凹湾吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    }
+  ]
+}

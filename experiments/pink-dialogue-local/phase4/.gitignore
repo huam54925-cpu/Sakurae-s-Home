@@ -1,0 +1,13 @@
+# Local by default. Only the reviewed edition, documentation and checks are public.
+*
+!/.gitignore
+!/README.md
+!/PackTest.cs
+!/verify_pack.py
+!/author/
+!/author/phase4.json
+!/author/batch-0[1-5].json
+!/author/READING.md
+!/author/decisions.json
+!/author/production.json
+!/author/game-tests.json

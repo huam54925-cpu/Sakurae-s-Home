@@ -1,5 +1,7 @@
 # 小粉对白 · 本地生成小样
 
+**第四册已审阅**　[今天听我的 · 导入与五个分包](phase4/README.md) · [审后全文与逐句状态](phase4/author/READING.md) · [500 句游戏整包 0.1.1](phase4/author/phase4.json)
+
 **第三册已抽检**　[第三阶段概览](phase3/README.md) · [审后全文与逐句状态](phase3/author/READING.md) · [500 句独立游戏包](phase3/author/phase3.json) · [质量与性能](phase3/REPORT.md)
 
 **第二册已试读**　[第二阶段概览](phase2/README.md) · [作者选定的 100 句](phase2/author/selected.json) · [换稿与对照投票](phase2/author/README.md) · [问题与处理](phase2/ISSUES.md) · [8 GB 微调预检](phase2/PREFLIGHT.md)

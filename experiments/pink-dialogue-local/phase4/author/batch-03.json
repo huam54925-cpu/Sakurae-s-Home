@@ -1,0 +1,1083 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_gemma_phase4_03",
+  "name": "小粉·你猜错啦",
+  "version": "0.1.1",
+  "scenes": [
+    {
+      "id": "ph4_r022",
+      "title": "鞋尖的起跑线",
+      "category": "玩笑",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你先喊一声，我们的小车就出发了？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r022_a",
+          "label": "先别动",
+          "lines": [
+            "好，我就等你一声令下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r022_b",
+          "label": "怎么才算赢",
+          "lines": [
+            "碰着靠垫的先赢呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r022_c",
+          "label": "今天不比",
+          "lines": [
+            "那就只是各自推着玩好了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_052",
+      "title": "藏在哪只耳朵后",
+      "category": "玩笑",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你猜我耳朵哪边夹着这朵小花呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_052_a",
+          "label": "你的右耳",
+          "lines": [
+            "你猜错了，它在我的左耳后面呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_052_b",
+          "label": "你的左耳",
+          "lines": [
+            "你猜对了，正好是左边。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_052_c",
+          "label": "我先不猜",
+          "lines": [
+            "是吗，你真不急着看呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_053",
+      "title": "垫子里的响动",
+      "category": "玩笑",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你听这垫子声音，猜猜下面藏了啥？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_053_a",
+          "label": "是纸吗",
+          "lines": [
+            "你猜对了，它就是一张纸。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_053_b",
+          "label": "是干叶子",
+          "lines": [
+            "错啦，是我偷偷藏的这张脆纸呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_053_c",
+          "label": "别再响了",
+          "lines": [
+            "好，我不再按了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_054",
+      "title": "积木塔的高低",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我搭了四层，你搭了五层，这局是你赢啦。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_054_a",
+          "label": "差几层",
+          "lines": [
+            "就差这一层呀，你可真厉害。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_054_b",
+          "label": "给你补一层",
+          "lines": [
+            "那可不行，这局已经定了，哪有事后补层的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_054_c",
+          "label": "要再比吗",
+          "lines": [
+            "来呀，推倒重搭，这回我可要搭高一点。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_055",
+      "title": "杯下的小星星",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜猜哪个杯子底下藏着小星星呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_055_a",
+          "label": "我选蓝杯",
+          "lines": [
+            "那小星星其实在白杯下面呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_055_b",
+          "label": "我选白杯",
+          "lines": [
+            "你猜对了，是白杯下面的星星。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_055_c",
+          "label": "别揭晓",
+          "lines": [
+            "行，我就不告诉你它在哪儿了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_056",
+      "title": "平分的两幅画",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我们俩的鸟画都是三星，这局就平了。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_056_a",
+          "label": "你赢了吧",
+          "lines": [
+            "不对啊，咱们是平局嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_056_b",
+          "label": "给你加一颗",
+          "lines": [
+            "哼，那就是我赢，真加一颗那可不算数哦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_056_c",
+          "label": "再画一局",
+          "lines": [
+            "好啊，你来定主题吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_057",
+      "title": "一本正经的假胡子",
+      "category": "玩笑",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我这黑毛线胡子看起来还行吧？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_057_a",
+          "label": "太威风了",
+          "lines": [
+            "这个角度是不是更显气势呢？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_057_b",
+          "label": "你笑场了",
+          "lines": [
+            "你这话说得我快憋不住了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_057_c",
+          "label": "借我试试",
+          "lines": [
+            "你想拿去试试？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_058",
+      "title": "瞧我转了多久",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我的陀螺转得比你的要久一点呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_058_a",
+          "label": "我居然输了",
+          "lines": [
+            "你看，我的这个转得更稳一些呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_058_b",
+          "label": "怎么转的",
+          "lines": [
+            "我刚才手腕稍微用力了一下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_058_c",
+          "label": "下回我赢",
+          "lines": [
+            "你敢不敢再来一局？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_059",
+      "title": "猜我画的天气",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你猜我这斜线画的是什么天气啊？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_059_a",
+          "label": "是雪吧",
+          "lines": [
+            "不是雪呀，是雨呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_059_b",
+          "label": "我猜下雨",
+          "lines": [
+            "你猜对了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_059_c",
+          "label": "给点提示",
+          "lines": [
+            "我只画了斜线呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_060",
+      "title": "空盘里的算术",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "原本三块，我拿走两块，你猜剩几块？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_060_a",
+          "label": "还剩一块",
+          "lines": [
+            "没错，就剩一块呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_060_b",
+          "label": "都没了吧",
+          "lines": [
+            "还有一块呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_060_c",
+          "label": "我能吃剩下的吗",
+          "lines": [
+            "你想吃就吃吧，剩下的给你。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_061",
+      "title": "比谁更像猫",
+      "category": "玩笑",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "咱俩来玩模仿猫叫，谁先笑谁就输了？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_061_a",
+          "label": "我先学",
+          "lines": [
+            "你先来试试看，我等着呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_061_b",
+          "label": "怎么算输",
+          "lines": [
+            "谁先笑谁就得认输。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_061_c",
+          "label": "算了不玩",
+          "lines": [
+            "好吧，那就别玩了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_062",
+      "title": "答案在背面",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜一下这张卡背面画的是什么形状呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_062_a",
+          "label": "背面也是圆",
+          "lines": [
+            "不对哦，背面是三角形的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_062_b",
+          "label": "是三角形",
+          "lines": [
+            "你猜对了，真厉害。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_062_c",
+          "label": "能看到正面吗",
+          "lines": [
+            "你看，它是一个圆圈。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_063",
+      "title": "吹动纸条的秘诀",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜我这纸片是咋自己飘起来的？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_063_a",
+          "label": "你在吹气",
+          "lines": [
+            "哎呀，你一下子就看出来了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_063_b",
+          "label": "是魔法吗",
+          "lines": [
+            "哎呀，其实只是我轻轻地吹了一下而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_063_c",
+          "label": "再来一遍",
+          "lines": [
+            "行，再来一次你看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r024",
+      "title": "无声的口型",
+      "category": "玩笑",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你能不能先给我看看一个超级夸张的哈欠？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r024_a",
+          "label": "你先做",
+          "lines": [
+            "我先来一个超大的，你看着点。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r024_b",
+          "label": "可以出声吗",
+          "lines": [
+            "你得无声的，不然这个游戏就没意思了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r024_c",
+          "label": "我真困了",
+          "lines": [
+            "你先歇一会儿吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_066",
+      "title": "撑到最后的纸桥",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我的桥可比你的强多了，六个纽扣稳稳当当呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_066_a",
+          "label": "多撑了几枚",
+          "lines": [
+            "我这不就多撑了两枚嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_066_b",
+          "label": "我的也很结实",
+          "lines": [
+            "你的也挺厉害的嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_066_c",
+          "label": "把诀窍说说",
+          "lines": [
+            "我多折了几道，故意让它更结实点。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_068",
+      "title": "两条线的交点",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我画的这两条线，你猜它们交叉会是几个点呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_068_a",
+          "label": "有两个",
+          "lines": [
+            "你猜错了，只有一个交点呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_068_b",
+          "label": "只有一个",
+          "lines": [
+            "你猜的那个数，好像是没错的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_068_c",
+          "label": "别考我了",
+          "lines": [
+            "行吧，我不考你了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_069",
+      "title": "圆滚滚的影子",
+      "category": "玩笑",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这个墙上的圆影，你猜是从哪里来的呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_069_a",
+          "label": "是个橘子",
+          "lines": [
+            "其实是我这只拳头呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_069_b",
+          "label": "是你的拳头",
+          "lines": [
+            "嗯，你猜对了，就是我的拳头。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_069_c",
+          "label": "能变个别的吗",
+          "lines": [
+            "要不我试试让它变成一只兔子影呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_070",
+      "title": "夹子朝哪边",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你猜纸下这个小夹子开口到底朝哪边呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_070_a",
+          "label": "开口朝左",
+          "lines": [
+            "你猜错了呀，它其实是朝右的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_070_b",
+          "label": "开口向右",
+          "lines": [
+            "你这次猜对了，它确实是朝右的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_070_c",
+          "label": "先别掀开",
+          "lines": [
+            "行，不掀也行。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_072",
+      "title": "最后一个字",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我先说湖水，你接个以水开头的词？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_072_a",
+          "label": "水杯",
+          "lines": [
+            "水杯这个词还行吧？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_072_b",
+          "label": "湖面行吗",
+          "lines": [
+            "水滴呢，你得接个以水开头的词呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_072_c",
+          "label": "你来示范",
+          "lines": [
+            "我用水壶，你接着说来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_073",
+      "title": "橡皮滚到哪",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我的橡皮停在中间，你那个滚到边上了呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_073_a",
+          "label": "远的才赢吧",
+          "lines": [
+            "这次是离桌边越近才算赢的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_073_b",
+          "label": "让你得意一下",
+          "lines": [
+            "你看，我就说我这个最完美嘛。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_073_c",
+          "label": "不比了",
+          "lines": [
+            "好吧，这次就不比了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_075",
+      "title": "空盒子的赌注",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你猜盒子里面到底有没有东西呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_075_a",
+          "label": "有东西",
+          "lines": [
+            "你猜错了，它其实是空的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_075_b",
+          "label": "什么也没有",
+          "lines": [
+            "你的判断很准，里面确实是空的呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_075_c",
+          "label": "我不猜了",
+          "lines": [
+            "那我就直接告诉你它里面什么都没有。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r009",
+      "title": "小鼓猜材质",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你觉得我这敲击声是啥做的呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r009_a",
+          "label": "是木头",
+          "lines": [
+            "你猜得真准呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r009_b",
+          "label": "是铁吗",
+          "lines": [
+            "不是铁，这可是木头的声音呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r009_c",
+          "label": "不猜了",
+          "lines": [
+            "是木头啦。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r010",
+      "title": "单脚站稳",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "哎呀，我先落地了，这局输啦。"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r010_a",
+          "label": "再来一次",
+          "lines": [
+            "要不我们再来一局？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r010_b",
+          "label": "谁赢了",
+          "lines": [
+            "你赢了啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r010_c",
+          "label": "我也快倒了",
+          "lines": [
+            "我先脚软了，认输了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r011",
+      "title": "纸面迷宫",
+      "category": "玩笑",
+      "place": "粉色房间书桌旁",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你觉得这个迷宫的哪边能走通呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r011_a",
+          "label": "走左边",
+          "lines": [
+            "这里好像是死胡同，你试试右边好吗。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r011_b",
+          "label": "走右边",
+          "lines": [
+            "没错，就是右边呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r011_c",
+          "label": "我想自己找",
+          "lines": [
+            "你先自己摸索着找吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph4_r023",
+      "title": "小手帕的挑战",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你那帕子怎么一下子就打好了，快教教我呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph4_r023_a",
+          "label": "想学吗",
+          "lines": [
+            "你教我一个最简单的手法好吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r023_b",
+          "label": "先认输",
+          "lines": [
+            "行吧，我认输了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph4_r023_c",
+          "label": "我慢点演示",
+          "lines": [
+            "你动作真好看，我得好好看看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    }
+  ]
+}

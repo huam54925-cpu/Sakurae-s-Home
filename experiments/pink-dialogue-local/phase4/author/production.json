@@ -1,0 +1,78 @@
+{
+  "production": {
+    "requests": 1958,
+    "seconds": 657.026,
+    "prompted": 838471,
+    "completion": 23694
+  },
+  "diagnostic": {
+    "requests": 59,
+    "seconds": 22.333,
+    "prompted": 26566,
+    "completion": 778
+  },
+  "reviews": {
+    "requests": 3501,
+    "seconds": 1380.521,
+    "prompted": 1104686,
+    "completion": 45318
+  },
+  "all_local": {
+    "requests": 6284,
+    "seconds": 2333.348,
+    "prompted": 2193971,
+    "completion": 79336
+  },
+  "first": 165,
+  "other_initial": 180,
+  "retry_draws": 690,
+  "retry_slots": 195,
+  "retry_picks": 155,
+  "replaced": 19,
+  "auto": 339,
+  "pending": 161,
+  "review_lines": 201,
+  "disputes": 59,
+  "grades": {
+    "S": 483,
+    "A": 9,
+    "B": 8
+  },
+  "perfect": 390,
+  "pending_perfect": 107,
+  "vram_max_mib": 3231,
+  "history_lines": 9473,
+  "examples": 34,
+  "with_memory": 115,
+  "with_environment": 471,
+  "no_training": true,
+  "no_adapter": true,
+  "final_states": {
+    "author_reviewed": 188,
+    "auto_selected": 294,
+    "author_modified": 18
+  },
+  "review_groups": {
+    "flagged": 161,
+    "sample": 40,
+    "extra": 5
+  },
+  "confirmed_branches": 9,
+  "edited_openings": 3,
+  "changed_sources": 0,
+  "reviewed": 206,
+  "distinct_reviewed_stories": 103,
+  "timing_enabled": false,
+  "duplicate": 0,
+  "near_duplicate": 0,
+  "missing_glyphs": 0,
+  "invalid_links": 0,
+  "ab": {
+    "A": 29,
+    "B": 55,
+    "inconclusive": 28,
+    "neither": 8
+  },
+  "release": "0.1.1",
+  "data_sha256": "2a6fcc90c239bc7170944f856b863b69761cfa0400f53cf8de82942d75bba5d7"
+}
