@@ -1,0 +1,127 @@
+[
+  {
+    "id": "pocket_a",
+    "left": "pocket_a_B1",
+    "right": "pocket_a_A1"
+  },
+  {
+    "id": "bell_b",
+    "left": "bell_b_A1",
+    "right": "bell_b_B1"
+  },
+  {
+    "id": "slipper_c",
+    "left": "slipper_c_A1",
+    "right": "slipper_c_B1"
+  },
+  {
+    "id": "mirror_a",
+    "left": "mirror_a_A1",
+    "right": "mirror_a_B1"
+  },
+  {
+    "id": "linen_b",
+    "left": "linen_b_B1",
+    "right": "linen_b_A1"
+  },
+  {
+    "id": "wake_c",
+    "left": "wake_c_A1",
+    "right": "wake_c_B1"
+  },
+  {
+    "id": "plank_a",
+    "left": "plank_a_B1",
+    "right": "plank_a_A1"
+  },
+  {
+    "id": "arc_b",
+    "left": "arc_b_A1",
+    "right": "arc_b_B1"
+  },
+  {
+    "id": "peach_c",
+    "left": "peach_c_B1",
+    "right": "peach_c_A1"
+  },
+  {
+    "id": "parasol_a",
+    "left": "parasol_a_B1",
+    "right": "parasol_a_A1"
+  },
+  {
+    "id": "frame_b",
+    "left": "frame_b_B1",
+    "right": "frame_b_A1"
+  },
+  {
+    "id": "spinner_c",
+    "left": "spinner_c_B1",
+    "right": "spinner_c_A1"
+  },
+  {
+    "id": "scent_a",
+    "left": "scent_a_B1",
+    "right": "scent_a_A1"
+  },
+  {
+    "id": "fog_b",
+    "left": "fog_b_A1",
+    "right": "fog_b_B1"
+  },
+  {
+    "id": "cocoa_c",
+    "left": "cocoa_c_B1",
+    "right": "cocoa_c_A1"
+  },
+  {
+    "id": "flash_a",
+    "left": "flash_a_A1",
+    "right": "flash_a_B1"
+  },
+  {
+    "id": "sip_b",
+    "left": "sip_b_A1",
+    "right": "sip_b_B1"
+  },
+  {
+    "id": "dice_c",
+    "left": "dice_c_B1",
+    "right": "dice_c_A1"
+  },
+  {
+    "id": "cups_a",
+    "left": "cups_a_B1",
+    "right": "cups_a_A1"
+  },
+  {
+    "id": "tower_b",
+    "left": "tower_b_B1",
+    "right": "tower_b_A1"
+  },
+  {
+    "id": "wink_c",
+    "left": "wink_c_A1",
+    "right": "wink_c_B1"
+  },
+  {
+    "id": "notch_a",
+    "left": "notch_a_A1",
+    "right": "notch_a_B1"
+  },
+  {
+    "id": "seat_b",
+    "left": "seat_b_A1",
+    "right": "seat_b_B1"
+  },
+  {
+    "id": "reverse_c",
+    "left": "reverse_c_B1",
+    "right": "reverse_c_A1"
+  },
+  {
+    "id": "marble_a",
+    "left": "marble_a_A1",
+    "right": "marble_a_B1"
+  }
+]

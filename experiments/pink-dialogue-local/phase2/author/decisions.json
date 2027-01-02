@@ -1,0 +1,636 @@
+{
+  "schema": "pink.phase2.reviewed.v1",
+  "dataset_sha256": "ace9af08f5831580d6f1994688b7155b66873c160fd0d2169e63051aa8eb4edd",
+  "train_allowed": false,
+  "rag_allowed": false,
+  "automatic_training": false,
+  "kept": [
+    {
+      "id": "pocket_o",
+      "pick": "pocket_o_B3",
+      "multiple_shown": true
+    },
+    {
+      "id": "pocket_a",
+      "pick": "pocket_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "pocket_b",
+      "pick": "pocket_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "pocket_c",
+      "pick": "pocket_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "bell_o",
+      "pick": "bell_o_B6",
+      "multiple_shown": true
+    },
+    {
+      "id": "bell_a",
+      "pick": "bell_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "bell_b",
+      "pick": "bell_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "bell_c",
+      "pick": "bell_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "slipper_o",
+      "pick": "slipper_o_B4",
+      "multiple_shown": true
+    },
+    {
+      "id": "slipper_a",
+      "pick": "slipper_a_B3",
+      "multiple_shown": true
+    },
+    {
+      "id": "slipper_b",
+      "pick": "slipper_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "slipper_c",
+      "pick": "slipper_c_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "mirror_o",
+      "pick": "mirror_o_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "mirror_a",
+      "pick": "mirror_a_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "mirror_b",
+      "pick": "mirror_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "mirror_c",
+      "pick": "mirror_c_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "linen_o",
+      "pick": "linen_o_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "linen_a",
+      "pick": "linen_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "linen_b",
+      "pick": "linen_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "linen_c",
+      "pick": "linen_c_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "wake_o",
+      "pick": "wake_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "wake_a",
+      "pick": "wake_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "wake_b",
+      "pick": "wake_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "wake_c",
+      "pick": "wake_c_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "plank_o",
+      "pick": "plank_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "plank_a",
+      "pick": "plank_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "plank_b",
+      "pick": "plank_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "plank_c",
+      "pick": "plank_c_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "arc_o",
+      "pick": "arc_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "arc_a",
+      "pick": "arc_a_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "arc_b",
+      "pick": "arc_b_B1",
+      "multiple_shown": true
+    },
+    {
+      "id": "arc_c",
+      "pick": "arc_c_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "peach_o",
+      "pick": "peach_o_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "peach_a",
+      "pick": "peach_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "peach_b",
+      "pick": "peach_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "peach_c",
+      "pick": "peach_c_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "parasol_o",
+      "pick": "parasol_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "parasol_a",
+      "pick": "parasol_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "parasol_b",
+      "pick": "parasol_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "parasol_c",
+      "pick": "parasol_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "frame_o",
+      "pick": "frame_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "frame_a",
+      "pick": "frame_a_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "frame_b",
+      "pick": "frame_b_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "frame_c",
+      "pick": "frame_c_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "spinner_o",
+      "pick": "spinner_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "spinner_a",
+      "pick": "spinner_a_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "spinner_b",
+      "pick": "spinner_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "spinner_c",
+      "pick": "spinner_c_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "scent_o",
+      "pick": "scent_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "scent_a",
+      "pick": "scent_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "scent_b",
+      "pick": "scent_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "scent_c",
+      "pick": "scent_c_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "fog_o",
+      "pick": "fog_o_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "fog_a",
+      "pick": "fog_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "fog_b",
+      "pick": "fog_b_B1",
+      "multiple_shown": true
+    },
+    {
+      "id": "fog_c",
+      "pick": "fog_c_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "cocoa_o",
+      "pick": "cocoa_o_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "cocoa_a",
+      "pick": "cocoa_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "cocoa_b",
+      "pick": "cocoa_b_B4",
+      "multiple_shown": false
+    },
+    {
+      "id": "cocoa_c",
+      "pick": "cocoa_c_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "flash_o",
+      "pick": "flash_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "flash_a",
+      "pick": "flash_a_B5",
+      "multiple_shown": true
+    },
+    {
+      "id": "flash_b",
+      "pick": "flash_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "flash_c",
+      "pick": "flash_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "sip_o",
+      "pick": "sip_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "sip_a",
+      "pick": "sip_a_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "sip_b",
+      "pick": "sip_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "sip_c",
+      "pick": "sip_c_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "dice_o",
+      "pick": "dice_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "dice_a",
+      "pick": "dice_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "dice_b",
+      "pick": "dice_b_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "dice_c",
+      "pick": "dice_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "cups_o",
+      "pick": "cups_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "cups_a",
+      "pick": "cups_a_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "cups_b",
+      "pick": "cups_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "cups_c",
+      "pick": "cups_c_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "tower_o",
+      "pick": "tower_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "tower_a",
+      "pick": "tower_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "tower_b",
+      "pick": "tower_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "tower_c",
+      "pick": "tower_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "wink_o",
+      "pick": "wink_o_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "wink_a",
+      "pick": "wink_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "wink_b",
+      "pick": "wink_b_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "wink_c",
+      "pick": "wink_c_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "notch_o",
+      "pick": "notch_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "notch_a",
+      "pick": "notch_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "notch_b",
+      "pick": "notch_b_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "notch_c",
+      "pick": "notch_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "seat_o",
+      "pick": "seat_o_B5",
+      "multiple_shown": false
+    },
+    {
+      "id": "seat_a",
+      "pick": "seat_a_B2",
+      "multiple_shown": false
+    },
+    {
+      "id": "seat_b",
+      "pick": "seat_b_B2",
+      "multiple_shown": true
+    },
+    {
+      "id": "seat_c",
+      "pick": "seat_c_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "reverse_o",
+      "pick": "reverse_o_B3",
+      "multiple_shown": true
+    },
+    {
+      "id": "reverse_a",
+      "pick": "reverse_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "reverse_b",
+      "pick": "reverse_b_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "reverse_c",
+      "pick": "reverse_c_B6",
+      "multiple_shown": false
+    },
+    {
+      "id": "marble_o",
+      "pick": "marble_o_B3",
+      "multiple_shown": false
+    },
+    {
+      "id": "marble_a",
+      "pick": "marble_a_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "marble_b",
+      "pick": "marble_b_B1",
+      "multiple_shown": false
+    },
+    {
+      "id": "marble_c",
+      "pick": "marble_c_B3",
+      "multiple_shown": false
+    }
+  ],
+  "votes": [
+    {
+      "id": "pocket_a",
+      "pick": "pocket_a_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "bell_b",
+      "pick": "bell_b_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "slipper_c",
+      "pick": "slipper_c_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "mirror_a",
+      "pick": "mirror_a_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "linen_b",
+      "pick": "linen_b_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "wake_c",
+      "pick": "wake_c_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "plank_a",
+      "pick": "plank_a_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "arc_b",
+      "pick": "arc_b_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "peach_c",
+      "pick": "peach_c_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "parasol_a",
+      "pick": "parasol_a_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "frame_b",
+      "pick": "frame_b_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "spinner_c",
+      "pick": "spinner_c_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "scent_a",
+      "pick": "scent_a_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "fog_b",
+      "pick": "fog_b_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "cocoa_c",
+      "pick": "cocoa_c_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "flash_a",
+      "pick": "flash_a_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "sip_b",
+      "pick": "sip_b_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "dice_c",
+      "pick": "dice_c_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "cups_a",
+      "pick": "cups_a_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "tower_b",
+      "pick": "tower_b_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "wink_c",
+      "pick": "wink_c_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "notch_a",
+      "pick": "notch_a_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "seat_b",
+      "pick": "seat_b_A1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "reverse_c",
+      "pick": "reverse_c_B1",
+      "trial_shown_before_vote": true
+    },
+    {
+      "id": "marble_a",
+      "pick": "marble_a_B1",
+      "trial_shown_before_vote": true
+    }
+  ]
+}

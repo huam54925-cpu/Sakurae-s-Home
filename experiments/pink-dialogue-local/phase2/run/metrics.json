@@ -1,0 +1,135 @@
+{
+  "scenes": 25,
+  "selected": 100,
+  "generated": 327,
+  "control": 25,
+  "batch": 302,
+  "extra_selected_openings": 7,
+  "extra_selected_replies": 24,
+  "selected_length": {
+    "25-28": 1,
+    "<=24": 99
+  },
+  "soft_endings": 34,
+  "active_examples": 34,
+  "card_requests": 184,
+  "no_card": 118,
+  "card_usage": {
+    "a_b01_04": 35,
+    "a_b01_06": 27,
+    "a_b01_05": 35,
+    "a_b01_09": 28,
+    "a_b01_08": 15,
+    "a_b01_07": 11,
+    "a_b01_12": 9,
+    "a_b01_02": 14,
+    "a_b01_01": 10
+  },
+  "local_memory": 21,
+  "control_grades": {
+    "A": {
+      "2": 9,
+      "1": 12,
+      "0": 4
+    },
+    "B": {
+      "1": 10,
+      "2": 14,
+      "0": 1
+    }
+  },
+  "score_wins": {
+    "A": 3,
+    "B": 10,
+    "tie": 12
+  },
+  "control_timing": {
+    "A": {
+      "request_median_s": 0.3376,
+      "prompt_tokens_mean": 381.64,
+      "cached_tokens_mean": 152
+    },
+    "B": {
+      "request_median_s": 0.3699,
+      "prompt_tokens_mean": 410.56,
+      "cached_tokens_mean": 145.96
+    }
+  },
+  "sessions": [
+    {
+      "name": "open-1798862935944670000",
+      "queued": 75,
+      "done": 75,
+      "free_start_mib": 7956,
+      "load_s": 16.057,
+      "total_s": 42.972,
+      "request_s": 25.1543,
+      "peak_mib": 3231
+    },
+    {
+      "name": "reopen-1798863040592519400",
+      "queued": 24,
+      "done": 24,
+      "free_start_mib": 7956,
+      "load_s": 11.889,
+      "total_s": 21.33,
+      "request_s": 8.0168,
+      "peak_mib": 3229
+    },
+    {
+      "name": "reply-1798863086041891400",
+      "queued": 175,
+      "done": 175,
+      "free_start_mib": 7956,
+      "load_s": 8.362,
+      "total_s": 66.587,
+      "request_s": 56.2916,
+      "peak_mib": 3231
+    },
+    {
+      "name": "retry-1798863239621679600",
+      "queued": 41,
+      "done": 41,
+      "free_start_mib": 7956,
+      "load_s": 7.728,
+      "total_s": 23.107,
+      "request_s": 13.8995,
+      "peak_mib": 3231
+    },
+    {
+      "name": "hard-1798863297558898800",
+      "queued": 12,
+      "done": 12,
+      "free_start_mib": 7956,
+      "load_s": 8.092,
+      "total_s": 14.051,
+      "request_s": 4.5407,
+      "peak_mib": 3229
+    }
+  ],
+  "total_s": 168.047,
+  "load_s": 52.128,
+  "request_s": 107.903,
+  "cpu_pct": {
+    "samples": 322,
+    "average": 15.24,
+    "peak": 44.4
+  },
+  "gpu_pct": {
+    "samples": 295,
+    "average": 56.96,
+    "peak": 88
+  },
+  "gpu_mib": {
+    "samples": 295,
+    "average": 2621.26,
+    "peak": 3231
+  },
+  "server_rss_mib": {
+    "samples": 322,
+    "average": 2667.02,
+    "peak": 3724
+  },
+  "result_hash": "dff9d3b26aef023672700c6d7720e2afc01f80cafc2dfd5671e26974fbeb0e2c",
+  "selection_hash": "2cf18adbb892cba7d4bd8aa6b307a6827a447aad619a5d85b24aeb4645fcb80a"
+}

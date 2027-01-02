@@ -1,6 +1,8 @@
 # 小粉对白 · 本地生成小样
 
-**最新一轮**　[Gemma 本地生成、作者改稿与训练准备](gemma-pilot/README.md) · [12 题润色实录](gemma-pilot/POLISH.md) · [游戏对话包 1.0.1](gemma-pilot/pink-gemma-1.0.1.json)
+**第二册已试读**　[第二阶段概览](phase2/README.md) · [作者选定的 100 句](phase2/author/selected.json) · [换稿与对照投票](phase2/author/README.md) · [问题与处理](phase2/ISSUES.md) · [8 GB 微调预检](phase2/PREFLIGHT.md)
+
+**第一册**　[Gemma 本地生成、作者改稿与训练准备](gemma-pilot/README.md) · [12 题润色实录](gemma-pilot/POLISH.md) · [游戏对话包 1.0.1](gemma-pilot/pink-gemma-1.0.1.json)
 
 ## 早期双模型试验
 

@@ -1,0 +1,182 @@
+{
+  "batch": "phase2-offline-only",
+  "train_allowed": false,
+  "permanent_rag": false,
+  "cards": [
+    {
+      "id": "w_b01_01",
+      "role": "context",
+      "reason": "仅入固定边界，不推断地图和往事",
+      "digest": "538ba8ceeaec7d29028cb700ae02f25643000ef395b2f019bc7279477cdf1841"
+    },
+    {
+      "id": "w_b01_02",
+      "role": "context",
+      "reason": "仅入固定边界，不推断地图和往事",
+      "digest": "db6fe12d11007ef74f48ac702843e83927776c33e322b36387c6942dfd3b92b5"
+    },
+    {
+      "id": "w_b01_03",
+      "role": "context",
+      "reason": "仅入固定边界，不推断地图和往事",
+      "digest": "865144811bcf3a36afa0ef161e3f2d7240df21d3bb199d2738487808e19bb754"
+    },
+    {
+      "id": "w_b01_04",
+      "role": "context",
+      "reason": "仅入固定边界，不推断地图和往事",
+      "digest": "f697a7813ed7763ac106244f748398fcdbbc42427ce7066881bdc00ef1525ae2"
+    },
+    {
+      "id": "c_b01_01",
+      "role": "context",
+      "reason": "仅选行为约束，夸奖归属按编辑要求处理",
+      "digest": "de1bfd780b535a54e8ab15a714277c781dd59c7c9e8aa07460abfbc27de34f9d"
+    },
+    {
+      "id": "c_b01_02",
+      "role": "context",
+      "reason": "仅选行为约束，夸奖归属按编辑要求处理",
+      "digest": "229253852419b66e65576b7db94fb65d96880af9c8718da1baf64628aaef0127"
+    },
+    {
+      "id": "c_b01_03",
+      "role": "context",
+      "reason": "仅选行为约束，夸奖归属按编辑要求处理",
+      "digest": "97f682d36f4d4a7f43870a79b7b36492e414029397b20a6f8b9da7f998866399"
+    },
+    {
+      "id": "c_b01_04",
+      "role": "context",
+      "reason": "仅选行为约束，夸奖归属按编辑要求处理",
+      "digest": "36815545e13d13c8a7e4f395c198b9cca3ccba15d5b5e612919660d69a3fb7db"
+    },
+    {
+      "id": "a_b01_01",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "45c34ecd62387df862be9e5dbae0181272ba7290366422c75bdf03213a49e289"
+    },
+    {
+      "id": "a_b01_02",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "fc8dbaac28e3e80a7205f5ea6e1b89d1999e7536f142c9219f3b1b6e8486fb2b"
+    },
+    {
+      "id": "a_b01_03",
+      "role": "hold",
+      "reason": "窗景仅核过题录，明暗构图待查",
+      "digest": "e3f701e7a5931504990c300ff08cbd6e6f53e1fc4321295417cdcc228b62992b"
+    },
+    {
+      "id": "a_b01_04",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "62d91209be86f1734a5eace9e923f41cefb814fb4a201bb410648d313d04f0f6"
+    },
+    {
+      "id": "a_b01_05",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "1cf768104b7cfade7d81cc006b0b9c3f96a68cce86de1d9eeabfdbaa8081b1e6"
+    },
+    {
+      "id": "a_b01_06",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "6931873c1e9850ad4295a1779c1f6a27d109d6159f4ec8e855e57ce4f474b760"
+    },
+    {
+      "id": "a_b01_07",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "e38bd7bc865ab634c0080750209a4c8b3fd029fee8545564c6b7d7124b5fef94"
+    },
+    {
+      "id": "a_b01_08",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "9238d5b1f12fbf138ca5d8814fa4cd6e357acf75bf1c8805bc79c2e5f724e24e"
+    },
+    {
+      "id": "a_b01_09",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "015eb03496c249acb9841bbae48936a472a243da7b511c804655da794b7ad9cf"
+    },
+    {
+      "id": "a_b01_10",
+      "role": "hold",
+      "reason": "馆藏图层次未实看",
+      "digest": "ca99949ca060d34826760b73a3df1029ea610a356acd5f8304cb3a2498ac0a5c"
+    },
+    {
+      "id": "a_b01_11",
+      "role": "hold",
+      "reason": "图录不支持具体鸟居与石阶方位",
+      "digest": "1215505aabc9f9cd6f7a927d91079fc87696401081bf76b3da75f9b44c7a3023"
+    },
+    {
+      "id": "a_b01_12",
+      "role": "eligible",
+      "reason": "仅用 sensory，必须满足全部场景条件，禁用条件优先",
+      "digest": "855c6c76b78a4caacb5ca63a762a4fb5d15daad172c07a9e97cb11e2c0ec67d8"
+    }
+  ],
+  "eligible_examples": [
+    "bear_a",
+    "bear_b",
+    "bookmark_a",
+    "bridge_b",
+    "bridge_c",
+    "cloud_a",
+    "cloud_c",
+    "curtain_b",
+    "echo_a",
+    "fold_b",
+    "kite_a",
+    "kite_b",
+    "leaf_b",
+    "leaf_c",
+    "map_a",
+    "map_c",
+    "path_a",
+    "path_b",
+    "petal_c",
+    "photo_b",
+    "photo_c",
+    "pulloff_a",
+    "puzzle_a",
+    "puzzle_b",
+    "puzzle_c",
+    "rail_b",
+    "rail_c",
+    "ribbon_a",
+    "steps_a",
+    "stones_a",
+    "stones_c",
+    "warm_b",
+    "warm_c",
+    "yarn_a",
+    "yarn_c"
+  ],
+  "skipped_examples": [
+    "bear_c",
+    "bridge_a",
+    "cloud_b",
+    "echo_b",
+    "echo_c",
+    "film_a",
+    "film_c",
+    "fold_a",
+    "fold_c",
+    "kite_c",
+    "pulloff_b",
+    "ribbon_c",
+    "sheet_b",
+    "warm_a"
+  ],
+  "base_hash": "dcfebcedb8696754c81ac17d6beeeae1dcd6aed31cb4566c2cb36b5e216024a9",
+  "memory_scope": "only same scene when explicit"
+}

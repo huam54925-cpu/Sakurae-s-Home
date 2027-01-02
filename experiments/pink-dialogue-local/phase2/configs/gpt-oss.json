@@ -1,0 +1,28 @@
+{
+  "role": "special_scenes_only",
+  "inference": {
+    "model": "gpt-oss-20b-abliterated:Q4_K_M",
+    "sha256": "67cbe975b6d742aa022cde70e571ee1e6dd24966d8171a4c5599492d43ee16f3",
+    "adapter": null,
+    "active_in_phase2": false,
+    "reference_context": 1024,
+    "threads": 6,
+    "layers": 6,
+    "reasoning_effort": "low",
+    "max_tokens": 192
+  },
+  "training": {
+    "enabled": false,
+    "train_allowed": false,
+    "previous_method": "output_projection_lora",
+    "target": "output.weight",
+    "r": 8,
+    "alpha": 8,
+    "legacy_adapter_sha256": "c21e94ea843f516af28c98cf469d2a7346f45a1a2ea32642452d978c793be386",
+    "update_legacy_adapter": false,
+    "executed_steps": 0,
+    "checkpoint": null
+  },
+  "shared_scope": "../run/scope.json",
+  "retrieval_enabled": false
+}

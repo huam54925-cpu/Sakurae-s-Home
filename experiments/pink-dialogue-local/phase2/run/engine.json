@@ -1,0 +1,25 @@
+{
+  "model": "gemma4/e4b-it-q4_K_M",
+  "digest": "sha256:370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+  "adapter": null,
+  "ctx": 1024,
+  "params": {
+    "temperature": 0.72,
+    "top_p": 0.91,
+    "top_k": 45,
+    "min_p": 0.04,
+    "repeat_penalty": 1.03,
+    "stream": false,
+    "cache_prompt": true,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_tokens": 64,
+    "stop": [
+      "\n"
+    ]
+  },
+  "threads": 6,
+  "layers": 99,
+  "slots": 1
+}

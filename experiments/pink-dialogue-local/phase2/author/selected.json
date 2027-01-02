@@ -1,0 +1,1136 @@
+{
+  "schema": "pink.phase2.reviewed-transcript.v1",
+  "source_sha256": "ace9af08f5831580d6f1994688b7155b66873c160fd0d2169e63051aa8eb4edd",
+  "status": "review_only",
+  "train_allowed": false,
+  "rag_allowed": false,
+  "automatic_training": false,
+  "stats": {
+    "scenes": 25,
+    "kept": 100,
+    "unchanged": 95,
+    "switched": [
+      "wake_c",
+      "frame_b",
+      "fog_b",
+      "seat_b",
+      "reverse_o"
+    ],
+    "rewrites": 0,
+    "rejections": 0,
+    "multiple_shown": 15,
+    "first_draw_selected": 28,
+    "retry_selected": 29,
+    "paired_votes": {
+      "B": 16,
+      "A": 9
+    },
+    "position": {
+      "left": 14,
+      "right": 11
+    },
+    "trial_shown_before_vote": 25
+  },
+  "scenes": [
+    {
+      "id": "pocket",
+      "title": "枕套的小口袋",
+      "place": "粉色卧室床边",
+      "time": "清晨",
+      "facts": "口袋是空的，刚好装下一张小纸条。",
+      "beat": "换枕套时翻出缝在内侧的小口袋",
+      "story_only_memory": null,
+      "opening": {
+        "id": "pocket_o",
+        "key": "pocket_o_B3",
+        "initial_key": "pocket_o_B3",
+        "text": "你看这枕套里有个小口袋，好像是专门用来藏什么的呀。"
+      },
+      "branches": [
+        {
+          "id": "pocket_a",
+          "key": "pocket_a_B2",
+          "initial_key": "pocket_a_B2",
+          "text": "我还没想好，可能是一张很小的图画吧。",
+          "button": "留给明早",
+          "player": "打算给明早的自己留什么呀？",
+          "generated_with_opening": "pocket_o_B3"
+        },
+        {
+          "id": "pocket_b",
+          "key": "pocket_b_B2",
+          "initial_key": "pocket_b_B2",
+          "text": "你想偷看呀，那可不行哦。",
+          "button": "我能偷看吗",
+          "player": "等你放好了我可以偷看吗？",
+          "generated_with_opening": "pocket_o_B3"
+        },
+        {
+          "id": "pocket_c",
+          "key": "pocket_c_B3",
+          "initial_key": "pocket_c_B3",
+          "text": "那咱们就假装它一直都没出现过吧。",
+          "button": "替你保密",
+          "player": "我就假装没看见这个小口袋。",
+          "generated_with_opening": "pocket_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "title": "不响的铃铛",
+      "place": "粉色房间的书桌",
+      "time": "午后",
+      "facts": "你正用拇指压住铃舌，故意没松开。",
+      "beat": "钟摆轻响，手里的小铃铛却摇不响",
+      "story_only_memory": null,
+      "opening": {
+        "id": "bell_o",
+        "key": "bell_o_B6",
+        "initial_key": "bell_o_B6",
+        "text": "你觉得这个小铃铛怎么就静悄悄的呢？"
+      },
+      "branches": [
+        {
+          "id": "bell_a",
+          "key": "bell_a_B1",
+          "initial_key": "bell_a_B1",
+          "text": "是啊，我就是故意的呀。",
+          "button": "按住了吧",
+          "player": "是不是被你的手指按住了？",
+          "generated_with_opening": "bell_o_B6"
+        },
+        {
+          "id": "bell_b",
+          "key": "bell_b_B1",
+          "initial_key": "bell_b_B1",
+          "text": "它可能只是在酝酿一场梦呢。",
+          "button": "它睡着啦",
+          "player": "小铃铛是不是睡着了呀？",
+          "generated_with_opening": "bell_o_B6"
+        },
+        {
+          "id": "bell_c",
+          "key": "bell_c_B3",
+          "initial_key": "bell_c_B3",
+          "text": "我还会按着它不放的。",
+          "button": "先别响",
+          "player": "我想先安静读完这一页。",
+          "generated_with_opening": "bell_o_B6"
+        }
+      ]
+    },
+    {
+      "id": "slipper",
+      "title": "一只拖鞋的去向",
+      "place": "卧室圆地毯旁",
+      "time": "黄昏",
+      "facts": "你的另一只拖鞋不知去哪儿了，还没有找到。",
+      "beat": "雨后斜阳落在圆地毯上，一只兔子拖鞋在脚边",
+      "story_only_memory": null,
+      "opening": {
+        "id": "slipper_o",
+        "key": "slipper_o_B4",
+        "initial_key": "slipper_o_B4",
+        "text": "我的兔子拖鞋是不是偷偷跑去晒太阳啦？"
+      },
+      "branches": [
+        {
+          "id": "slipper_a",
+          "key": "slipper_a_B3",
+          "initial_key": "slipper_a_B3",
+          "text": "我先看看地毯边这一块。",
+          "button": "我找床底",
+          "player": "我帮你找床底下，你找哪儿？",
+          "generated_with_opening": "slipper_o_B4"
+        },
+        {
+          "id": "slipper_b",
+          "key": "slipper_b_B2",
+          "initial_key": "slipper_b_B2",
+          "text": "那它肯定去地毯的阴影里玩了呀。",
+          "button": "兔子跑了",
+          "player": "另一只兔子大概自己蹦走了。",
+          "generated_with_opening": "slipper_o_B4"
+        },
+        {
+          "id": "slipper_c",
+          "key": "slipper_c_B1",
+          "initial_key": "slipper_c_B1",
+          "text": "嗯……我的脚好像有点凉飕飕的。",
+          "button": "你脚冷吗",
+          "player": "光着一只脚，不觉得冷吗？",
+          "generated_with_opening": "slipper_o_B4"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "title": "镜子里的一点亮",
+      "place": "床头小台灯旁",
+      "time": "夜间",
+      "facts": "镜背贴了颗银色小星星，是你自己贴的，没贴在正中。",
+      "beat": "暖灯映在你手里的玻璃小圆镜边上",
+      "story_only_memory": null,
+      "opening": {
+        "id": "mirror_o",
+        "key": "mirror_o_B1",
+        "initial_key": "mirror_o_B1",
+        "text": "你看，我偷偷把这颗星星贴在这里了。"
+      },
+      "branches": [
+        {
+          "id": "mirror_a",
+          "key": "mirror_a_B5",
+          "initial_key": "mirror_a_B5",
+          "text": "是吗？我可是斟酌了半天才选到这个地方的呀。",
+          "button": "边上更好看",
+          "player": "你挑的位置真好看，一点也不挤。",
+          "generated_with_opening": "mirror_o_B1"
+        },
+        {
+          "id": "mirror_b",
+          "key": "mirror_b_B1",
+          "initial_key": "mirror_b_B1",
+          "text": "不用啦，偏着才更特别嘛。",
+          "button": "我给贴正",
+          "player": "要不要我把它移到正中间？",
+          "generated_with_opening": "mirror_o_B1"
+        },
+        {
+          "id": "mirror_c",
+          "key": "mirror_c_B1",
+          "initial_key": "mirror_c_B1",
+          "text": "你真想看它？过来，我给你转一转。",
+          "button": "给我看看",
+          "player": "能让我翻过来仔细看看吗？",
+          "generated_with_opening": "mirror_o_B1"
+        }
+      ]
+    },
+    {
+      "id": "linen",
+      "title": "熨不平的小山",
+      "place": "粉色卧室床尾",
+      "time": "午后",
+      "facts": "下面是你的睡衣，摸得出软软的。你没告诉对方。",
+      "beat": "刚铺好的薄被鼓起了一个小包",
+      "story_only_memory": null,
+      "opening": {
+        "id": "linen_o",
+        "key": "linen_o_B1",
+        "initial_key": "linen_o_B1",
+        "text": "你快猜猜，这个小山包里藏着什么呀？"
+      },
+      "branches": [
+        {
+          "id": "linen_a",
+          "key": "linen_a_B1",
+          "initial_key": "linen_a_B1",
+          "text": "嗯，你真是个厉害的侦探呀。",
+          "button": "是睡衣吧",
+          "player": "摸着软软的，是你的睡衣吗？",
+          "generated_with_opening": "linen_o_B1"
+        },
+        {
+          "id": "linen_b",
+          "key": "linen_b_B1",
+          "initial_key": "linen_b_B1",
+          "text": "你这话说得，好像我藏了什么惊天大秘密似的。",
+          "button": "藏了座山",
+          "player": "你连睡觉都要带座小山吗？",
+          "generated_with_opening": "linen_o_B1"
+        },
+        {
+          "id": "linen_c",
+          "key": "linen_c_B5",
+          "initial_key": "linen_c_B5",
+          "text": "好吧，我先把这身睡衣挪开给你躺下。",
+          "button": "我想躺会儿",
+          "player": "我不猜了，想躺下来歇一会儿。",
+          "generated_with_opening": "linen_o_B1"
+        }
+      ]
+    },
+    {
+      "id": "wake",
+      "title": "从中间断开的云",
+      "place": "湖岸草坡",
+      "time": "午后",
+      "facts": "天上的云还是一整朵，只有水里的影子散开了。",
+      "beat": "微风吹过开阔的水面，云的倒影断成了两半",
+      "story_only_memory": null,
+      "opening": {
+        "id": "wake_o",
+        "key": "wake_o_B2",
+        "initial_key": "wake_o_B2",
+        "text": "咦，你看水里那团云，怎么突然裂开了呀。"
+      },
+      "branches": [
+        {
+          "id": "wake_a",
+          "key": "wake_a_B1",
+          "initial_key": "wake_a_B1",
+          "text": "好啊，就这么站着看它呢。",
+          "button": "再等一等",
+          "player": "我陪你等它重新合上吧。",
+          "generated_with_opening": "wake_o_B2"
+        },
+        {
+          "id": "wake_b",
+          "key": "wake_b_B2",
+          "initial_key": "wake_b_B2",
+          "text": "它还是一整朵的，不过水面上的影子可就碎成一堆了。",
+          "button": "天上也裂了",
+          "player": "天上那朵也裂开了吗？",
+          "generated_with_opening": "wake_o_B2"
+        },
+        {
+          "id": "wake_c",
+          "key": "wake_c_B2",
+          "initial_key": "wake_c_B1",
+          "text": "好，我看着它慢慢重新粘合起来。",
+          "button": "不说话了",
+          "player": "我们就安静看会儿水面吧。",
+          "generated_with_opening": "wake_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "plank",
+      "title": "第五块木板",
+      "place": "湖边木栈道",
+      "time": "黄昏",
+      "facts": "从你们脚边往前数第五块颜色最浅。两人还没往前走。",
+      "beat": "一排旧木板之间换了一块浅色的新木板",
+      "story_only_memory": null,
+      "opening": {
+        "id": "plank_o",
+        "key": "plank_o_B3",
+        "initial_key": "plank_o_B3",
+        "text": "你觉得哪块木板的颜色跟其他的不一样呢？"
+      },
+      "branches": [
+        {
+          "id": "plank_a",
+          "key": "plank_a_B1",
+          "initial_key": "plank_a_B1",
+          "text": "没错，就是它，它比周围的都要浅好多。",
+          "button": "第五块",
+          "player": "我猜是前面第五块，对吗？",
+          "generated_with_opening": "plank_o_B3"
+        },
+        {
+          "id": "plank_b",
+          "key": "plank_b_B2",
+          "initial_key": "plank_b_B2",
+          "text": "它比周围的都浅一点点哦。",
+          "button": "给点提示",
+          "player": "别公布答案，稍微提示一下吧。",
+          "generated_with_opening": "plank_o_B3"
+        },
+        {
+          "id": "plank_c",
+          "key": "plank_c_B2",
+          "initial_key": "plank_c_B2",
+          "text": "你的腿酸了，我给你找个地方歇会儿。",
+          "button": "走累了",
+          "player": "我的腿有点酸了，想停一会儿。",
+          "generated_with_opening": "plank_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "title": "手边的一道弯",
+      "place": "湖边小木桥",
+      "time": "清晨",
+      "facts": "桥栏本身很稳。小波纹还没停。",
+      "beat": "两人走到桥中央，水面映着弯弯的桥栏，倒影在晃",
+      "story_only_memory": null,
+      "opening": {
+        "id": "arc_o",
+        "key": "arc_o_B2",
+        "initial_key": "arc_o_B2",
+        "text": "你瞧，水里的桥栏好像也跟着晃起来了呢。"
+      },
+      "branches": [
+        {
+          "id": "arc_a",
+          "key": "arc_a_B3",
+          "initial_key": "arc_a_B3",
+          "text": "不，只是水面在动。",
+          "button": "是桥在晃吗",
+          "player": "是咱们脚下这座桥在晃吗？",
+          "generated_with_opening": "arc_o_B2"
+        },
+        {
+          "id": "arc_b",
+          "key": "arc_b_B1",
+          "initial_key": "arc_b_B1",
+          "text": "那挠痒的波纹，把桥的影子都逗得跳了起来。",
+          "button": "像在挠痒",
+          "player": "水波是不是在给桥挠痒呀？",
+          "generated_with_opening": "arc_o_B2"
+        },
+        {
+          "id": "arc_c",
+          "key": "arc_c_B5",
+          "initial_key": "arc_c_B5",
+          "text": "好，我先在这儿多站一会儿再追上你。",
+          "button": "我先往前走",
+          "player": "我先走到桥头，你看完再来。",
+          "generated_with_opening": "arc_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "peach",
+      "title": "桃子色的尽头",
+      "place": "湖滨步道的歇脚处",
+      "time": "傍晚",
+      "facts": "这张椅子是干的，还没人坐下。风有点凉。",
+      "beat": "两人沿湖慢走，空木椅的椅面上只剩一小片桃色余晖",
+      "story_only_memory": null,
+      "opening": {
+        "id": "peach_o",
+        "key": "peach_o_B5",
+        "initial_key": "peach_o_B5",
+        "text": "这椅面上的桃色好像要融化了似的。"
+      },
+      "branches": [
+        {
+          "id": "peach_a",
+          "key": "peach_a_B2",
+          "initial_key": "peach_a_B2",
+          "text": "嗯，坐一会儿也挺好，风凉了。",
+          "button": "只坐一会",
+          "player": "要不咱们坐一小会儿？",
+          "generated_with_opening": "peach_o_B5"
+        },
+        {
+          "id": "peach_b",
+          "key": "peach_b_B1",
+          "initial_key": "peach_b_B1",
+          "text": "你真体贴，那我就坐在这儿歇会儿吧。",
+          "button": "留给你坐",
+          "player": "那块桃子色的位置给你坐吧。",
+          "generated_with_opening": "peach_o_B5"
+        },
+        {
+          "id": "peach_c",
+          "key": "peach_c_B2",
+          "initial_key": "peach_c_B2",
+          "text": "是啊，你可别着凉了，咱们这就回屋吧。",
+          "button": "我有点冷",
+          "player": "风吹得我有点冷，一起回屋吧。",
+          "generated_with_opening": "peach_o_B5"
+        }
+      ]
+    },
+    {
+      "id": "parasol",
+      "title": "伞上的春天",
+      "place": "樱树下的湖畔小径",
+      "time": "午后",
+      "facts": "是晴天。伞还撑着，对方就在身边。",
+      "beat": "花瓣落在你撑开的浅色阳伞上，隔着布能看见花影",
+      "story_only_memory": null,
+      "opening": {
+        "id": "parasol_o",
+        "key": "parasol_o_B3",
+        "initial_key": "parasol_o_B3",
+        "text": "你看，伞面上的花影又多了一层呢。"
+      },
+      "branches": [
+        {
+          "id": "parasol_a",
+          "key": "parasol_a_B1",
+          "initial_key": "parasol_a_B1",
+          "text": "过来吧，站得更近一点。",
+          "button": "靠近一点",
+          "player": "我可以站到你伞下看吗？",
+          "generated_with_opening": "parasol_o_B3"
+        },
+        {
+          "id": "parasol_b",
+          "key": "parasol_b_B1",
+          "initial_key": "parasol_b_B1",
+          "text": "不，就让它们安静地待在这儿吧。",
+          "button": "帮你掸掉",
+          "player": "要我帮你掸掉伞上的花瓣吗？",
+          "generated_with_opening": "parasol_o_B3"
+        },
+        {
+          "id": "parasol_c",
+          "key": "parasol_c_B3",
+          "initial_key": "parasol_c_B3",
+          "text": "是啊，我好像把伞也种开了。",
+          "button": "伞开花了",
+          "player": "你的伞也赶上春天开花啦。",
+          "generated_with_opening": "parasol_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "title": "门框里的一小块天",
+      "place": "鸟居外侧石阶",
+      "time": "正午",
+      "facts": "你们还在鸟居外，脚下没动。",
+      "beat": "石阶上有零星落瓣，抬头能看见鸟居框住一小块蓝天",
+      "story_only_memory": null,
+      "opening": {
+        "id": "frame_o",
+        "key": "frame_o_B3",
+        "initial_key": "frame_o_B3",
+        "text": "你快看，这鸟居框的蓝天，比我想象的还要亮呢。"
+      },
+      "branches": [
+        {
+          "id": "frame_a",
+          "key": "frame_a_B3",
+          "initial_key": "frame_a_B3",
+          "text": "好，我试试往左挪一下。",
+          "button": "往左半步",
+          "player": "你往左挪半步试试看？",
+          "generated_with_opening": "frame_o_B3"
+        },
+        {
+          "id": "frame_b",
+          "key": "frame_b_B2",
+          "initial_key": "frame_b_B1",
+          "text": "过来，我给你看我眼中的那片蓝天。",
+          "button": "一起看",
+          "player": "我也想看看你眼里的那幅画。",
+          "generated_with_opening": "frame_o_B3"
+        },
+        {
+          "id": "frame_c",
+          "key": "frame_c_B2",
+          "initial_key": "frame_c_B2",
+          "text": "我觉得是那几片零星的落瓣呀。",
+          "button": "最喜欢哪里",
+          "player": "这幅画里你最喜欢哪一部分？",
+          "generated_with_opening": "frame_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "spinner",
+      "title": "彩色风车",
+      "place": "小公园步道",
+      "time": "日落",
+      "facts": "纸风车是你做的。没坏。",
+      "beat": "低灯亮了，风凉起来，手里的纸风车一阵快一阵慢",
+      "story_only_memory": null,
+      "opening": {
+        "id": "spinner_o",
+        "key": "spinner_o_B2",
+        "initial_key": "spinner_o_B2",
+        "text": "你看，我这纸风车是不是转得挺欢快的？"
+      },
+      "branches": [
+        {
+          "id": "spinner_a",
+          "key": "spinner_a_B2",
+          "initial_key": "spinner_a_B2",
+          "text": "你夸我啦，感觉自己像个小小发明家似的。",
+          "button": "手真巧",
+          "player": "小粉，你做的风车转得真灵。",
+          "generated_with_opening": "spinner_o_B2"
+        },
+        {
+          "id": "spinner_b",
+          "key": "spinner_b_B1",
+          "initial_key": "spinner_b_B1",
+          "text": "行啊，你拿着转一会儿，等会儿我再要回来。",
+          "button": "借我一下",
+          "player": "能把风车借我举一会儿吗？",
+          "generated_with_opening": "spinner_o_B2"
+        },
+        {
+          "id": "spinner_c",
+          "key": "spinner_c_B2",
+          "initial_key": "spinner_c_B2",
+          "text": "你的手肯定冻着了，我们快回去暖和暖和吧。",
+          "button": "手有点凉",
+          "player": "我手都吹凉了，咱们回去吧。",
+          "generated_with_opening": "spinner_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "scent",
+      "title": "哪一边更香",
+      "place": "小公园花架下",
+      "time": "清晨",
+      "facts": "刚才右手轻轻碰过花枝，左手没碰。",
+      "beat": "你把手背凑近鼻尖，闻到淡淡花香",
+      "story_only_memory": null,
+      "opening": {
+        "id": "scent_o",
+        "key": "scent_o_B2",
+        "initial_key": "scent_o_B2",
+        "text": "你觉得是哪只手蹭到了这花的味道呀？"
+      },
+      "branches": [
+        {
+          "id": "scent_a",
+          "key": "scent_a_B1",
+          "initial_key": "scent_a_B1",
+          "text": "我就知道你会猜对的嘛。",
+          "button": "是右手",
+          "player": "我猜你用右手碰过花。",
+          "generated_with_opening": "scent_o_B2"
+        },
+        {
+          "id": "scent_b",
+          "key": "scent_b_B1",
+          "initial_key": "scent_b_B1",
+          "text": "错啦，其实是我的右手碰到的呀。",
+          "button": "一定是左手",
+          "player": "是左手吧，我就选左边。",
+          "generated_with_opening": "scent_o_B2"
+        },
+        {
+          "id": "scent_c",
+          "key": "scent_c_B2",
+          "initial_key": "scent_c_B2",
+          "text": "那真是个不走运的鼻子呀。",
+          "button": "鼻子不灵",
+          "player": "我鼻子今天罢工啦，闻不出来。",
+          "generated_with_opening": "scent_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "fog",
+      "title": "还差两根胡须",
+      "place": "夜雨中的窗边",
+      "time": "夜间",
+      "facts": "左边三根胡须，右边只有一根。只是画，没有真猫。",
+      "beat": "玻璃起了雾，你用手指画了张猫脸",
+      "story_only_memory": null,
+      "opening": {
+        "id": "fog_o",
+        "key": "fog_o_B5",
+        "initial_key": "fog_o_B5",
+        "text": "我这猫的胡须是不是有点不对称呀。"
+      },
+      "branches": [
+        {
+          "id": "fog_a",
+          "key": "fog_a_B2",
+          "initial_key": "fog_a_B2",
+          "text": "你不用画了，我自己就能弄得更好看的。",
+          "button": "我帮你补",
+          "player": "让我帮你把胡须画齐吧？",
+          "generated_with_opening": "fog_o_B5"
+        },
+        {
+          "id": "fog_b",
+          "key": "fog_b_B1",
+          "initial_key": "fog_b_B5",
+          "text": "对呀，感觉还少两根呢。",
+          "button": "还少几根",
+          "player": "右边还得添几根才一样多？",
+          "generated_with_opening": "fog_o_B5"
+        },
+        {
+          "id": "fog_c",
+          "key": "fog_c_B1",
+          "initial_key": "fog_c_B1",
+          "text": "少来这套，我画得挺工整的呀。",
+          "button": "像你刚睡醒",
+          "player": "这胡须像你睡醒时翘起来的头发。",
+          "generated_with_opening": "fog_o_B5"
+        }
+      ]
+    },
+    {
+      "id": "cocoa",
+      "title": "可可的漩涡",
+      "place": "雨夜的桌边",
+      "time": "夜间",
+      "facts": "手里的小勺已经停了。窗外雨没停。",
+      "beat": "台灯照着白瓷杯，刚搅过的热可可上还有一圈奶沫在转",
+      "story_only_memory": null,
+      "opening": {
+        "id": "cocoa_o",
+        "key": "cocoa_o_B5",
+        "initial_key": "cocoa_o_B5",
+        "text": "这奶沫怎么还自己在那儿转呀。"
+      },
+      "branches": [
+        {
+          "id": "cocoa_a",
+          "key": "cocoa_a_B2",
+          "initial_key": "cocoa_a_B2",
+          "text": "是啊，像个迷路的小旋涡似的。",
+          "button": "像小漩涡",
+          "player": "像不像一个小小的漩涡？",
+          "generated_with_opening": "cocoa_o_B5"
+        },
+        {
+          "id": "cocoa_b",
+          "key": "cocoa_b_B4",
+          "initial_key": "cocoa_b_B4",
+          "text": "我的勺子停着，奶沫它还在那里晃动着。",
+          "button": "还在搅吗",
+          "player": "你的勺子还在动吗？",
+          "generated_with_opening": "cocoa_o_B5"
+        },
+        {
+          "id": "cocoa_c",
+          "key": "cocoa_c_B2",
+          "initial_key": "cocoa_c_B2",
+          "text": "好吧，那就听雨声吧。",
+          "button": "我想听雨",
+          "player": "先不聊啦，我想听听雨声。",
+          "generated_with_opening": "cocoa_o_B5"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "没有电的手影",
+      "place": "雨夜的卧室墙边",
+      "time": "夜间",
+      "facts": "室内灯全灭。你正用双手在墙上比出一只兔子影，耳朵一长一短。",
+      "beat": "屋里停电了，窗外微弱的路灯光斜照在白墙上",
+      "story_only_memory": null,
+      "opening": {
+        "id": "flash_o",
+        "key": "flash_o_B3",
+        "initial_key": "flash_o_B3",
+        "text": "你猜我这影子是哪个小家伙呀？"
+      },
+      "branches": [
+        {
+          "id": "flash_a",
+          "key": "flash_a_B5",
+          "initial_key": "flash_a_B5",
+          "text": "没错，你看我这耳朵是不是一长一短的呀？",
+          "button": "一只兔子",
+          "player": "我认出来啦，是只兔子吧？",
+          "generated_with_opening": "flash_o_B3"
+        },
+        {
+          "id": "flash_b",
+          "key": "flash_b_B2",
+          "initial_key": "flash_b_B2",
+          "text": "错啦，其实是一只蹦蹦跳跳的小兔子呢。",
+          "button": "像只蜗牛",
+          "player": "我猜是只长触角的蜗牛。",
+          "generated_with_opening": "flash_o_B3"
+        },
+        {
+          "id": "flash_c",
+          "key": "flash_c_B3",
+          "initial_key": "flash_c_B3",
+          "text": "别怕，我靠过来陪你。",
+          "button": "我有点怕黑",
+          "player": "这么黑，我有点害怕。",
+          "generated_with_opening": "flash_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "sip",
+      "title": "杯口的白气",
+      "place": "雨后窗边小桌",
+      "time": "午后",
+      "facts": "窗开了一条缝，热茶在桌上还没喝。",
+      "beat": "雨后阳光斜照，深色窗框前的茶气往一边歪",
+      "story_only_memory": null,
+      "opening": {
+        "id": "sip_o",
+        "key": "sip_o_B3",
+        "initial_key": "sip_o_B3",
+        "text": "这风真有点调皮，把我的茶气都吹歪了。"
+      },
+      "branches": [
+        {
+          "id": "sip_a",
+          "key": "sip_a_B3",
+          "initial_key": "sip_a_B3",
+          "text": "你冷不冷啊，我把窗缝给你关小一点。",
+          "button": "把窗关小吧",
+          "player": "我有点冷，能把窗缝关小一点吗？",
+          "generated_with_opening": "sip_o_B3"
+        },
+        {
+          "id": "sip_b",
+          "key": "sip_b_B1",
+          "initial_key": "sip_b_B1",
+          "text": "它肯定是在偷听我们聊什么呢。",
+          "button": "茶也歪头",
+          "player": "茶是不是也在歪头听咱们说话？",
+          "generated_with_opening": "sip_o_B3"
+        },
+        {
+          "id": "sip_c",
+          "key": "sip_c_B2",
+          "initial_key": "sip_c_B2",
+          "text": "那我就再多感受一下这阵微风吧。",
+          "button": "先别关窗",
+          "player": "别关窗，我还想看一会儿。",
+          "generated_with_opening": "sip_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "dice",
+      "title": "六点不肯来",
+      "place": "粉色房间矮桌",
+      "time": "傍晚",
+      "facts": "你连续两次掷出一点。还没轮到第三次，游戏也没结束。",
+      "beat": "木骰子在桌面停住，朝上又是一点",
+      "story_only_memory": null,
+      "opening": {
+        "id": "dice_o",
+        "key": "dice_o_B3",
+        "initial_key": "dice_o_B3",
+        "text": "你这骰子是不是故意的，老是给我出一点啊。"
+      },
+      "branches": [
+        {
+          "id": "dice_a",
+          "key": "dice_a_B2",
+          "initial_key": "dice_a_B2",
+          "text": "就两次啦，还不是它自己闹脾气呢。",
+          "button": "你掷了几次",
+          "player": "你刚才一共掷了几次？",
+          "generated_with_opening": "dice_o_B3"
+        },
+        {
+          "id": "dice_b",
+          "key": "dice_b_B3",
+          "initial_key": "dice_b_B3",
+          "text": "不，我非要亲手掷个六才罢休。",
+          "button": "我替你掷",
+          "player": "下一次干脆让我替你掷吧？",
+          "generated_with_opening": "dice_o_B3"
+        },
+        {
+          "id": "dice_c",
+          "key": "dice_c_B3",
+          "initial_key": "dice_c_B3",
+          "text": "我敢，下次我偏要掷出六。",
+          "button": "敢赌六点吗",
+          "player": "你敢不敢赌下一次出六？",
+          "generated_with_opening": "dice_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "cups",
+      "title": "藏起来的扣子",
+      "place": "书桌前",
+      "time": "午后",
+      "facts": "你把蓝扣子藏在中间的杯子下，杯子没动过。对方没看见。",
+      "beat": "窗边小钟轻响，桌上三个倒扣的纸杯排成一排",
+      "story_only_memory": null,
+      "opening": {
+        "id": "cups_o",
+        "key": "cups_o_B2",
+        "initial_key": "cups_o_B2",
+        "text": "你觉得蓝扣子是在哪个杯子下面呢？"
+      },
+      "branches": [
+        {
+          "id": "cups_a",
+          "key": "cups_a_B3",
+          "initial_key": "cups_a_B3",
+          "text": "没错，它就在中间那个杯子下面。",
+          "button": "中间那个",
+          "player": "我选正中间的杯子。",
+          "generated_with_opening": "cups_o_B2"
+        },
+        {
+          "id": "cups_b",
+          "key": "cups_b_B2",
+          "initial_key": "cups_b_B2",
+          "text": "哎呀，你猜错了呀，它在中间呢。",
+          "button": "最左边",
+          "player": "我选最左边的杯子。",
+          "generated_with_opening": "cups_o_B2"
+        },
+        {
+          "id": "cups_c",
+          "key": "cups_c_B2",
+          "initial_key": "cups_c_B2",
+          "text": "好啊，你来藏，我等着看好戏。",
+          "button": "换我藏",
+          "player": "下一轮换我藏，你来猜吧。",
+          "generated_with_opening": "cups_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "title": "最后一层",
+      "place": "雨后的圆地毯",
+      "time": "黄昏",
+      "facts": "塔有六层，还没倒。第七层的小方块在你手里。",
+      "beat": "雨后天光斜照，积木塔在地毯上投下一条长影子",
+      "story_only_memory": null,
+      "opening": {
+        "id": "tower_o",
+        "key": "tower_o_B2",
+        "initial_key": "tower_o_B2",
+        "text": "我能把这个小方块再叠上去吗？"
+      },
+      "branches": [
+        {
+          "id": "tower_a",
+          "key": "tower_a_B2",
+          "initial_key": "tower_a_B2",
+          "text": "那你就帮我顶住底层的那个，让我试着搭上去。",
+          "button": "我扶着底下",
+          "player": "我来帮你扶稳最下面这层，好吗？",
+          "generated_with_opening": "tower_o_B2"
+        },
+        {
+          "id": "tower_b",
+          "key": "tower_b_B1",
+          "initial_key": "tower_b_B1",
+          "text": "你扶着就好，我慢慢把它放上去。",
+          "button": "我全包了",
+          "player": "我连上面这块也帮你放了吧？",
+          "generated_with_opening": "tower_o_B2"
+        },
+        {
+          "id": "tower_c",
+          "key": "tower_c_B3",
+          "initial_key": "tower_c_B3",
+          "text": "嗯，已经搭好六层了。",
+          "button": "已经几层了",
+          "player": "现在已经搭好几层了？",
+          "generated_with_opening": "tower_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "wink",
+      "title": "先眨眼的人",
+      "place": "卧室窗前",
+      "time": "白天",
+      "facts": "你被对方逗笑，先眨眼，输了。",
+      "beat": "两人刚结束一轮不许眨眼的比赛",
+      "story_only_memory": null,
+      "opening": {
+        "id": "wink_o",
+        "key": "wink_o_B2",
+        "initial_key": "wink_o_B2",
+        "text": "你故意的，就为了看我眨眼吧！"
+      },
+      "branches": [
+        {
+          "id": "wink_a",
+          "key": "wink_a_B1",
+          "initial_key": "wink_a_B1",
+          "text": "好吧，我……我先眨眼的，你赢了呀。",
+          "button": "谁先眨的",
+          "player": "刚才到底是谁先眨眼的？",
+          "generated_with_opening": "wink_o_B2"
+        },
+        {
+          "id": "wink_b",
+          "key": "wink_b_B2",
+          "initial_key": "wink_b_B2",
+          "text": "那就来一局，我可没那么轻易认输的。",
+          "button": "再比一次",
+          "player": "还敢不敢再跟我比一轮？",
+          "generated_with_opening": "wink_o_B2"
+        },
+        {
+          "id": "wink_c",
+          "key": "wink_c_B1",
+          "initial_key": "wink_c_B1",
+          "text": "好吧，那你歇会儿吧。",
+          "button": "眼睛累了",
+          "player": "我眼睛有点累了，不玩啦。",
+          "generated_with_opening": "wink_o_B2"
+        }
+      ]
+    },
+    {
+      "id": "notch",
+      "title": "铅笔上的记号",
+      "place": "粉色房间的书桌",
+      "time": "午后",
+      "facts": "两道记号一长一短，那支笔还没削。",
+      "beat": "小钟轻轻走着，你在笔盒里翻出一支有两道刻痕的铅笔",
+      "story_only_memory": "只在这篇里，去年两人一起在这支笔上刻了记号。长的是你小粉刻的，短的是对方刻的。",
+      "opening": {
+        "id": "notch_o",
+        "key": "notch_o_B3",
+        "initial_key": "notch_o_B3",
+        "text": "你还记得这两道刻痕是怎么来的呀？"
+      },
+      "branches": [
+        {
+          "id": "notch_a",
+          "key": "notch_a_B1",
+          "initial_key": "notch_a_B1",
+          "text": "是我刻的呀，还记得吗？",
+          "button": "长的是谁的",
+          "player": "长的那道是谁刻的呀？",
+          "generated_with_opening": "notch_o_B3"
+        },
+        {
+          "id": "notch_b",
+          "key": "notch_b_B3",
+          "initial_key": "notch_b_B3",
+          "text": "对，那短的刻痕确实是你刻的。",
+          "button": "短的是我的",
+          "player": "我没记错吧，短的是我刻的。",
+          "generated_with_opening": "notch_o_B3"
+        },
+        {
+          "id": "notch_c",
+          "key": "notch_c_B3",
+          "initial_key": "notch_c_B3",
+          "text": "它还留着，因为上面有我们俩的印记。",
+          "button": "居然还在",
+          "player": "这么久了，你还把这支笔留着呀。",
+          "generated_with_opening": "notch_o_B3"
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "title": "留出半边",
+      "place": "夜里的床边",
+      "time": "夜间",
+      "facts": "你挪了半个身位，身边空出来的位置够朋友坐，朋友还站着。",
+      "beat": "只开着床头的暖灯，玻璃灯罩旁放着摊开的图册",
+      "story_only_memory": null,
+      "opening": {
+        "id": "seat_o",
+        "key": "seat_o_B5",
+        "initial_key": "seat_o_B5",
+        "text": "这边给你留着，坐下来陪我看看这个。"
+      },
+      "branches": [
+        {
+          "id": "seat_a",
+          "key": "seat_a_B2",
+          "initial_key": "seat_a_B2",
+          "text": "行啊，过来挨着我看看吧。",
+          "button": "坐近一点",
+          "player": "我想挨着你看，可以吗？",
+          "generated_with_opening": "seat_o_B5"
+        },
+        {
+          "id": "seat_b",
+          "key": "seat_b_B2",
+          "initial_key": "seat_b_B1",
+          "text": "嗯，是啊，我就是想着你过来。",
+          "button": "专门留的呀",
+          "player": "你是不是特地给我留的位置？",
+          "generated_with_opening": "seat_o_B5"
+        },
+        {
+          "id": "seat_c",
+          "key": "seat_c_B3",
+          "initial_key": "seat_c_B3",
+          "text": "好，你先睡吧。",
+          "button": "我想先睡",
+          "player": "我有点困，想先睡了。",
+          "generated_with_opening": "seat_o_B5"
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "title": "倒着走的光点",
+      "place": "湖岸草坡",
+      "time": "午后",
+      "facts": "只是眼睛看到的错觉。两个人还在岸上。",
+      "beat": "开阔的湖面有微风，一小点反光看起来正逆着水纹跑",
+      "story_only_memory": null,
+      "opening": {
+        "id": "reverse_o",
+        "key": "reverse_o_B3",
+        "initial_key": "reverse_o_B6",
+        "text": "你快看，那水面上那个光点，跑得可真快呀。"
+      },
+      "branches": [
+        {
+          "id": "reverse_a",
+          "key": "reverse_a_B1",
+          "initial_key": "reverse_a_B1",
+          "text": "小逃兵？听着就有点像个淘气鬼。",
+          "button": "叫它小逃兵",
+          "player": "叫它小逃兵怎么样？",
+          "generated_with_opening": "reverse_o_B6"
+        },
+        {
+          "id": "reverse_b",
+          "key": "reverse_b_B3",
+          "initial_key": "reverse_b_B3",
+          "text": "叫它“碎影”吧。",
+          "button": "你来取名",
+          "player": "要是让你起名，你会叫它什么？",
+          "generated_with_opening": "reverse_o_B6"
+        },
+        {
+          "id": "reverse_c",
+          "key": "reverse_c_B6",
+          "initial_key": "reverse_c_B6",
+          "text": "不是的，那只是光在水面上折腾出来的反光而已。",
+          "button": "水在倒流吗",
+          "player": "是湖里的水在倒着流吗？",
+          "generated_with_opening": "reverse_o_B6"
+        }
+      ]
+    },
+    {
+      "id": "marble",
+      "title": "蓝色那一面",
+      "place": "台灯旁的书桌",
+      "time": "夜间",
+      "facts": "旧纽扣在你掌心，旁边有一个空的小铁盒。",
+      "beat": "一盏暖灯下，扁扁的玻璃纽扣映着蓝光",
+      "story_only_memory": "只在这篇里，上次朋友从自己的旧外套上拆下这枚蓝纽扣送给你小粉。",
+      "opening": {
+        "id": "marble_o",
+        "key": "marble_o_B3",
+        "initial_key": "marble_o_B3",
+        "text": "你看，这枚蓝纽扣，你还认得吗？"
+      },
+      "branches": [
+        {
+          "id": "marble_a",
+          "key": "marble_a_B1",
+          "initial_key": "marble_a_B1",
+          "text": "你真是爱考我，不过我记得你给我的呀。",
+          "button": "谁送给谁",
+          "player": "考考你，这枚纽扣是谁送给谁的？",
+          "generated_with_opening": "marble_o_B3"
+        },
+        {
+          "id": "marble_b",
+          "key": "marble_b_B1",
+          "initial_key": "marble_b_B1",
+          "text": "放进去吧，我想看看它在盒子里是什么样子的。",
+          "button": "放回盒子",
+          "player": "要不要把它收到旁边的小铁盒里？",
+          "generated_with_opening": "marble_o_B3"
+        },
+        {
+          "id": "marble_c",
+          "key": "marble_c_B3",
+          "initial_key": "marble_c_B3",
+          "text": "不行，我可舍不得把它还回去啊。",
+          "button": "还给我吧",
+          "player": "要不还给我，重新缝回外套上？",
+          "generated_with_opening": "marble_o_B3"
+        }
+      ]
+    }
+  ]
+}

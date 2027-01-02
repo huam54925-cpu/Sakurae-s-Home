@@ -1,0 +1,192 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>小粉的家 · 第二册试读</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#372f38;--muted:#756970;--paper:#fffefb;--stroke:#eadfdc;--rose:#983f5c;--tint:#fae7ec;--pine:#376c5b;--serif:"Songti SC","STSong","SimSun",serif}
+body{margin:0;background:#faf6f4;color:var(--ink);font:14px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer;background:transparent;border:1px solid transparent;border-radius:10px;padding:7px 12px;transition:background .15s;white-space:nowrap}
+button:hover,button:focus-visible{background:#f6eeed}button:disabled{opacity:.38;cursor:default}button:focus-visible,textarea:focus,select:focus{outline:2px solid #b96982;outline-offset:2px}
+.ink{background:var(--rose);color:white}.ink:hover{background:#7a324b}.plain,select{border-color:var(--stroke);background:var(--paper)}
+header{position:sticky;top:0;z-index:3;background:rgba(255,254,251,.98);border-bottom:1px solid var(--stroke)}
+.bar,.flex,.tools,.topline,.storyline,.btns,.bottom,.switch,.brand,.badge{display:flex;align-items:center;gap:8px}
+.bar,.shell{width:min(1190px,96%);margin:auto}.bar{height:72px;justify-content:space-between;gap:18px}
+.brand{font:700 20px var(--serif);letter-spacing:2px}.brand svg{width:37px;height:37px}
+.switch{background:#f7f1ef;border-radius:12px;padding:4px;gap:1px}.switch button{padding:6px 18px;font-weight:600;color:var(--muted)}
+.switch .on{color:var(--rose);background:white;box-shadow:0 1px 5px #62334815}
+.shell{display:grid;grid-template-columns:254px minmax(0,1fr);gap:clamp(24px,4vw,65px);padding:22px 9px 50px}
+aside{top:93px;position:sticky;height:calc(100vh - 115px);display:flex;flex-direction:column}
+.list{overflow:auto;scrollbar-width:thin;padding-right:5px;flex:auto}.list h4{font-size:12px;margin:17px 0 6px;color:var(--muted);letter-spacing:1px}
+.list button{display:flex;align-items:center;text-align:left;gap:10px;width:100%;padding:8px 10px;white-space:normal;margin-bottom:1px}
+.list button span:first-child{font:italic 14px Georgia;color:var(--muted)}
+.list button.active{background:#f2dce2;font-weight:bold;color:#853350}
+.list button small{margin-left:auto;font-size:11px;color:var(--muted)}.list button.done small{color:var(--pine)}
+.topline,.storyline,.bottom{justify-content:space-between}.progress{font-size:14px;font-weight:bold;margin:7px 0}
+.progress span{color:var(--rose);font-size:19px;font-variant-numeric:tabular-nums}
+.track{background:#f1e5e4;height:5px;border-radius:10px;margin:9px 0 11px}.track div{height:100%;background:#ba6880;border-radius:10px}
+.note{color:var(--muted);font-size:12px}.save{font-size:12px;color:var(--pine)}
+#article{min-width:0;max-width:845px}.intro{border-radius:21px;background:linear-gradient(110deg,#f5e0e4,#f7ebe4 60%,#f1e3dc);padding:19px 24px;margin-bottom:15px;position:relative;overflow:hidden}
+.intro .art{position:absolute;top:0;right:0;width:220px;height:142px;pointer-events:none}
+.intro h1{font:700 clamp(23px,3vw,32px)/1.4 var(--serif);margin:7px 0 6px;letter-spacing:1px}
+.intro p{font-size:14px;margin:6px 0 0;max-width:80%;line-height:1.7;position:relative}
+.eyebrow{font-size:12px;font-weight:600;color:#864459;letter-spacing:1px}
+details summary{cursor:pointer;color:var(--muted);width:fit-content;font-size:13px}details{margin:8px 0 0}details p{color:#604c55}
+.card{border-radius:15px;background:var(--paper);border:1px solid var(--stroke);margin:10px 0;padding:15px 20px;box-shadow:0 3px 10px #41293603}
+.card.approved{border-color:#c4dacc}.card.rejected{background:#f4efed}.card.rejected .quote{color:#83777b;text-decoration:line-through}
+.badge{padding:3px 8px;background:var(--tint);border-radius:6px;color:var(--rose);font-size:12px;font-weight:600;flex-shrink:0}
+.branch{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;line-height:1.55}.player{font-size:14px;color:#715963}.quote{font-size:18px;line-height:1.6;letter-spacing:.3px;margin:9px 0 10px;overflow-wrap:anywhere;white-space:pre-wrap}
+.card .btns{gap:5px;flex-wrap:wrap}.btns button{font-size:13px;padding:4px 11px;border-radius:8px;color:#76666c}
+.btns button.keep{border:1px solid #dfbdc9;color:var(--rose);font-weight:600}.btns .pressed,.btns button.keep.pressed{color:white;background:var(--pine);border-color:var(--pine)}
+.btns button.neg.pressed{background:#81575b;color:white}.btns .status{margin-left:auto;color:var(--muted);font-size:12px}
+.edits{padding-top:12px;border-top:1px solid var(--stroke);margin-top:12px}.edits button.variant,.duel button.variant{display:block;white-space:normal;width:100%;text-align:left;line-height:1.7;background:#faf6f3;margin:6px 0;padding:10px 14px}
+.edits button.variant:hover,.duel button.variant:hover{background:var(--tint)}
+.edits .variant span,.duel .variant span{color:var(--rose);font-size:13px;padding-right:12px}
+.edits .variant.sel,.duel .variant.sel{border-color:var(--rose);background:#fae7ec}
+textarea{display:block;resize:vertical;min-height:60px;width:100%;padding:10px;border:1px solid #dccacb;border-radius:9px;background:white;margin:7px 0 10px}
+.duel button.variant{font-size:17px;margin:14px 0;padding:22px}.duel{padding:25px}
+.warn{color:#854824;background:#fff1dc;border-radius:9px;padding:10px 13px;margin:10px 0}
+.bottom{margin:18px 0}.foot{font-size:12px;color:var(--muted);margin-top:12px;border-top:1px solid var(--stroke);padding-top:12px}
+#toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);border-radius:12px;background:#43343d;color:white;padding:11px 18px;z-index:6;box-shadow:0 5px 15px #36232f16;width:max-content;max-width:95vw}
+.mobile{display:none}button{touch-action:manipulation}
+@media(max-width:880px){.bar{height:auto;min-height:64px;gap:6px;flex-wrap:wrap;padding:8px 4px}.brand{font-size:17px}.brand svg{width:28px;height:28px}.switch button{padding:5px 10px}.tools{gap:2px}.tools button{padding:6px 8px}.shell{grid-template-columns:1fr;padding:12px 6px;gap:8px}.list,aside .foot{display:none}aside{position:static;height:auto}.mobile{display:block;width:100%;margin:0 0 5px}.track{margin:3px 0 9px}.progress{margin:0}.intro .art{width:140px;opacity:.58;top:-20px}.intro p{max-width:none}.intro{padding:16px}.card{padding:14px}.btns button{min-height:35px}.quote{font-size:17px}#article{max-width:none}.branch{gap:6px}.player{flex-basis:100%}}
+@media(max-width:570px){.switch{width:100%;order:3}.switch button{flex:1}.card .btns{gap:2px}.btns button{padding:4px 8px}.btns .status{flex-basis:100%;margin-top:4px}.intro .art{width:115px;opacity:.32}.bottom button{padding:7px 9px}.save{display:none}.brand{letter-spacing:1px}.tools button{font-size:13px}}
+</style></head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg viewBox="0 0 50 50" aria-hidden="true"><g fill="#b75475"><path id="petal" d="M25 26C15 19 13 10 19 3Q22 4 25 9Q28 4 31 3C37 10 35 19 25 26Z"/><use href="#petal" transform="rotate(72 25 25)"/><use href="#petal" transform="rotate(144 25 25)"/><use href="#petal" transform="rotate(216 25 25)"/><use href="#petal" transform="rotate(288 25 25)"/></g><circle cx="25" cy="25" r="4" fill="#ffe7ad"/></svg>小粉的家</div>
+<div class="switch"><button data-act="read" id="read">试读 100 句</button><button data-act="blind" id="blind">盲选 25 题</button></div>
+<div class="tools"><span class="save" id="saved">离线试读</span><button data-act="import" title="载入本批次导出的偏好">导入记录</button><button class="ink" data-act="export">导出偏好 ↓</button><input hidden id="upload" type="file" accept=".json,application/json"></div></div></header>
+<div class="shell"><aside><div class="topline"><div id="progress" class="progress"></div><button id="pending" data-act="pending" class="note">只看未读</button></div>
+<div class="track"><div id="fill"></div></div><select aria-label="选择篇目" id="choose" class="mobile"></select>
+<div id="list" class="list"></div><div class="foot">第二册 · 本地 Gemma 原稿<br>草稿保存在当前浏览器。跨设备或清理缓存前请导出偏好。</div></aside>
+<main id="article"></main></div><div id="toast" hidden role="status"></div>
+<script type="application/json" id="payload">__DATA__</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),data=JSON.parse($('payload').textContent),S=data.stories,fp=data.fingerprint,
+storeKey='pink.r2.'+fp, groups=['','粉色房间与床边','湖边栈道与散步','樱花、鸟居与公园','雨天、窗边与夜晚','小游戏和小脾气','默契、回忆与想象']
+let pos=0,blind=false,only=false,pane='',timer,db={reviews:{},votes:{},seen:{},drafts:{}}
+const esc=x=>String(x??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))
+const n2=n=>String(n).padStart(2,'0')
+function toast(t){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2900)}
+function save(){try{localStorage.setItem(storeKey,JSON.stringify({db,pos,blind}));$('saved').textContent='已存本机'}catch{$('saved').textContent='请导出保存';toast('浏览器没有保存权限，请导出偏好。')}}
+try{let s=JSON.parse(localStorage.getItem(storeKey));if(s?.db){db=s.db;pos=s.pos;blind=s.blind;$('saved').textContent='已恢复进度'}}catch{}
+const current=slot=>db.reviews[slot.id]||{}
+const candidate=slot=>slot.candidates.find(c=>c.key===current(slot).key)||slot.candidates.find(c=>c.key===slot.pick)
+const actual=slot=>current(slot).action==='edit'?current(slot).rewrite:candidate(slot).text
+const anchor=s=>JSON.stringify([current(s.slots[0]).action==='reject',actual(s.slots[0])])
+const stale=(s,i)=>!!(i&&current(s.slots[i]).action&&current(s.slots[i]).anchor!==anchor(s))
+const done=(s,i)=>!!current(s.slots[i]).action&&!stale(s,i)
+const total=s=>blind?Number(!!db.votes[s.pair.id]):s.slots.filter((x,i)=>done(s,i)).length
+function nav(){
+ let max=blind?1:4,c=S.reduce((a,s)=>a+total(s),0),n=S.length*max
+ $('read').className=blind?'':'on';$('blind').className=blind?'on':''
+ $('progress').innerHTML='<span>'+c+'</span> / '+n+(blind?' 已投票':' 已审读')
+ $('pending').textContent=only?'显示全部':'只看未读'
+ $('fill').style.width=(100*c/n)+'%'
+ let list='',options='',last=0
+ S.forEach((s,i)=>{
+ let num=total(s);if(only&&num===max&&i!==pos)return
+ if(last!==s.theme){last=s.theme;list+='<h4>'+n2(last)+'　'+esc(groups[last])+'</h4>'}
+ list+='<button class="'+(i===pos?'active ':'')+(num===max?'done':'')+'" data-act="go" data-i="'+i+'"><span>'+n2(i+1)+'</span>'+esc(s.title)+'<small>'+(num===max?'✓':num+'/'+max)+'</small></button>'
+ options+='<option value="'+i+'" '+(i===pos?'selected':'')+'>'+n2(i+1)+' · '+esc(s.title)+'　'+num+'/'+max+'</option>'
+ })
+ $('list').innerHTML=list;$('choose').innerHTML=options
+}
+function btn(a,t,cls='',n=''){return '<button data-act="'+a+'" data-i="'+n+'" class="'+cls+'">'+esc(t)+'</button>'}
+function card(s,x,i){
+ const v=current(x),flag=stale(s,i),b=s.branches[i-1],choice=candidate(x),action=v.action,
+ state=flag?'开场有变 · 请复核':({keep:'已留用',edit:'已改写',reject:'已拒绝'}[action]||'待审')
+ let html='<section class="card '+(flag?'':action==='reject'?'rejected':action?'approved':'')+'" data-slot="'+i+'"><div class="branch"><span class="badge">'+(i?['','A','B','C'][i]+' · '+esc(b.label):'小粉开场')+'</span>'+(i?'<span class="player">你　'+esc(b.player)+'</span>':'')+'</div><div class="quote">'+esc(actual(x))+'</div>'
+ html+='<div class="btns">'+btn('keep',action==='edit'?'留用原稿':'留用','keep '+(action==='keep'&&!flag?'pressed':''))+btn('variants','选稿 '+x.candidates.length,pane==='v'+i?'plain':'')+btn('edit','改写'+(v.note||db.drafts[x.id]?' ·':''),action==='edit'&&!flag?'pressed':'')+btn('reject','拒绝','neg '+(action==='reject'&&!flag?'pressed':''))+(action?btn('clear','撤销'):'')+'<span class="status">'+state+'</span></div>'
+ if(pane==='v'+i)html+='<div class="edits"><div class="note">点选一稿即留用。包含未筛掉的失败稿。'+(i?'':'换开场后请复核三个分支。')+'</div>'+x.candidates.map((c,j)=>'<button data-act="pick" data-i="'+j+'" class="variant '+(choice.key===c.key?'sel':'')+'"><span>'+n2(j+1)+(c.key===x.pick?' · 初选':'')+'</span>'+esc(c.text)+'</button>').join('')+'</div>'
+ if(pane==='e'+i){const draft=db.drafts[x.id]||{}
+ html+='<div class="edits"><label>小粉的台词<textarea id="rewrite" maxlength="260" rows="2">'+esc(draft.rewrite??v.rewrite??choice.text)+'</textarea></label><label>创作意见或拒绝原因<textarea id="memo" rows="2" maxlength="1000" placeholder="批注会单独保存，不进入对白。">'+esc(draft.note??v.note??'')+'</textarea></label><div class="btns">'+btn('apply','保存改写','pressed')+btn('memo','只存批注','plain')+btn('cancel','放弃草稿')+'</div></div>'}
+ return html+'</section>'
+}
+function duel(s){
+ const pair=s.pair,b=s.branches.find(x=>x.id===pair.id),v=db.votes[pair.id]
+ return '<section class="card duel"><div class="note">固定原开场 · 两组首稿 · 只比较这次接话</div><div class="quote">'+esc(s.slots[0].text)+'</div><div class="player">你　'+esc(b.player)+'</div>'+pair.options.map((x,i)=>'<button class="variant '+(v===(i?'right':'left')?'sel':'')+'" data-act="vote" data-i="'+(i?'right':'left')+'"><span>'+(i?'乙':'甲')+'</span>'+esc(x.text)+'</button>').join('')+'<div class="btns">'+btn('vote','都可以',v==='tie'?'pressed':'plain','tie')+btn('vote','都不要',v==='neither'?'pressed':'plain','neither')+(v?btn('vote','撤销','','undo'):'')+'</div></section><div class="note">点选更喜欢的原句。盲选独立于试读，不改变当前留稿。已读过同题的记录会单列。</div>'
+}
+const art='<svg class="art" viewBox="0 0 220 142" aria-hidden="true"><circle cx="158" cy="39" r="25" fill="#fff4dc"/><path d="M0 116Q75 93 115 98T220 78V142H0Z" fill="#d6a3ac" opacity=".26"/><path d="M20 142Q125 100 153 108T220 93V142" fill="#d5a6aa" opacity=".36"/><g fill="none" stroke="#9d6861" stroke-linecap="round" opacity=".65"><path d="M222 7Q156 4 98 59M182 11Q156 1 129 16M159 23Q152 46 128 61" stroke-width="2"/><path d="M118 44L84 42M143 28L126 26M167 16L174 0"/></g><g fill="#ca748d"><ellipse cx="83" cy="42" rx="8" ry="4" transform="rotate(18 83 42)"/><ellipse cx="94" cy="36" rx="5" ry="6"/><ellipse cx="124" cy="61" rx="8" ry="4" transform="rotate(-40 124 61)"/><circle cx="142" cy="27" r="5"/><ellipse cx="130" cy="13" rx="9" ry="4" transform="rotate(-33 130 13)"/><ellipse cx="105" cy="68" rx="4" ry="7" transform="rotate(44 105 68)"/><ellipse cx="164" cy="85" rx="6" ry="3" transform="rotate(-22 164 85)"/></g></svg>'
+function render(move=false){
+ const s=S[pos];nav()
+ const asPink=t=>esc(t.replaceAll('你们','两人').replaceAll('你','小粉'))
+ let intro='<div class="intro">'+art+'<div class="eyebrow">第二册　/　'+n2(pos+1)+'　'+esc(groups[s.theme])+'</div><h1>'+esc(s.title)+'</h1><div class="note">'+esc(s.place)+'　·　'+esc(s.time)+'</div><p>'+asPink(s.beat)+'。</p><details><summary>查看场景事实与小粉的心思</summary><p>'+asPink(s.facts)+' '+asPink(s.want)+(s.memory?'<br>'+esc(s.memory):'')+'</p></details></div>'
+ let changed=actual(s.slots[0])!==s.slots[0].text||current(s.slots[0]).action==='reject'
+ let warn=changed?'<div class="warn">三条回复基于原开场生成。更换或拒绝开场后，请逐句复核。原开场为「'+esc(s.slots[0].text)+'」</div>':''
+ $('article').innerHTML=intro+(blind?duel(s):warn+s.slots.map((x,i)=>card(s,x,i)).join(''))+'<div class="bottom">'+btn('prev','← 上一篇','plain')+btn('nextpending','下一篇未读','plain')+btn('next','下一篇 →','ink')+'</div><div class="foot">偏好只保存在本机，不自动授权训练、检索或游戏导入。'+(blind?'':'初选不算你的选择。三个分支各接同一句开场，互不继承。')+'</div>'
+ if(!blind){let slots=S[pos].slots;slots.forEach((x,i)=>{let a=db.seen[x.id]??=[];if(pane==='v'+i){for(const c of x.candidates)if(!a.includes(c.key))a.push(c.key)}else if(!a.includes(candidate(x).key))a.push(candidate(x).key)})}
+ if(move){window.scrollTo(0,0);let el=$('list').querySelector('.active');if(el&&el.offsetParent){let r=el.getBoundingClientRect(),box=$('list').getBoundingClientRect();if(r.top<box.top||r.bottom>box.bottom)$('list').scrollTop+=r.top-box.top-50}}
+ save()
+}
+function go(n){pos=(n+S.length)%S.length;pane='';render(true)}
+function nextpending(){for(let j=1;j<=S.length;j++){let n=(pos+j)%S.length;if(total(S[n])<(blind?1:4)){go(n);return}}toast('本组已完成，可以导出偏好。')}
+function choose(s,i,action,opt,custom,note){
+ let x=s.slots[i],prev=current(x)
+ db.reviews[x.id]={action,key:opt.key,note:note??db.drafts[x.id]?.note??prev.note??'',anchor:i?anchor(s):'',...(action==='edit'?{rewrite:custom}:{})}
+ delete db.drafts[x.id];pane='';render()
+}
+function output(){
+ let result={schema:'pink.phase2.preferences.v1',dataset_sha256:fp,automatic_training:false,train_allowed:false,rag_allowed:false,records:[],duels:[],local_state:db}
+ for(let s of S){
+ s.slots.forEach((x,i)=>{let v=current(x),b=s.branches[i-1];result.records.push({id:x.id,scene:s.id,button:b?.label??null,player:b?.player??null,original_opening:s.slots[0].text,review_opening:actual(s.slots[0]),opening_rejected:current(s.slots[0]).action==='reject',initial_key:x.pick,action:v.action||'unreviewed',review_required:stale(s,i),source_key:v.key||null,source_text:v.key?candidate(x).text:null,decision_text:['keep','edit'].includes(v.action)?actual(x):null,note:v.note||'',shown_keys:db.seen[x.id]||[],train_allowed:false})})
+ let key=s.pair.id,v=db.votes[key];result.duels.push({id:key,order:s.pair.options.map(c=>c.key),vote:v||'unreviewed',choice_key:v==='left'?s.pair.options[0].key:v==='right'?s.pair.options[1].key:null,trial_seen_before_vote:db.before?.[key]??null})}
+ return result
+}
+function download(){
+ const url=URL.createObjectURL(new Blob([JSON.stringify(output(),null,2)],{type:'application/json'}))
+ let a=document.createElement('a');a.download='小粉第二册偏好-'+fp.slice(0,8)+'-'+Date.now()+'.json';a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);toast('已导出偏好和未完成的批注')
+}
+$('upload').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return
+ try{
+ if(f.size>2000000)throw Error()
+ const data=JSON.parse(await f.text()),state=data.local_state
+ if(data.schema!=='pink.phase2.preferences.v1'||data.dataset_sha256!==fp||!state?.reviews||!state.votes||!state.seen||!state.drafts)throw Error()
+ let clean={reviews:{},votes:{},seen:{},drafts:{},before:{}}
+ for(const s of S){
+ const k=s.pair.id
+ if(state.votes[k]){if(!['left','right','tie','neither'].includes(state.votes[k]))throw Error();clean.votes[k]=state.votes[k];clean.before[k]=!!state.before?.[k]}
+ for(const x of s.slots){
+ const id=x.id,r=state.reviews[id],a=state.seen[id]||[],draft=state.drafts[id]
+ if(!Array.isArray(a)||!a.every(v=>x.candidates.some(t=>t.key===v)))throw Error()
+ clean.seen[id]=a
+ if(r){
+ if(!['keep','edit','reject',''].includes(r.action)||!x.candidates.some(c=>c.key===r.key)||typeof r.note!=='string'||typeof r.anchor!=='string'||(r.action==='edit'&&!(typeof r.rewrite==='string'&&r.rewrite.trim())))throw Error()
+ clean.reviews[id]=r}
+ if(draft){if(typeof draft.rewrite!=='string'||typeof draft.note!=='string')throw Error();clean.drafts[id]=draft}
+ }}
+ if(confirm('用导入的记录替换本机的第二册试读进度？')){db=clean;go(0);toast('导入完成')}
+ }catch{toast('无法导入，请选择同一批次导出的偏好 JSON。')}
+}
+document.addEventListener('input',e=>{if(['memo','rewrite'].includes(e.target.id)){let id=S[pos].slots[Number(pane.slice(1))].id;db.drafts[id]={rewrite:$('rewrite').value,note:$('memo').value};save()}})
+document.addEventListener('click',e=>{
+ let t=e.target.closest('button[data-act]');if(!t)return
+ let a=t.dataset.act,n=t.dataset.i,s=S[pos],i=Number(t.closest('section[data-slot]')?.dataset.slot),x=s.slots[i]
+ if(a==='go')return go(+n)
+ if(a==='next'||a==='prev')return go(pos+(a==='next'?1:-1))
+ if(a==='nextpending')return nextpending()
+ if(a==='blind'||a==='read'){blind=a==='blind';only=false;return go(pos)}
+ if(a==='pending'){only=!only;nav();return}
+ if(a==='export')return download()
+ if(a==='import')return $('upload').click()
+ if(a==='vote'){
+ let k=s.pair.id;db.before??={}
+ if(n==='undo'){delete db.votes[k];delete db.before[k]}else{if(!db.votes[k])db.before[k]=!!db.seen[k]?.length;db.votes[k]=n}
+ return render()}
+ if(a==='variants'||a==='edit'){let v=(a==='variants'?'v':'e')+i;pane=pane===v?'':v;render();if(pane.startsWith('e'))$('rewrite').focus();return}
+ if(a==='clear'||a==='cancel'){if(a==='clear')delete db.reviews[x.id];delete db.drafts[x.id];pane='';return render()}
+ if(a==='apply'){let draft=$('rewrite').value.trim();if(!draft)return toast('请输入台词，或者选择拒绝。')
+ if(/^(她应该|旁白|建议|编剧|[（(])/.test(draft)||/[\r\n]/.test(draft))return toast('请把创作指示写在批注栏，台词只留一行。')
+ return choose(s,i,draft===candidate(x).text?'keep':'edit',candidate(x),draft,$('memo').value)}
+ if(a==='memo'){let v=current(x);db.reviews[x.id]={action:v.action||'',key:candidate(x).key,anchor:v.anchor||'',...v,note:$('memo').value};delete db.drafts[x.id];pane='';return render()}
+ if(a==='pick')return choose(s,i,'keep',x.candidates[+n])
+ if(a==='reject'||a==='keep')return choose(s,i,a,candidate(x))
+})
+$('choose').onchange=e=>go(+e.target.value)
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight')go(pos+1);if(e.key==='ArrowLeft')go(pos-1)})
+render(true)
+</script></body></html>
