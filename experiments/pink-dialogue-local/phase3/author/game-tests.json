@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "harness": "dotnet 9 + local Unity stubs",
+  "hashes": {
+    "DialogueData.cs": "37e961a3ae422a092d51471a500fdcc36ac7ec84b987a7076a8d1ee54cb05502",
+    "WordPackCodec.cs": "5b75037705031b2fa731091264184e1caf60b6f414c91b9cefb8e649300112a3",
+    "WordPackChecks.cs": "9412deb964fb8c1df55400f9f555d0ef8934dad5a663d94d799726aca6d9e219",
+    "WordPacks.cs": "cf379c59f6397a870ca20a0215c300f47f2392ddc83daadf6f3e2b4b8895fd58",
+    "First.json": "532ee5666d4b205eaf1f2a4e4acd46ed2f6fa1067778b20188855c7664523448",
+    "PackTest.cs": "8fe1a2fa50a469f3564b6f2cdc24917826b1d55adfa847ad0f63c77bfc5d6b65",
+    "global.json": "82ce56f10c2c0a5027727f91842982aa761e5ab682c30c9dc047e7ebd39d12d7",
+    "Stubs.cs": "84da9d09ab5f42ffa775da96bf693995398a7418e45459b21d43efda1d2829aa",
+    "TestWords.csproj": "f20ad9d0ef24fbb67b8cdfd6d57d4affc9aa24d39f3f702a87a91e4ac568ec58",
+    "pink-gemma-1.0.1.json": "d5edcefcdd1d952c4dab14812e338b331ef92cb9a9a6bc37c6a724e54ced6ccb",
+    "phase3.json": "5f375a175c4686354d798502cfcf68973327492b1394a7cbefae073ca2a85eeb",
+    "batch-01.json": "d2ca2309bcdcc04502299af809ef769214fae53d7dbc411124b1fd7605414af5",
+    "batch-02.json": "29c69150d5fdc0d472b3a8c8ba28254e48a0d60f567b228dfb580b2005c765b0",
+    "batch-03.json": "38cef94df3fa1de506d9196528e94998e675b06c67fe5d4dc086ae3adc421261",
+    "batch-04.json": "6a759d63c38180866f30a842fbeff08973b853f23da3ac6124a8ad33e575da32",
+    "batch-05.json": "e3dc9463734287c33d7ceee24e2a87654de1b8d66825a4ebf696d2fc474232da"
+  },
+  "output": "CHECK Words: built-in 24 + 72, linked choices, JSON/JSONL/GZip/TXT, validation, duplicate, update, recovery and remove passed\r\nEveningTest external dialogue pink_gemma_phase3 scenes=125 lines=500 links=0 PASS\r\nPASS pink_gemma_phase3 load/install/disable/reload/enable/reject-duplicate\r\nPASS 1 files · uninstall/reinstall/uninstall · original 1.0.1 unchanged\r\nEveningTest external dialogue pink_gemma_phase3_01 scenes=25 lines=100 links=0 PASS\r\nPASS pink_gemma_phase3_01 load/install/disable/reload/enable/reject-duplicate\r\nEveningTest external dialogue pink_gemma_phase3_02 scenes=25 lines=100 links=0 PASS\r\nPASS pink_gemma_phase3_02 load/install/disable/reload/enable/reject-duplicate\r\nEveningTest external dialogue pink_gemma_phase3_03 scenes=25 lines=100 links=0 PASS\r\nPASS pink_gemma_phase3_03 load/install/disable/reload/enable/reject-duplicate\r\nEveningTest external dialogue pink_gemma_phase3_04 scenes=25 lines=100 links=0 PASS\r\nPASS pink_gemma_phase3_04 load/install/disable/reload/enable/reject-duplicate\r\nEveningTest external dialogue pink_gemma_phase3_05 scenes=25 lines=100 links=0 PASS\r\nPASS pink_gemma_phase3_05 load/install/disable/reload/enable/reject-duplicate\r\nPASS 5 files · uninstall/reinstall/uninstall · original 1.0.1 unchanged\r\n"
+}

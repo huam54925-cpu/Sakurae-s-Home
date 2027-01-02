@@ -1,0 +1,15 @@
+/private/
+/run/*
+!/run/final-plan.json
+!/run/sample-reading.md
+!/run/retrieval.jsonl
+!/run/history.json
+!/run/checks.json
+/packs/
+/reader.html
+*.part
+*.log
+__pycache__/
+*.zip
+*.feedback.json
+/PAUSE

@@ -1,0 +1,3531 @@
+{
+  "schema": "pink.phase3.archive.v1",
+  "status": "review_archive",
+  "model": "gemma4/e4b-it-q4_K_M",
+  "model_sha256": "sha256:370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+  "source_sha256": "67deebfc72a39a19e3fe38bea5336fcf0c029d9bdf5bc4926474cee43ab2bec9",
+  "train_allowed": false,
+  "rag_allowed": false,
+  "automatic_training": false,
+  "themes": [
+    "屋里的小时光",
+    "沿湖散步",
+    "偏不告诉你",
+    "我们之间",
+    "夜里的想象"
+  ],
+  "sample": [
+    "ph3_001",
+    "ph3_012",
+    "ph3_048",
+    "ph3_028",
+    "ph3_054",
+    "ph3_071",
+    "ph3_093",
+    "ph3_090",
+    "ph3_r106",
+    "ph3_112"
+  ],
+  "lines": {
+    "ph3_001_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_001_o_B1",
+      "source": "ph3_001_o_B1",
+      "final_hash": "e8331afa7e3d11c3fdc8d879de1345c28adb183b8a3104612732e13d6e91f270"
+    },
+    "ph3_001_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_001_a_B1",
+      "source": "ph3_001_a_B1",
+      "final_hash": "8c125d36d5eca1884c910ca4771e3dc15778cff21788edcffff9c83022e4b145"
+    },
+    "ph3_001_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_001_b_B2",
+      "source": "ph3_001_b_B2",
+      "final_hash": "1bab80610ce8e7d8a547a7d604cb0df1a7f1592dbb4ca0ebbdee1961d7ef365c"
+    },
+    "ph3_001_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_001_c_B1",
+      "source": "ph3_001_c_B1",
+      "final_hash": "23195160852dc5104ba33ae4fc98cd5c5972c664b77d9b4ce4c9e6e70f4e4e14"
+    },
+    "ph3_002_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_002_o_B2",
+      "source": "ph3_002_o_B2",
+      "final_hash": "e9d80721b0d2dfece3c5374495bb04bd17e8e7010de31395cdbcaf98092a5a03"
+    },
+    "ph3_002_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_002_a_B2",
+      "source": "ph3_002_a_B2",
+      "final_hash": "95cf47a1b2854d1e8eb560ea18d0be0faa6e70a5369f9f4606ada2043b5b4c31"
+    },
+    "ph3_002_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_002_b_B1",
+      "source": "ph3_002_b_B1",
+      "final_hash": "330db7cee5034d3a336342fff961898ec9f6a17603da4bb53ad666c954e3366b"
+    },
+    "ph3_002_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_002_c_B2",
+      "source": "ph3_002_c_B2",
+      "final_hash": "5c0cef3c6e0fdfc7b756e649e2674c1096eeb646ccf3c0eeaace9f8655472df4"
+    },
+    "ph3_003_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_003_o_B3",
+      "source": "ph3_003_o_B3",
+      "final_hash": "711fb4ed79943c6646c3dd7a75fb979ad28d3b13503fdb01bd8fc7633b6165cd"
+    },
+    "ph3_003_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_003_a_B2",
+      "source": "ph3_003_a_B2",
+      "final_hash": "8274bc79578387c1971632a9481706d3e54ebb382e5b85d05c69b76fff6cdc41"
+    },
+    "ph3_003_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_003_b_B2",
+      "source": "ph3_003_b_B2",
+      "final_hash": "5fc1d3389cb034d5b86ba2dce5160a2c67323b0667464d1e5df955ba5cc3e43a"
+    },
+    "ph3_003_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_003_c_B2",
+      "source": "ph3_003_c_B2",
+      "final_hash": "dbbe1cc5f364bbc20dba6ec10c27e5aa63e8728ea0b25c95805056856f967757"
+    },
+    "ph3_004_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_004_o_B3",
+      "source": "ph3_004_o_B3",
+      "final_hash": "48661ad17dbd85bd0899edc40f0c97e795d11c324044bd5234a8a0173640b34c"
+    },
+    "ph3_004_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_004_a_B1",
+      "source": "ph3_004_a_B1",
+      "final_hash": "2379af960503c5b08fc93d3fc1835f976ae991a7726115c297511b350383a18e"
+    },
+    "ph3_004_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_004_b_B3",
+      "source": "ph3_004_b_B3",
+      "final_hash": "c9858239424a45b152793cd5caa82f095587af43e0c38a97f7f2510c0e16baad"
+    },
+    "ph3_004_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_004_c_B1",
+      "source": "ph3_004_c_B1",
+      "final_hash": "2c78dcb66d5f59588beb2520208185e9d963f42774fab13ce9c46e7f499eb82e"
+    },
+    "ph3_005_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_005_o_B3",
+      "source": "ph3_005_o_B3",
+      "final_hash": "849fc4f44176f20f01058233960680eb0aa4f72f13c5cbe9baecc8dde8a8553d"
+    },
+    "ph3_005_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_005_a_B2",
+      "source": "ph3_005_a_B2",
+      "final_hash": "27ae444cfe3a92bb013b5a1db6bcf76d45217ce8b50ec009c1cf68e985939905"
+    },
+    "ph3_005_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_005_b_B3",
+      "source": "ph3_005_b_B3",
+      "final_hash": "a63ce5c04ba06c85e3e86c58696a33d5dd54093862bb5890d20345b45d3b931a"
+    },
+    "ph3_005_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_005_c_B1",
+      "source": "ph3_005_c_B1",
+      "final_hash": "776decddbd19d727c1075081f212d597f6e60b552adf943065ab3d10a13b0933"
+    },
+    "ph3_006_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_006_o_B4",
+      "source": "ph3_006_o_B4",
+      "final_hash": "2172e8c2f18298e54fb7d6fbd4eb3c3a0efbf2827a011d29bd81bf49756741a0"
+    },
+    "ph3_006_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_006_a_B1",
+      "source": "ph3_006_a_B1",
+      "final_hash": "d1f81978196069b39c2d2500df5e8895e44ad2cc05cb839c7b091fb903a1fa69"
+    },
+    "ph3_006_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_006_b_B1",
+      "source": "ph3_006_b_B1",
+      "final_hash": "8a85b1959629033ae72e6e640ccef67f45977b0aac1486362bc8abf2b675d7a0"
+    },
+    "ph3_006_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_006_c_B2",
+      "source": "ph3_006_c_B2",
+      "final_hash": "c27af8c7028074493286e08999cbda79542ec477139c9ef956d8af4eff0d45f3"
+    },
+    "ph3_007_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_007_o_B1",
+      "source": "ph3_007_o_B1",
+      "final_hash": "46f0b903d8423c6879e960f2686c754fa59ba1773d26b82b7189afd9978bcdfd"
+    },
+    "ph3_007_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_007_a_B1",
+      "source": "ph3_007_a_B1",
+      "final_hash": "c2d39082596c97aafc2ae009778cae06fe66ff51cffa1ae6dd0f7710588ec96c"
+    },
+    "ph3_007_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_007_b_B1",
+      "source": "ph3_007_b_B1",
+      "final_hash": "14c69db873f9cafa57e6eebdbb1ae32bc7dbdf8a58e5dc93f667add59786ec26"
+    },
+    "ph3_007_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_007_c_B1",
+      "source": "ph3_007_c_B1",
+      "final_hash": "e9398cbed7dc89f0a44bb1a68618761a3c87b2d413b783f23a27ce566222432a"
+    },
+    "ph3_008_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_008_o_B3",
+      "source": "ph3_008_o_B3",
+      "final_hash": "c9a339597b4676d8c6082671848f1cde701477a826b6d445f7c81bf592ce30d3"
+    },
+    "ph3_008_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_008_a_B1",
+      "source": "ph3_008_a_B1",
+      "final_hash": "17883b7ef3e1305b583ef6247dfe8a5ef45e5e4cd469ac8ea70abde66af6bc4a"
+    },
+    "ph3_008_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_008_b_B7",
+      "source": "ph3_008_b_B7",
+      "final_hash": "dbd3d76cdf7e1f98b4f51b76136959e92ca8bd57f9f66d2d2e739cff9d981425"
+    },
+    "ph3_008_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_008_c_B2",
+      "source": "ph3_008_c_B2",
+      "final_hash": "1b6b7b919cbc7f2fefa6a6d694f4c3bc4b784d5cf5adadfebb8fee850b21e7c0"
+    },
+    "ph3_009_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_009_o_B1",
+      "source": "ph3_009_o_B1",
+      "final_hash": "c6675eb2c2666a232dc3a273fdb785c68befde2e2b4ceb20fd8b7a8c08230738"
+    },
+    "ph3_009_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_009_a_B2",
+      "source": "ph3_009_a_B2",
+      "final_hash": "33bd0149aaefc3dfd5693f1296a40288928abddd5bed1693b4550eac5e4cb6f7"
+    },
+    "ph3_009_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_009_b_B2",
+      "source": "ph3_009_b_B2",
+      "final_hash": "fedfa8b3a6aabf6cce49765a1a03471ad581b7e11b5af956d9926c231e449497"
+    },
+    "ph3_009_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_009_c_B1",
+      "source": "ph3_009_c_B1",
+      "final_hash": "089ee470125497d160d1460f63f013481a1717b8c5eb18435d5945c54376e691"
+    },
+    "ph3_010_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_010_o_B2",
+      "source": "ph3_010_o_B2",
+      "final_hash": "30eb8c21121bf7728a9e9d9030c9bdfc7e9921336a849c390e5dcfbccd037af4"
+    },
+    "ph3_010_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_010_a_B1",
+      "source": "ph3_010_a_B1",
+      "final_hash": "7089080f8162f97ebe3d0043de5f032813a7bb11e469def33dac37be12034eb7"
+    },
+    "ph3_010_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_010_b_B1",
+      "source": "ph3_010_b_B1",
+      "final_hash": "9540630691c1efc4b545b92e7294a86ae2c003196b46014caa575dbf70b794b9"
+    },
+    "ph3_010_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_010_c_B8",
+      "source": "ph3_010_c_B8",
+      "final_hash": "8a4706ee185b09afaae0535f1c2eea7e4027632dcb25179342eea72297e506ce"
+    },
+    "ph3_011_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_011_o_B3",
+      "source": "ph3_011_o_B3",
+      "final_hash": "f09cd307d18089f5be31d3d476b7297b49e203c7e1b6677e00740d66f018b93f"
+    },
+    "ph3_011_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_011_a_B2",
+      "source": "ph3_011_a_B2",
+      "final_hash": "3f00e3514920e767ff613f858a3ebc0541de80085eea684a22204383855e997c"
+    },
+    "ph3_011_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_011_b_B2",
+      "source": "ph3_011_b_B2",
+      "final_hash": "a251db24ba3db6d621d89b44c99caa2cf985a90afb652e5c047c6c907d1df12f"
+    },
+    "ph3_011_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_011_c_B5",
+      "source": "ph3_011_c_B5",
+      "final_hash": "230d358820cdcd6de550504f8c9c56d56eec214e004004d37a2ae3465a564634"
+    },
+    "ph3_012_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_012_o_B6",
+      "source": "ph3_012_o_B6",
+      "final_hash": "bbb7b88bb7810a39b4217de8784b8c506104fd7a9e2c7c802a9638eb5adcc374"
+    },
+    "ph3_012_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_012_a_B1",
+      "source": "ph3_012_a_B1",
+      "final_hash": "0cff59d6ccea8cec0f4e15d66475dd76d5cb6b6e06a2ca4f1018f80d5aef642e"
+    },
+    "ph3_012_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_012_b_B2",
+      "source": "ph3_012_b_B2",
+      "final_hash": "415483966d807318ed9db61df63415c331c48fdcb113dd62b060ea824fea7329"
+    },
+    "ph3_012_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_012_c_B3",
+      "source": "ph3_012_c_B3",
+      "final_hash": "0b26be20f26c4750c842e380c9230aa2e53a7c3020ba74b381b9c2c7ed9f59ee"
+    },
+    "ph3_013_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_013_o_B3",
+      "source": "ph3_013_o_B3",
+      "final_hash": "30050c5018a80d2f3bc1250ad647d75fb3909552ea04a1321a57bb485c60b6d1"
+    },
+    "ph3_013_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_013_a_B2",
+      "source": "ph3_013_a_B2",
+      "final_hash": "a72f1a728abf085d7f5d68bc1262abefce7225d1369b1def12ad130d9bf1c893"
+    },
+    "ph3_013_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_013_b_B2",
+      "source": "ph3_013_b_B2",
+      "final_hash": "8eaf6334a9ca42592ccb8fdaf63dd9bac32739306dab947891c6d8d66e0974e4"
+    },
+    "ph3_013_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_013_c_B1",
+      "source": "ph3_013_c_B1",
+      "final_hash": "b648404cbd5604d85e8627426fa87d594707161bdf3ad5b5aa4eaa7d29728f7b"
+    },
+    "ph3_014_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_014_o_B1",
+      "source": "ph3_014_o_B1",
+      "final_hash": "3e74959605e1b8dd0d570a41deaf127a6a484c2765245abd6f80fa64df1bc01c"
+    },
+    "ph3_014_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_014_a_B1",
+      "source": "ph3_014_a_B1",
+      "final_hash": "b7f2dc13ea639d393458867cd649e3a564808ed1906861874ea8e349b7487143"
+    },
+    "ph3_014_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_014_b_B1",
+      "source": "ph3_014_b_B1",
+      "final_hash": "7958b4331a4e160e74ab449220f99977c74bcfca779d68d43d8b75a2f2777812"
+    },
+    "ph3_014_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_014_c_B1",
+      "source": "ph3_014_c_B1",
+      "final_hash": "73f6ae03612c7dddd82d77b592ffbd948b645d6590db88d11ec3fac732cb1f32"
+    },
+    "ph3_015_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_015_o_B3",
+      "source": "ph3_015_o_B3",
+      "final_hash": "cbc7263653af2f84e49e0c13d6c165ccaa070495c67720c48bc2b0e37bb0092b"
+    },
+    "ph3_015_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_015_a_B1",
+      "source": "ph3_015_a_B1",
+      "final_hash": "131ab44dd4c8badcc0caca3150314bce50d4104c8eec8d8d0300fff173919193"
+    },
+    "ph3_015_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_015_b_B2",
+      "source": "ph3_015_b_B2",
+      "final_hash": "f4997d443615df271b19a7a2dd5cf182e365558b14e8a153bdb6051938058fc4"
+    },
+    "ph3_015_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_015_c_B1",
+      "source": "ph3_015_c_B1",
+      "final_hash": "fa4245c80fe767bfa1ae24bdfbbe56f4339211161dbfb465d38f69a95be7c9e8"
+    },
+    "ph3_016_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_016_o_B2",
+      "source": "ph3_016_o_B2",
+      "final_hash": "e279cd6f157fc64ce929a8a40cfb479f3e8b7a6b32a3761a82cfd31c7b988f68"
+    },
+    "ph3_016_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_016_a_B3",
+      "source": "ph3_016_a_B3",
+      "final_hash": "7b781210bee9331d8bc0f4b6cc186f86c9eb45585d95a6b89e82def8d21a5b6e"
+    },
+    "ph3_016_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_016_b_B2",
+      "source": "ph3_016_b_B2",
+      "final_hash": "8b762b7480c986f5c672a8b5a64b0ef717e8e2ec363554142487d469665e008f"
+    },
+    "ph3_016_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_016_c_B2",
+      "source": "ph3_016_c_B2",
+      "final_hash": "9e372a0b860b3791970e371feac6323627cfac16c79e719452fddc997d0b8227"
+    },
+    "ph3_017_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_017_o_B3",
+      "source": "ph3_017_o_B3",
+      "final_hash": "7da21faddf373613f68b47c822f344f919f7471d12b79517d45cea34a193095e"
+    },
+    "ph3_017_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_017_a_B2",
+      "source": "ph3_017_a_B2",
+      "final_hash": "8227d086a09f739e0d5073d8008e38637493f5e339f365618a01913a3a78eab8"
+    },
+    "ph3_017_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_017_b_B1",
+      "source": "ph3_017_b_B1",
+      "final_hash": "552c4a69ccc7ca8f790746853f3e20a36f39096be9fc6a309c0502a56b701613"
+    },
+    "ph3_017_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_017_c_B1",
+      "source": "ph3_017_c_B1",
+      "final_hash": "90506503a1f8ec0d4e89efd3074f991ae737e3e57328ab734acd44d75c21d366"
+    },
+    "ph3_018_o": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_018_o_B9",
+      "source": "ph3_018_o_B9",
+      "final_hash": "37a602fa8d3ea6f160e5b384cd0097f00734b9dd7ba3936a10e6e44bda64c10b"
+    },
+    "ph3_018_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_018_a_B1",
+      "source": "ph3_018_a_B1",
+      "final_hash": "1469d7cdfcc8737ca72d4222d128bb25401286f46816b6096c40f529fc74e9f2"
+    },
+    "ph3_018_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_018_b_B1",
+      "source": "ph3_018_b_B1",
+      "final_hash": "8f42fcf8ff3f7d8abd6c914135dcd51545aa9cab4d6b92b0976be544500f5df3"
+    },
+    "ph3_018_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_018_c_B6",
+      "source": "ph3_018_c_B6",
+      "final_hash": "3603d2ea5de654c9c6efaaaf9458a3e9e23431c6a8ed795408ed4bf306e33411"
+    },
+    "ph3_019_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_019_o_B3",
+      "source": "ph3_019_o_B3",
+      "final_hash": "1827e98988748b1d4db2e70965210f1c1929b8638c5258e424c8baa06bd57f4a"
+    },
+    "ph3_019_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_019_a_B2",
+      "source": "ph3_019_a_B2",
+      "final_hash": "a1007b64d521e6ae0aa4b69fe3a0c083f5e490e7796720c5a2ceda90c64dfab2"
+    },
+    "ph3_019_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_019_b_B2",
+      "source": "ph3_019_b_B2",
+      "final_hash": "62dc82afde4418860718fe9dee57c1c341b6d49c7556a780bcd100dc5ae25914"
+    },
+    "ph3_019_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_019_c_B2",
+      "source": "ph3_019_c_B2",
+      "final_hash": "cfb0d0577189e2d7360d84972fcdf8bb52b1c8e14eea0564d97d289a7005cd97"
+    },
+    "ph3_020_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_020_o_B1",
+      "source": "ph3_020_o_B1",
+      "final_hash": "7d9115159265747291e0fd523414be2c98e8a113b7707923ae37ec0927221db8"
+    },
+    "ph3_020_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_020_a_B1",
+      "source": "ph3_020_a_B1",
+      "final_hash": "e9c8056f0debb17c06073bf457152a20868c571ef48673e94709602afd92a55e"
+    },
+    "ph3_020_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_020_b_B2",
+      "source": "ph3_020_b_B2",
+      "final_hash": "feca3d3e1375053900417dda727c3b6166b8d66051e475ae18a254cf588e6bb4"
+    },
+    "ph3_020_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_020_c_B1",
+      "source": "ph3_020_c_B1",
+      "final_hash": "e3d1d7da406f89553fd8ced62b3af1607697fb0b7d90164a8880ab62104f1bb9"
+    },
+    "ph3_021_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_021_o_B2",
+      "source": "ph3_021_o_B2",
+      "final_hash": "4db804887d546be48d80badd1d12f517eca470b853a08d8a35ebdc742e131ee2"
+    },
+    "ph3_021_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_021_a_B1",
+      "source": "ph3_021_a_B1",
+      "final_hash": "2806a96e6053ceffd8cd8aa1c2478afa72b8fc35fc1bb629f83201d9b55f561a"
+    },
+    "ph3_021_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_021_b_B1",
+      "source": "ph3_021_b_B1",
+      "final_hash": "35b6919197c172490c568092332da9bc29d1e80cd9456f71d9e022c01eaf62fc"
+    },
+    "ph3_021_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_021_c_B4",
+      "source": "ph3_021_c_B4",
+      "final_hash": "8c01e1f9d0f7f9b1c3d7f1fadc39c8ef1640c1208254201be706f7bdb3354d1b"
+    },
+    "ph3_022_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_022_o_B3",
+      "source": "ph3_022_o_B3",
+      "final_hash": "bfeb8fde72ca9b103313ef5c2809b1f19e97e788897662f5412d72a7a5fe8ceb"
+    },
+    "ph3_022_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_022_a_B2",
+      "source": "ph3_022_a_B2",
+      "final_hash": "c4f23c9fe3780d351fe552695e435c3fc0b80379ddcbcd71a2a505e3fdd0e104"
+    },
+    "ph3_022_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_022_b_B2",
+      "source": "ph3_022_b_B2",
+      "final_hash": "11eeca6508a183d2a3c2c24db385dbb96607854dedc455d216a84134ba01fab5"
+    },
+    "ph3_022_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_022_c_B2",
+      "source": "ph3_022_c_B2",
+      "final_hash": "825ab2584874e83c10f3d952b1fdcdc669cbcb5cecacb4b2682db9668d3afbf4"
+    },
+    "ph3_023_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_023_o_B5",
+      "source": "ph3_023_o_B5",
+      "final_hash": "6f6e8c870a629d0696dc329538f50ab8a1441f248b5da36253192d4a0399c9e9"
+    },
+    "ph3_023_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_023_a_B2",
+      "source": "ph3_023_a_B2",
+      "final_hash": "0c45806ec5634e5d3f2ea9a3d1f154e17a2d63093e219eea88cf64c09b268d53"
+    },
+    "ph3_023_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_023_b_B3",
+      "source": "ph3_023_b_B3",
+      "final_hash": "4185eec3c52077be344e6fdb7432f94b4aabce525fb63f58e92bce23af801818"
+    },
+    "ph3_023_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_023_c_B1",
+      "source": "ph3_023_c_B1",
+      "final_hash": "e86da787b1a382c730019c98e4adb24fec28b914fcf88cc3a379f70166e29cb1"
+    },
+    "ph3_024_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_024_o_B3",
+      "source": "ph3_024_o_B3",
+      "final_hash": "28680eee34b5ce208488339b4a2f0cc78bbe3b986f50c135de426301e1cb1216"
+    },
+    "ph3_024_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_024_a_B8",
+      "source": "ph3_024_a_B8",
+      "final_hash": "08143c1fd9ccfdec21bcc3f040f9305b3a1b081b89dbaf20914b73cc018b0738"
+    },
+    "ph3_024_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_024_b_B4",
+      "source": "ph3_024_b_B4",
+      "final_hash": "5ead9cbea51bbeba55a504bcc38b593726676c599441609f7c4ab9cef46ec6e5"
+    },
+    "ph3_024_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_024_c_B2",
+      "source": "ph3_024_c_B2",
+      "final_hash": "4140c458640d513ef65c82a1f11b885f6dfb46c5296dde7eca2faab4b23d6bda"
+    },
+    "ph3_025_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_025_o_B3",
+      "source": "ph3_025_o_B3",
+      "final_hash": "2efcdcf2dfca1e17a5cbc528b6a3a79b959d4c8fcd632cc8980ff75bf1ae1dfe"
+    },
+    "ph3_025_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_025_a_B1",
+      "source": "ph3_025_a_B1",
+      "final_hash": "eafe047546e1a57103a657c5e0ab86d70f2b63d5fe9630dc4fe3096374133d6f"
+    },
+    "ph3_025_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_025_b_B4",
+      "source": "ph3_025_b_B4",
+      "final_hash": "0d92a36bf8be80bcfd0616f521af47acd3f71234b49ca80877b8b8c86c4d12f7"
+    },
+    "ph3_025_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_025_c_B2",
+      "source": "ph3_025_c_B2",
+      "final_hash": "1e0107f2dedfdec82215f6c71ca313cf654db0ca0e1d0829bf8458ef52db9318"
+    },
+    "ph3_026_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_026_o_B3",
+      "source": "ph3_026_o_B3",
+      "final_hash": "f8988b3d2cef9b550e56e8902375cf96491374230743bf4514c5f4b705f56ab6"
+    },
+    "ph3_026_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_026_a_B1",
+      "source": "ph3_026_a_B1",
+      "final_hash": "7a8c5c7b583d64c63cdf62a4de8dee9225e82a22af685c0641a5fa67de5a7c05"
+    },
+    "ph3_026_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_026_b_B1",
+      "source": "ph3_026_b_B1",
+      "final_hash": "5f5b63fe287395ad62ef6502959f9d060b84e07810ba1a5310f414cfe839557f"
+    },
+    "ph3_026_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_026_c_B1",
+      "source": "ph3_026_c_B1",
+      "final_hash": "6857455144ff999eda5b570d60262d4e6c1436a8455feb5fb55ebd0ab5160bc1"
+    },
+    "ph3_027_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_027_o_B5",
+      "source": "ph3_027_o_B5",
+      "final_hash": "6533436f74fe08a24c253fd56988ae3bb71e34d956fa45f21f6b70479051b757"
+    },
+    "ph3_027_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_027_a_B4",
+      "source": "ph3_027_a_B4",
+      "final_hash": "fb2ebcfe3a40fa38b2efeb7b8c7dec5ebb4aaa2dd2816e4e8cf4b24d3abe765e"
+    },
+    "ph3_027_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_027_b_B4",
+      "source": "ph3_027_b_B4",
+      "final_hash": "a6d4d08500853fcbf9420e6c185b4978247c7ad607ea7caedcecfb22d1ca07f7"
+    },
+    "ph3_027_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_027_c_B1",
+      "source": "ph3_027_c_B1",
+      "final_hash": "ec5d2b4fbe053d8bb59b3ad0f7295df75a3f032d1c2ac2e804c99543619eaf0a"
+    },
+    "ph3_028_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_028_o_B2",
+      "source": "ph3_028_o_B2",
+      "final_hash": "5dbdd62e18fcfe4239c8ea1f0523da09cc84bfb998e10f27e731f9faee3cfef0"
+    },
+    "ph3_028_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_028_a_B1",
+      "source": "ph3_028_a_B1",
+      "final_hash": "f0e51f54de0c76ac1ef999f90336da9eb1e7e661ee3aacfb5815ed255e21afa8"
+    },
+    "ph3_028_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_028_b_B2",
+      "source": "ph3_028_b_B2",
+      "final_hash": "73f508a02c829187e8431a8403270cc61b07f0f30235b9d5ea3e86a3c338819a"
+    },
+    "ph3_028_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_028_c_B3",
+      "source": "ph3_028_c_B3",
+      "final_hash": "ba5599ec4aaaa204974f169cd03266d3f3578dc596e49e6393232d37ed95b66d"
+    },
+    "ph3_029_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_029_o_B2",
+      "source": "ph3_029_o_B2",
+      "final_hash": "36c1215864ce1f05236b72a4b6d2ba12539029f59787a25ced8d5358aeb3d8b2"
+    },
+    "ph3_029_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_029_a_B1",
+      "source": "ph3_029_a_B1",
+      "final_hash": "2b77d9307b6f8021b7a6716936e41337909d96944066cebe61d14bc0e68cd9f6"
+    },
+    "ph3_029_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_029_b_B2",
+      "source": "ph3_029_b_B2",
+      "final_hash": "95118d5e84be1bfdba10f429709d0ae6aac645d23054403f6ac9987ab186836e"
+    },
+    "ph3_029_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_029_c_B2",
+      "source": "ph3_029_c_B2",
+      "final_hash": "7ae0b1468cf04247d6707d0f1d3f0f7157ff99b3611bdc902626621fb7e289aa"
+    },
+    "ph3_030_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_030_o_B1",
+      "source": "ph3_030_o_B1",
+      "final_hash": "e0a7004843cc5203ed8630481c248b363b4d2023b4258de2c5b1356e4d293cf6"
+    },
+    "ph3_030_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_030_a_B1",
+      "source": "ph3_030_a_B1",
+      "final_hash": "81837e917baaf8fab399948aec88555a2b785b52ef287884b7d21558ad7d9b8a"
+    },
+    "ph3_030_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_030_b_B1",
+      "source": "ph3_030_b_B1",
+      "final_hash": "0e45a3acaba8f485844710cd1ec84f3fa99693f899f2d26ad7d7b4a4b3d3dc28"
+    },
+    "ph3_030_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_030_c_B6",
+      "source": "ph3_030_c_B6",
+      "final_hash": "7e72b6a73ef20eef72b3c56413c7c695fde2f0243f9f563d1217bd07a99ea5ea"
+    },
+    "ph3_031_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_031_o_B4",
+      "source": "ph3_031_o_B4",
+      "final_hash": "69aa20a0cb01a921f24be13c450ab20bcbd84e0c77f2089d5391b6ce65041b07"
+    },
+    "ph3_031_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_031_a_B4",
+      "source": "ph3_031_a_B4",
+      "final_hash": "596f7dcd57d150a3619b9cfa03d2438ccd8dfc4b351bb5a9052768b8d5502be2"
+    },
+    "ph3_031_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_031_b_B1",
+      "source": "ph3_031_b_B1",
+      "final_hash": "bafe4db6280e5d1f605df77cfe5c2e87675edb104a95911b7b490302d680ee24"
+    },
+    "ph3_031_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_031_c_B2",
+      "source": "ph3_031_c_B2",
+      "final_hash": "5f592127bb154b6d312f1c7318f53a2a6500f20122d09b69232acb81da7def09"
+    },
+    "ph3_032_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_032_o_B1",
+      "source": "ph3_032_o_B1",
+      "final_hash": "ae9ed4b38a91a1e8b1b10fa5969be6a6e31164d67368f76f11dcc2a2fc3225b7"
+    },
+    "ph3_032_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_032_a_B2",
+      "source": "ph3_032_a_B2",
+      "final_hash": "f222f47fc65cd9c1fe09e61d17ae60e8dcc44fede4af083cc62c7b92c0264c5b"
+    },
+    "ph3_032_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_032_b_B2",
+      "source": "ph3_032_b_B2",
+      "final_hash": "a37ece9b52094efc64b3207d2d8b03a0995a2158acb5e1c0cc78f18aa69fbf40"
+    },
+    "ph3_032_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_032_c_B1",
+      "source": "ph3_032_c_B1",
+      "final_hash": "c5d7dbdb040cfa8ab02d04cecfe4d55e79533ac6e872d3493ab35dcf7036e68c"
+    },
+    "ph3_033_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_033_o_B3",
+      "source": "ph3_033_o_B3",
+      "final_hash": "d0fea88d5a4d60e9473ad788855147f25fdcc2319c1cf298f8171d3502802c47"
+    },
+    "ph3_033_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_033_a_B1",
+      "source": "ph3_033_a_B1",
+      "final_hash": "221f30b4d055a1ea12470e3439007c7a2f984998dd9945ab1e856955f95f53ef"
+    },
+    "ph3_033_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_033_b_B6",
+      "source": "ph3_033_b_B6",
+      "final_hash": "883e6aa973d39e695d92faacd9707aac6fb529a9b9334a4b30c9375387036f65"
+    },
+    "ph3_033_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_033_c_B1",
+      "source": "ph3_033_c_B1",
+      "final_hash": "f50186681564c294795bd2ae8a1efd703572cb1b04e4663d2d58f67141549778"
+    },
+    "ph3_034_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_034_o_B2",
+      "source": "ph3_034_o_B2",
+      "final_hash": "01b3bcfa42a74d6f0f8d53aa93dfe2600d253c574917d22546c608ef5904e409"
+    },
+    "ph3_034_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_034_a_B1",
+      "source": "ph3_034_a_B1",
+      "final_hash": "9c60f1c8e1237d09d2ac629843925e164a55776cb4abd0d59bd60ca21890b93d"
+    },
+    "ph3_034_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_034_b_B2",
+      "source": "ph3_034_b_B2",
+      "final_hash": "50ed5300fe370cd501326b43f07703b07cacc9d153b09b10aea4ae8c314c23fa"
+    },
+    "ph3_034_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_034_c_B2",
+      "source": "ph3_034_c_B2",
+      "final_hash": "e622a0d5d4c5f51e9f43365050f75a94508ff6f90fc9f9c82f020ffddf4d7f1d"
+    },
+    "ph3_035_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_035_o_B3",
+      "source": "ph3_035_o_B3",
+      "final_hash": "d48d9bfab72d4ead8e8cd80300539f8cdc2e3545b640f1d3d5252982a5b4ad02"
+    },
+    "ph3_035_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_035_a_B1",
+      "source": "ph3_035_a_B1",
+      "final_hash": "ff272a959d2386b1bce5a9e87b5f568a833300f66a36f755de3cdfd459ae2ee2"
+    },
+    "ph3_035_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_035_b_B1",
+      "source": "ph3_035_b_B1",
+      "final_hash": "5241614a6dffb93401ec9f2cebd2428de006eb5f8eb6ef37cba158e6f2486f1d"
+    },
+    "ph3_035_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_035_c_B2",
+      "source": "ph3_035_c_B2",
+      "final_hash": "edae718921f8ce74c199ddbbfd1d6109b87c6a3d974260ff9f2659370cd10839"
+    },
+    "ph3_036_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_036_o_B3",
+      "source": "ph3_036_o_B3",
+      "final_hash": "34e62c4453e7476d169be79f31830327ab543d752fa535df6ec283d8250996c5"
+    },
+    "ph3_036_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_036_a_B2",
+      "source": "ph3_036_a_B2",
+      "final_hash": "35b8de1d3af9d9df3b78c885f7d2d6b689e400661c921947398e284a81faa241"
+    },
+    "ph3_036_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_036_b_B1",
+      "source": "ph3_036_b_B1",
+      "final_hash": "6993d6432baef4608ed5d7fa5488ae340296c33fce6fa47d19f1b428fad4e80f"
+    },
+    "ph3_036_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_036_c_B2",
+      "source": "ph3_036_c_B2",
+      "final_hash": "ca1b363fc03bb42246d922e71699c3e79dc36bb702fbf4f08c2c9467ae72f4f3"
+    },
+    "ph3_037_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_037_o_B4",
+      "source": "ph3_037_o_B4",
+      "final_hash": "08f1ab907cb1fa797fd7a5ab0a0723e72eaca9138b76bb92766e7041e6c81c8c"
+    },
+    "ph3_037_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_037_a_B1",
+      "source": "ph3_037_a_B1",
+      "final_hash": "9c4d9bb3d6329e8157cd7d52e394309e4fcab3ba91cc7766de4d2d8acc359cc8"
+    },
+    "ph3_037_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_037_b_B1",
+      "source": "ph3_037_b_B1",
+      "final_hash": "75919b2188f5cf667e081a89560c9fc777b41bb2638563f0aa81a1bd30142cea"
+    },
+    "ph3_037_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_037_c_B3",
+      "source": "ph3_037_c_B3",
+      "final_hash": "45cf2d2f4f4a173fe0b584c6e6022a52a311e6e8354ef058d2dd387ccd7aca60"
+    },
+    "ph3_r038_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r038_o_B2",
+      "source": "ph3_r038_o_B2",
+      "final_hash": "a6ef7b91dc0fa3338280f7924f1ba7ebf1dac37ad8571802d942b560f9bde3cf"
+    },
+    "ph3_r038_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r038_a_B2",
+      "source": "ph3_r038_a_B2",
+      "final_hash": "adfb0e5e600a29865efed48b6fc8c07c5532143659d0ca38aa7326cff4715e2a"
+    },
+    "ph3_r038_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r038_b_B1",
+      "source": "ph3_r038_b_B1",
+      "final_hash": "fa6e76914e669d2d34e7a3e201ae34c748552cfb3e58b169100adbce4d0d315b"
+    },
+    "ph3_r038_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r038_c_B2",
+      "source": "ph3_r038_c_B2",
+      "final_hash": "58126b1ba0f440a14f7b237b72832024139b2a56c37ab3642fe62ab41759f80f"
+    },
+    "ph3_039_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_039_o_B2",
+      "source": "ph3_039_o_B2",
+      "final_hash": "a79583b74e810e0dec6f6818150f27818017f6143c150bd13a19dcffc5e7c212"
+    },
+    "ph3_039_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_039_a_B2",
+      "source": "ph3_039_a_B2",
+      "final_hash": "5dcddea93435faeb588f7bf37d30da8573aa7fe653b5b6efb01a38c202739151"
+    },
+    "ph3_039_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_039_b_B2",
+      "source": "ph3_039_b_B2",
+      "final_hash": "ebf1bfa9cd71675673230a1c3da9903fb3a1d76c5b542220b954fc7f8b6884a0"
+    },
+    "ph3_039_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_039_c_B2",
+      "source": "ph3_039_c_B2",
+      "final_hash": "8e80728a9525ce80fbc5534c38194addb10aa84636ff39b8a4f10860b2aa11f9"
+    },
+    "ph3_040_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_040_o_B2",
+      "source": "ph3_040_o_B2",
+      "final_hash": "719cb670baf79ca8bf8f3fe409634572d3fd3056bd05dcf6462c58015c1c2532"
+    },
+    "ph3_040_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_040_a_B2",
+      "source": "ph3_040_a_B2",
+      "final_hash": "73c5578eb298d908bb15328c3be171cda65803913562faf738359f88e71263ce"
+    },
+    "ph3_040_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_040_b_B1",
+      "source": "ph3_040_b_B1",
+      "final_hash": "8cc3bc6344fcbdcc38cbd9990ce763860ba942948f940d5a0b5a00d1fff3e482"
+    },
+    "ph3_040_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_040_c_B2",
+      "source": "ph3_040_c_B2",
+      "final_hash": "292a4ee8ceaf13f697846f5978c3854143e9dec7b1e86d66b66a092ba6c417c1"
+    },
+    "ph3_041_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_041_o_B2",
+      "source": "ph3_041_o_B2",
+      "final_hash": "e0c31ab71d3a3bb6580b166b806e8e6d67c719da1cd29b65c8bd2da7340890f5"
+    },
+    "ph3_041_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_041_a_B2",
+      "source": "ph3_041_a_B2",
+      "final_hash": "63ee54c3496a773fcbb3a724953d5de3720e59bff546860ebb16c867604a26cf"
+    },
+    "ph3_041_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_041_b_B1",
+      "source": "ph3_041_b_B1",
+      "final_hash": "d26ea0b1f35a8aa532373b202da6800dfabc890f28a21cc0263cc2f5917aa5d5"
+    },
+    "ph3_041_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_041_c_B1",
+      "source": "ph3_041_c_B1",
+      "final_hash": "650b92519e271453d45d74aed1776ef5423a09e96ad0397c8c023790e7d5f7bd"
+    },
+    "ph3_042_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_042_o_B3",
+      "source": "ph3_042_o_B3",
+      "final_hash": "a9dbd852b9b39cba560f9c14e3f8dfab84ada431fd5fb200587ee6578e344a2f"
+    },
+    "ph3_042_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_042_a_B3",
+      "source": "ph3_042_a_B3",
+      "final_hash": "fae08fe5aedbaa237a1d6631b0c1be1fc1de8cd74cadd85b9057dca8e48d518e"
+    },
+    "ph3_042_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_042_b_B2",
+      "source": "ph3_042_b_B2",
+      "final_hash": "86589d5ea4147a92711cfd63b92752e439023839dfbe54295ed87d98608e6c44"
+    },
+    "ph3_042_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_042_c_B1",
+      "source": "ph3_042_c_B1",
+      "final_hash": "7cf5a5544a4d0928743ad10b8657e6823a8f97ac681f18f04c74ddab5bc7828b"
+    },
+    "ph3_043_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_043_o_B1",
+      "source": "ph3_043_o_B1",
+      "final_hash": "84a34a0e25b651f4768f911131d449c269bb70ad3ad1d6174baefb02feec0944"
+    },
+    "ph3_043_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_043_a_B1",
+      "source": "ph3_043_a_B1",
+      "final_hash": "eb56996d10dc72322c7d7ad5c891fa0e53b4c0add8a9ec49170aa629ad591426"
+    },
+    "ph3_043_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_043_b_B2",
+      "source": "ph3_043_b_B2",
+      "final_hash": "3b2b9fc9392bbc40dfb05a855be193f5910f7a03bb0354eaf5135044c03f402c"
+    },
+    "ph3_043_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_043_c_B3",
+      "source": "ph3_043_c_B3",
+      "final_hash": "e4a8e22896d4e84912a117acff57843f4de797965b332ec83aa396bedb6cf4a5"
+    },
+    "ph3_044_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_044_o_B2",
+      "source": "ph3_044_o_B2",
+      "final_hash": "809a12c8b1ec5f7fc5f217dcc9869e71767a871ea20d9c75baef9dd6f321e88a"
+    },
+    "ph3_044_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_044_a_B1",
+      "source": "ph3_044_a_B1",
+      "final_hash": "4fe3cc1c750a66753481181767ded39466b448d911849dedce613267b78665f3"
+    },
+    "ph3_044_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_044_b_B4",
+      "source": "ph3_044_b_B4",
+      "final_hash": "4d4dcbfcfbbfbcf61a47f98c273ff793eec26420ab5006e0ea549e303f324011"
+    },
+    "ph3_044_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_044_c_B1",
+      "source": "ph3_044_c_B1",
+      "final_hash": "b3acd867c8b6ad3eba52f8d0e2d11beb94a9243a57d8fd652bde682e41712f27"
+    },
+    "ph3_045_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_045_o_B1",
+      "source": "ph3_045_o_B1",
+      "final_hash": "d12b0096490dcfe5b7da71b9e3cf27fb54de9938b582c916b092cd580ada0ae9"
+    },
+    "ph3_045_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_045_a_B2",
+      "source": "ph3_045_a_B2",
+      "final_hash": "d6551d34bf90c75a9610df77c0ef0eabf7fee03b00c5ab72946e221db36844f0"
+    },
+    "ph3_045_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_045_b_B2",
+      "source": "ph3_045_b_B2",
+      "final_hash": "9c99bb4f60dc94842d53d2106b307be81b9ffd8c64a8656386bc37cc2be697a7"
+    },
+    "ph3_045_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_045_c_B2",
+      "source": "ph3_045_c_B2",
+      "final_hash": "13396aa5de2478278aef1d5b1695139ed31aaabe5b75074ef9f7e8a7e65eb0f5"
+    },
+    "ph3_046_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_046_o_B4",
+      "source": "ph3_046_o_B4",
+      "final_hash": "33081e11ecf661253756ac4e25d49ab5dc0cd9d6531c0f9f59b90f9472d4f8a1"
+    },
+    "ph3_046_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_046_a_B2",
+      "source": "ph3_046_a_B2",
+      "final_hash": "8142fc3e09742678f53f76d962b150aa80049fdd2dd5849f9ac04a0799959cdf"
+    },
+    "ph3_046_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_046_b_B1",
+      "source": "ph3_046_b_B1",
+      "final_hash": "046a8a364910a10090dfface19f9cf4c17959601378553ac63955fcfccbe082d"
+    },
+    "ph3_046_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_046_c_B2",
+      "source": "ph3_046_c_B2",
+      "final_hash": "5a3425d2f5d81053db610bccb1ddc77b8602b408fe94f97999d9a4393c20034e"
+    },
+    "ph3_047_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_047_o_B3",
+      "source": "ph3_047_o_B3",
+      "final_hash": "de43cc2bc882e0c52056901add70086357e2c5674570a3f4c923e3dd90ed6bc1"
+    },
+    "ph3_047_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_047_a_B2",
+      "source": "ph3_047_a_B2",
+      "final_hash": "f2a801d4111b183593193e185e3855819b3876e16a8109a3b45472f8759d76f6"
+    },
+    "ph3_047_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_047_b_B2",
+      "source": "ph3_047_b_B2",
+      "final_hash": "60cb26cd8beebc0ba2b788de028f65851c12c6993090d62dd1f093aa1a33e050"
+    },
+    "ph3_047_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_047_c_B2",
+      "source": "ph3_047_c_B2",
+      "final_hash": "69f782c700c57698d4f3a1c7a75f9ad03704f6bf8178a471c3826e12195baea4"
+    },
+    "ph3_048_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_048_o_B1",
+      "source": "ph3_048_o_B1",
+      "final_hash": "c1aaed16d4eab31b89ed256b46241d61b5130eefc8352899bfd748c440782a23"
+    },
+    "ph3_048_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_048_a_B2",
+      "source": "ph3_048_a_B2",
+      "final_hash": "ae1c8b9de430a222eab34142f5c9148c5eea024506088e550205b484d7bdea83"
+    },
+    "ph3_048_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_048_b_B1",
+      "source": "ph3_048_b_B1",
+      "final_hash": "a62d9ef287f02af73c9241c852cc701ef2e214e1153df7f73016391437a7e4fe"
+    },
+    "ph3_048_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_048_c_B4",
+      "source": "ph3_048_c_B4",
+      "final_hash": "83396ea5b46e4d24eae7ef3437ad6e4c959870162514f4f24b5b55d2d101160f"
+    },
+    "ph3_049_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_049_o_B2",
+      "source": "ph3_049_o_B2",
+      "final_hash": "daa3f317efe4e4d42b2f96f0eb29d0b8374c8adff9e933acdb43792e20df6e78"
+    },
+    "ph3_049_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_049_a_B1",
+      "source": "ph3_049_a_B1",
+      "final_hash": "357601ece90369cc23fe04873422b30078de3f3f7223b1c7611d57ab3dfd8928"
+    },
+    "ph3_049_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_049_b_B1",
+      "source": "ph3_049_b_B1",
+      "final_hash": "d0b017ae1cbff26f6c992c434d06031a03f14f415f933715a260356527049938"
+    },
+    "ph3_049_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_049_c_B1",
+      "source": "ph3_049_c_B1",
+      "final_hash": "aa2b73d95354d57fca664375f88b15c4159f56e66aaf031236599a38d7583ea8"
+    },
+    "ph3_050_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_050_o_B2",
+      "source": "ph3_050_o_B2",
+      "final_hash": "64cb94a8c858cb44ed4bc78eeeecf0dd4f7bd0ac76f3e16c74c604cf741529b8"
+    },
+    "ph3_050_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_050_a_B2",
+      "source": "ph3_050_a_B2",
+      "final_hash": "a0ba7964770275bcfac57af067389c5298d0b38ba391186a90ad0dd83d6051c5"
+    },
+    "ph3_050_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_050_b_B1",
+      "source": "ph3_050_b_B1",
+      "final_hash": "1b8859f31df49e6abd71e0a06cc7e8abdd31d14957a241219267620172c7277b"
+    },
+    "ph3_050_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_050_c_B1",
+      "source": "ph3_050_c_B1",
+      "final_hash": "c342bd7a612913819aea0d0b935676618931525e5fb7e762b1949fb9dd7b9fb6"
+    },
+    "ph3_051_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_051_o_B3",
+      "source": "ph3_051_o_B3",
+      "final_hash": "49bc92cca6eb43e4d9cfaee5b45d3add7872ea969afcebd3ab6ea733999939f1"
+    },
+    "ph3_051_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_051_a_B8",
+      "source": "ph3_051_a_B8",
+      "final_hash": "1f8b28003c6e49abb8a3851d4d9ca29c2ba54eccab88859f4c9e1b060df4186c"
+    },
+    "ph3_051_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_051_b_B2",
+      "source": "ph3_051_b_B2",
+      "final_hash": "f7582d79d21e14eb9d19c48d5e44cdf60b60ee2b7b25ad94c238d7753ae90dab"
+    },
+    "ph3_051_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_051_c_B1",
+      "source": "ph3_051_c_B1",
+      "final_hash": "e38d0176b57fd9ef11084c68f39c69caf4925b63586708691d0acb5255370d09"
+    },
+    "ph3_052_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_052_o_B3",
+      "source": "ph3_052_o_B3",
+      "final_hash": "0c4af7f3ee1d1d66ea5636995e770316371eed3a4a1d78184366e48de393bfaa"
+    },
+    "ph3_052_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_052_a_B2",
+      "source": "ph3_052_a_B2",
+      "final_hash": "7b87fb57a14256a65825ef386a6e8c6dcd1c824ddeb918102c977e85e478c4cd"
+    },
+    "ph3_052_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_052_b_B2",
+      "source": "ph3_052_b_B2",
+      "final_hash": "55d2cdb15f654f6d562f78d9ec7141b6ebabf1c8ddd8d1344483264f0f799663"
+    },
+    "ph3_052_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_052_c_B3",
+      "source": "ph3_052_c_B3",
+      "final_hash": "77a926791c918224a1b7c99271b1ff01899c4c601c82511727909563f6d9b6c9"
+    },
+    "ph3_053_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_053_o_B2",
+      "source": "ph3_053_o_B2",
+      "final_hash": "f3712d1b1ac3f4a4019219c2c3a6765825a44ccda4e5994b0c35fd074abe68a9"
+    },
+    "ph3_053_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_053_a_B3",
+      "source": "ph3_053_a_B3",
+      "final_hash": "acff505006676a21fbfc28680c85bf895b1e32d906dc999144e958cca59bd05c"
+    },
+    "ph3_053_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_053_b_B1",
+      "source": "ph3_053_b_B1",
+      "final_hash": "55aecc789b1adfb7a3ef83a0de9651c9317f9d202100c465cf98565f2ddbe3c7"
+    },
+    "ph3_053_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_053_c_B2",
+      "source": "ph3_053_c_B2",
+      "final_hash": "283e779c339af4e3571a2cb273d1cc912af05903860623799478205aa19eee3e"
+    },
+    "ph3_054_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_054_o_B5",
+      "source": "ph3_054_o_B5",
+      "final_hash": "c09171144de93c82e66a028e0cbdba333dd1c00dc3b8481da81afe369a9b297e"
+    },
+    "ph3_054_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_054_a_B5",
+      "source": "ph3_054_a_B5",
+      "final_hash": "ef14ec1be5b9fd62d22224e56e53b0af2d46b8d3728d2588559ecf9bf52ac53a"
+    },
+    "ph3_054_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_054_b_B4",
+      "source": "ph3_054_b_B4",
+      "final_hash": "3d62666bb189bc7f95ede6d32debb2fcb9fd217bfe4c6cadf1f2b104c79d8c01"
+    },
+    "ph3_054_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_054_c_B2",
+      "source": "ph3_054_c_B2",
+      "final_hash": "369974641ebd362635dd5bcbbc16f09c33409dc6cdd153018ba9518df056ccfc"
+    },
+    "ph3_055_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_055_o_B1",
+      "source": "ph3_055_o_B1",
+      "final_hash": "6b8ad8cefe3e3686ba216dd0d05540f2d44667b19e5957714d595d2c2af6bf84"
+    },
+    "ph3_055_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_055_a_B1",
+      "source": "ph3_055_a_B1",
+      "final_hash": "cb1814e941a8ada595ad0d50d2ca53ef1914629a68f683d9743fede66f686053"
+    },
+    "ph3_055_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_055_b_B2",
+      "source": "ph3_055_b_B2",
+      "final_hash": "119f0453b27d25ea7a6a397f84126a2cc529acd31ad4276e84cf8824cfdd0e5d"
+    },
+    "ph3_055_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_055_c_B2",
+      "source": "ph3_055_c_B2",
+      "final_hash": "897c79ac1ea179e57266c99a616b8998f4003e55a96386b8301bbbae81ce0c05"
+    },
+    "ph3_056_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_056_o_B3",
+      "source": "ph3_056_o_B3",
+      "final_hash": "326b6c628c86feb0ace206f75770d0d8041e09e140230df39232b03db08be699"
+    },
+    "ph3_056_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_056_a_B4",
+      "source": "ph3_056_a_B4",
+      "final_hash": "1f755412798dfa6726757082546a36608308cd1606f46c320cb63c90c7cf181e"
+    },
+    "ph3_056_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_056_b_B2",
+      "source": "ph3_056_b_B2",
+      "final_hash": "fdeb3d08c8fbd4d60e6eb06586971c95ec9b37e4a5d5a3c6353e57bf6b7b91eb"
+    },
+    "ph3_056_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_056_c_B1",
+      "source": "ph3_056_c_B1",
+      "final_hash": "c225e634d1588dff3390eeb35cd383483853a402b2370fdfd4bc1a62620810bb"
+    },
+    "ph3_057_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_057_o_B1",
+      "source": "ph3_057_o_B1",
+      "final_hash": "74695679253ae24068529bec5393d417e75033cff7442de41a6351ec6acb063f"
+    },
+    "ph3_057_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_057_a_B3",
+      "source": "ph3_057_a_B3",
+      "final_hash": "cb69b325b3fbf2cb8bf65db6108dea00365bc401ec9fde7b1940026266619145"
+    },
+    "ph3_057_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_057_b_B1",
+      "source": "ph3_057_b_B1",
+      "final_hash": "f4a0d9c20abdce3c1dd658521d7c0ca61090f735d8a22965e85b515e1a87243d"
+    },
+    "ph3_057_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_057_c_B2",
+      "source": "ph3_057_c_B2",
+      "final_hash": "0f047ec23c4784c6fd5d63fe7ae2e49eb6838646bb3f5a4a8aca1915c6fccc56"
+    },
+    "ph3_058_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_058_o_B2",
+      "source": "ph3_058_o_B2",
+      "final_hash": "28213864b26bd2382994a0d6d54bceb093a482e752f8ec510e0cddc64916e24f"
+    },
+    "ph3_058_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_058_a_B4",
+      "source": "ph3_058_a_B4",
+      "final_hash": "438cffe9a0350800afadf7a0c6c51f3881f430d0ec57dc7307e206258abe5b05"
+    },
+    "ph3_058_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_058_b_B2",
+      "source": "ph3_058_b_B2",
+      "final_hash": "94b262b900be0024f5d103cbac04ec7d3144f435b7c9df7eafacc8a54a5c471b"
+    },
+    "ph3_058_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_058_c_B2",
+      "source": "ph3_058_c_B2",
+      "final_hash": "fba514be32bbe568531cc255fe99a2be5d12c456f244d534fd1a82b2670fd8d7"
+    },
+    "ph3_059_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_059_o_B1",
+      "source": "ph3_059_o_B1",
+      "final_hash": "8b9b462385d30b739c3ddc32db1403a4320447ef22be6e000be77004d2e10920"
+    },
+    "ph3_059_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_059_a_B2",
+      "source": "ph3_059_a_B2",
+      "final_hash": "51b3e38b6536da7b51bc7539797c96e662c9ee2e9d1892b1ec995ece086c34c8"
+    },
+    "ph3_059_b": {
+      "state": "author_modified",
+      "initial_state": "pending",
+      "initial": "ph3_059_b_B4",
+      "source": "ph3_059_b_B4",
+      "final_hash": "4830c6ff4e8891268d0aba2e3bcc823f9fe2fb4c7d6c29f3b01a866a1ee9e275"
+    },
+    "ph3_059_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_059_c_B3",
+      "source": "ph3_059_c_B3",
+      "final_hash": "f14944ea87e5a5d3370d59deac1d3021420fce74f37cc4047c6a3a36e3eebec3"
+    },
+    "ph3_060_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_060_o_B1",
+      "source": "ph3_060_o_B1",
+      "final_hash": "87a1283c80157396c12fad0c0e894daf39aa104b0b7cc40ab32566cbf812f083"
+    },
+    "ph3_060_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_060_a_B1",
+      "source": "ph3_060_a_B1",
+      "final_hash": "7ebcf38c882fec7592604f94b600e9bf4d1d48e6a61e22afcd4e4abfe5064524"
+    },
+    "ph3_060_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_060_b_B2",
+      "source": "ph3_060_b_B2",
+      "final_hash": "79a6069f49e52524eb86d231924c8ddbdfaf73ba6f36a7fbe21f97e24335dda0"
+    },
+    "ph3_060_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_060_c_B4",
+      "source": "ph3_060_c_B4",
+      "final_hash": "a5b1f937c1c558a3713a83b270c02a596948f5f3da4f299581e72e072eba54e5"
+    },
+    "ph3_061_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_061_o_B1",
+      "source": "ph3_061_o_B1",
+      "final_hash": "739c4b010c57d436badba922eb902051e9acaae66e1e3580f43b7a34c44986f1"
+    },
+    "ph3_061_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_061_a_B4",
+      "source": "ph3_061_a_B4",
+      "final_hash": "cbff9de6e4af84a3159c1aabea591dde0e9b084a040cb98352069d13c8ee4637"
+    },
+    "ph3_061_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_061_b_B1",
+      "source": "ph3_061_b_B1",
+      "final_hash": "13c0f759e7d10d6774ad4aebe3aa3e9363c6e65b644cb5ae03e29c3f2ca62507"
+    },
+    "ph3_061_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_061_c_B1",
+      "source": "ph3_061_c_B1",
+      "final_hash": "817ffa7c34603d4c2a47bc1d734d5172da5a2bc8bfd5944035b67250dbe25e2d"
+    },
+    "ph3_r062_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r062_o_B3",
+      "source": "ph3_r062_o_B3",
+      "final_hash": "804bb171fea17633d87263f6752795b4ced3e537ee64f8774adabc1fd30040fd"
+    },
+    "ph3_r062_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r062_a_B3",
+      "source": "ph3_r062_a_B3",
+      "final_hash": "896419c025e6e66012e8cea1b54d108df6c916bf12f1fe7c3e15dc07bec94d71"
+    },
+    "ph3_r062_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r062_b_B2",
+      "source": "ph3_r062_b_B2",
+      "final_hash": "30ede23089d6037305231821592f238720670b6fe300247e6dea1526551e22b7"
+    },
+    "ph3_r062_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r062_c_B2",
+      "source": "ph3_r062_c_B2",
+      "final_hash": "0f178180b21b3e97f2172e7a89571736a7392b14b61f462fa3d8d843ca4b8e80"
+    },
+    "ph3_063_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_063_o_B8",
+      "source": "ph3_063_o_B8",
+      "final_hash": "b8006cb9f61758849fc3583ab735c5e57f49e9b380a413eb44284832de0d4e76"
+    },
+    "ph3_063_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_063_a_B8",
+      "source": "ph3_063_a_B8",
+      "final_hash": "dac469051404b3120210e619db38c50929cd62e01e5ae380cdde02efeef35be5"
+    },
+    "ph3_063_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_063_b_B3",
+      "source": "ph3_063_b_B3",
+      "final_hash": "4ffbc71a306161a5f9aaebdeb4172581bd80a260737e8a43490a6223ba9891da"
+    },
+    "ph3_063_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_063_c_B2",
+      "source": "ph3_063_c_B2",
+      "final_hash": "86f651030a7682e2d17bec856204578870224a67ecac129e658c8866486a0515"
+    },
+    "ph3_064_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_064_o_B5",
+      "source": "ph3_064_o_B5",
+      "final_hash": "f0d7d6e4cd66fe7a253838bfb482f83bccc11a9b3c1e7f6d49e8be0c4f2872ec"
+    },
+    "ph3_064_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_064_a_B2",
+      "source": "ph3_064_a_B2",
+      "final_hash": "bfad771c1fd666046350710b0c11c13834f4d072b9772adc1f0af3e4e16530a3"
+    },
+    "ph3_064_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_064_b_B1",
+      "source": "ph3_064_b_B1",
+      "final_hash": "55a558b7150ab6fbe1e091e46c155c3b41e99a36822c93015b3361d080544c08"
+    },
+    "ph3_064_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_064_c_B2",
+      "source": "ph3_064_c_B2",
+      "final_hash": "b70853e2444d1522246ccb34934fd1de4fa2491cd63f101b58758528749ca8d8"
+    },
+    "ph3_r065_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r065_o_B2",
+      "source": "ph3_r065_o_B2",
+      "final_hash": "59417d9556b0950574f6e32b2e3fc4291ac129a815f411ad473c4145b4418de0"
+    },
+    "ph3_r065_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r065_a_B2",
+      "source": "ph3_r065_a_B2",
+      "final_hash": "8a82d70997140cf0834ad694fcabf9c1f87ea6ffd63efae03551bc9a5d986ddc"
+    },
+    "ph3_r065_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r065_b_B4",
+      "source": "ph3_r065_b_B4",
+      "final_hash": "530aa3ccbdfefff36f40db571059af498c9438345550a62c8852f0b460599c77"
+    },
+    "ph3_r065_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r065_c_B2",
+      "source": "ph3_r065_c_B2",
+      "final_hash": "269aa57b8c915de8d25a9f5aaf64929eb70aad34126a27d4c26f2bb33d236ee0"
+    },
+    "ph3_r066_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r066_o_B1",
+      "source": "ph3_r066_o_B1",
+      "final_hash": "8342c5ea363d07b0ca1a69b39c21f2516053036300c869c0c37a492453eb9958"
+    },
+    "ph3_r066_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r066_a_B1",
+      "source": "ph3_r066_a_B1",
+      "final_hash": "be234ddd63d25f03b0e030e32ca34b7eef101b2355b4654319db70cb5e43e975"
+    },
+    "ph3_r066_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r066_b_B4",
+      "source": "ph3_r066_b_B4",
+      "final_hash": "862f4f3b9e6fcc1afa147816c2953bc9009362fd56ce0628ef47c23edcc8948b"
+    },
+    "ph3_r066_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r066_c_B1",
+      "source": "ph3_r066_c_B1",
+      "final_hash": "aafb8f51f655585e8d3bb1be2bc1dbcb22ef5bc7041f05137c47f07e0bd6eb06"
+    },
+    "ph3_r067_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r067_o_B1",
+      "source": "ph3_r067_o_B1",
+      "final_hash": "929c1f9b23fd25c4e1343a03bbde21402f83a7f2f70e0f2191cb640e229fdceb"
+    },
+    "ph3_r067_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r067_a_B1",
+      "source": "ph3_r067_a_B1",
+      "final_hash": "db522dba3e54e8020aeea53b92a631b6251316dc66159b046979115632f7cc1d"
+    },
+    "ph3_r067_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r067_b_B2",
+      "source": "ph3_r067_b_B2",
+      "final_hash": "55ed69f059ce79fc1f74afce854507bf1f8ef17abe15585920155a69725e7aac"
+    },
+    "ph3_r067_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r067_c_B2",
+      "source": "ph3_r067_c_B2",
+      "final_hash": "5e22d58411ac1428c17778bbfcb93f4fcc21efe8a5039ab64daaa61d1a3b7086"
+    },
+    "ph3_068_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_068_o_B2",
+      "source": "ph3_068_o_B2",
+      "final_hash": "1a9fa6dad368f1bc57785a1db73463e76ca2ed78a3a5b6dc6cb521c094208619"
+    },
+    "ph3_068_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_068_a_B2",
+      "source": "ph3_068_a_B2",
+      "final_hash": "347d424169a6737448929ac23ccaf50e304f03e4c6759e9d2e4b0b125f4ad7cf"
+    },
+    "ph3_068_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_068_b_B3",
+      "source": "ph3_068_b_B3",
+      "final_hash": "7b140c88c8739e67a07d0fbfc57889a4b313b8a9f01f85c592aa7b2ac7bf8927"
+    },
+    "ph3_068_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_068_c_B1",
+      "source": "ph3_068_c_B1",
+      "final_hash": "e2ce1825430620bdeacb241b1b69fc63e75741cfa71c5989375ce02d002a05b5"
+    },
+    "ph3_069_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_069_o_B3",
+      "source": "ph3_069_o_B3",
+      "final_hash": "b8900c0bf089fab8ba0dbef179d5d330e33593a98c78546802df0c49c58d6039"
+    },
+    "ph3_069_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_069_a_B2",
+      "source": "ph3_069_a_B2",
+      "final_hash": "d48315d07005c653627768b8f89b99043c7dcc470adb96b42b3fc7379b702363"
+    },
+    "ph3_069_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_069_b_B2",
+      "source": "ph3_069_b_B2",
+      "final_hash": "aff507e637169499ffff339c1b7595371521b63db8e657b6a680dbfe4afa3264"
+    },
+    "ph3_069_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_069_c_B1",
+      "source": "ph3_069_c_B1",
+      "final_hash": "216fe7a280d2019cbce62c4c024d32310d9d9ba4ac60401ac783b7fc4db4c274"
+    },
+    "ph3_070_o": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_070_o_B7",
+      "source": "ph3_070_o_B7",
+      "final_hash": "b07c67be35cc33c2e64bcd6ca8430fd550458ff27b9895776737a25aef23404d"
+    },
+    "ph3_070_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_070_a_B2",
+      "source": "ph3_070_a_B2",
+      "final_hash": "b5a460debb09ca9eb12c0bb52b591cfc39c0341f2519a9ee7217f240ade902a2"
+    },
+    "ph3_070_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_070_b_B6",
+      "source": "ph3_070_b_B6",
+      "final_hash": "5561ad1f1b70e8287680e8361a16cc2585173278efd9f2fb96c83381fef2a5f1"
+    },
+    "ph3_070_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_070_c_B3",
+      "source": "ph3_070_c_B3",
+      "final_hash": "2a5d62b5850ed78e13d6ea90822ed486e3475f1875cb83f349760a67f30a744e"
+    },
+    "ph3_071_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_071_o_B4",
+      "source": "ph3_071_o_B4",
+      "final_hash": "35ac08712cb3bbe1098fa0e1bd1c3f088607a06158ee08dceb2c3097c7f39705"
+    },
+    "ph3_071_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_071_a_B1",
+      "source": "ph3_071_a_B1",
+      "final_hash": "10b7644ac3b8f8144f09573d8042c80be95d4413ca2b5a152f4caf79946143fb"
+    },
+    "ph3_071_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_071_b_B2",
+      "source": "ph3_071_b_B2",
+      "final_hash": "5d3693220083827cba8219abd975a7d7fec57bca6144ae3760c924a85104f1b4"
+    },
+    "ph3_071_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_071_c_B5",
+      "source": "ph3_071_c_B5",
+      "final_hash": "cf5a4bf235fb182266fafb73fa161eb4b089167fd0bab2b850bde7f3fc273ae2"
+    },
+    "ph3_072_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_072_o_B3",
+      "source": "ph3_072_o_B3",
+      "final_hash": "2b880efd0db4c56b7e996365c12bdfcddd7e8dd7a0f346d47dd039b866978e5d"
+    },
+    "ph3_072_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_072_a_B2",
+      "source": "ph3_072_a_B2",
+      "final_hash": "39ea93b30ac4ae64e8cc107b9685e8aaf1f77d7e6307ce84447495c3f8247d38"
+    },
+    "ph3_072_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_072_b_B1",
+      "source": "ph3_072_b_B1",
+      "final_hash": "58da88e8bd192392721e553c9f7f0ceaec8942a9e0cd9dab899725278f2b5f51"
+    },
+    "ph3_072_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_072_c_B4",
+      "source": "ph3_072_c_B4",
+      "final_hash": "4e2b810723dae7133731acb7237f9930e1f7d4e129e3b1024a4cd5002ff5b0b7"
+    },
+    "ph3_073_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_073_o_B3",
+      "source": "ph3_073_o_B3",
+      "final_hash": "016a44d46b213ca836144f5c32f6297d81d0096988b4dd0863598fd12edd43f9"
+    },
+    "ph3_073_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_073_a_B4",
+      "source": "ph3_073_a_B4",
+      "final_hash": "cc36852d4cf36962d0c9eeae5bfa1744bef263377a95991251ee1d99a839e5f7"
+    },
+    "ph3_073_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_073_b_B2",
+      "source": "ph3_073_b_B2",
+      "final_hash": "c20a82211f76dc7199712c5c0aacc80aae35ff9c3ea0c8fbdcc6e77319106bdd"
+    },
+    "ph3_073_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_073_c_B2",
+      "source": "ph3_073_c_B2",
+      "final_hash": "3c34a0edcd0f51361afb6f77004934bce0fdab4065ee3591bb6bd69efc661c32"
+    },
+    "ph3_074_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_074_o_B1",
+      "source": "ph3_074_o_B1",
+      "final_hash": "7cd5baa3667f6111bc51fd788c05cef849c072955cc3d13d2b5271a562beb4e2"
+    },
+    "ph3_074_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_074_a_B4",
+      "source": "ph3_074_a_B4",
+      "final_hash": "fabe43057fb4398b624cdc312e26f6afbb5e488fc30769dc7a7dcc6676a03229"
+    },
+    "ph3_074_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_074_b_B3",
+      "source": "ph3_074_b_B3",
+      "final_hash": "65ae3bda959f0c30c47fa123b9049453568eb259313b256eaa92be3f7209deeb"
+    },
+    "ph3_074_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_074_c_B4",
+      "source": "ph3_074_c_B4",
+      "final_hash": "ac1a904acd8b055e1cccfb9065b4b7a086d0eed5af686d8346a8e64a2ed936c6"
+    },
+    "ph3_075_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_075_o_B2",
+      "source": "ph3_075_o_B2",
+      "final_hash": "e50bad96dd21a9986191777631a305288992324c2c02ff509c04bef2d01f77de"
+    },
+    "ph3_075_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_075_a_B3",
+      "source": "ph3_075_a_B3",
+      "final_hash": "da577fc7b23521ffb9923d2e3da65f23f1f0a6113130cb5a2c569c026822b3ba"
+    },
+    "ph3_075_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_075_b_B2",
+      "source": "ph3_075_b_B2",
+      "final_hash": "694f8380a4bcceb2ed810f23795d251f8d033f0c47746466e3281109ef17b50c"
+    },
+    "ph3_075_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_075_c_B2",
+      "source": "ph3_075_c_B2",
+      "final_hash": "05c694691ed8b27e2b4b8f6a7e02adc88fcfba1652d486f7105ee833f984be70"
+    },
+    "ph3_076_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_076_o_B2",
+      "source": "ph3_076_o_B2",
+      "final_hash": "01524b397bbf84eb9a8d7ceb699a38db59965c3b2aefdb5c7bb6ad4849aa414e"
+    },
+    "ph3_076_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_076_a_B1",
+      "source": "ph3_076_a_B1",
+      "final_hash": "f98d13155d5f71a3ce09981cec3a5854aa0ce7411e9af226a4d08afa84e9b54c"
+    },
+    "ph3_076_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_076_b_B2",
+      "source": "ph3_076_b_B2",
+      "final_hash": "21a7f9442a18172804c8484cbd4b2c3eb67c4bf4d4d4902fbcdf225d79ccfb66"
+    },
+    "ph3_076_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_076_c_B2",
+      "source": "ph3_076_c_B2",
+      "final_hash": "0e01c28deed59f8ed6a6366825aa24f600db32046355c13574e499e248667a4a"
+    },
+    "ph3_077_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_077_o_B5",
+      "source": "ph3_077_o_B5",
+      "final_hash": "a5220d41be3280fc2b76f671b77bf6802a1b2aa2d416765f9ec26d5d1d1a0772"
+    },
+    "ph3_077_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_077_a_B2",
+      "source": "ph3_077_a_B2",
+      "final_hash": "2f9c83268bef2dea9b52872abc44bbc5b28ca9a8f1698a8f11b40dc6aeb149a1"
+    },
+    "ph3_077_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_077_b_B2",
+      "source": "ph3_077_b_B2",
+      "final_hash": "29db3b592390fe82237c4b58cca53044e4e5d4840b32c57fa6874cb768a7a6a0"
+    },
+    "ph3_077_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_077_c_B1",
+      "source": "ph3_077_c_B1",
+      "final_hash": "ecf1d8b29ab5cefd67b7cd6487fc208f215f4782a681f805e2569cca1e09a236"
+    },
+    "ph3_078_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_078_o_B3",
+      "source": "ph3_078_o_B3",
+      "final_hash": "a3ca2dbda1ef782ac7bb5d7a3a0bb50f51c68cedab5f07c8c5a3c047c86efb78"
+    },
+    "ph3_078_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_078_a_B1",
+      "source": "ph3_078_a_B1",
+      "final_hash": "735bc6e94d6d69c70af933074e707baf862f8d5bfc699360f7c5373ab819daea"
+    },
+    "ph3_078_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_078_b_B2",
+      "source": "ph3_078_b_B2",
+      "final_hash": "c8a5f0a18c616ad8cc4396053adcc0a79cafb935795e94c144e749b44372eac4"
+    },
+    "ph3_078_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_078_c_B1",
+      "source": "ph3_078_c_B1",
+      "final_hash": "0d944c618a3fe397b1da1c7501256d84c079723b8ad7c58ea84399a81f7bde8d"
+    },
+    "ph3_079_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_079_o_B2",
+      "source": "ph3_079_o_B2",
+      "final_hash": "697750bad3742edb3dcb0e715da56e01ba84293279e2c5cfee1ebe739690604b"
+    },
+    "ph3_079_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_079_a_B1",
+      "source": "ph3_079_a_B1",
+      "final_hash": "2bb748a9557e52a287538cb7adaa42a658fcd6ceb4207c4e5a1c0ef84bb204bd"
+    },
+    "ph3_079_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_079_b_B5",
+      "source": "ph3_079_b_B5",
+      "final_hash": "956cc40b7cb9d504bf25596b01fe599290988a7bd654dc786da9eb65b7fc7789"
+    },
+    "ph3_079_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_079_c_B6",
+      "source": "ph3_079_c_B6",
+      "final_hash": "cf2cd8876b97f65d572f703c85a4ff71ece78cbd7644d305f838c145df1169e7"
+    },
+    "ph3_080_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_080_o_B1",
+      "source": "ph3_080_o_B1",
+      "final_hash": "ad7fa8b276fdcbec0785b510697e59606f69c3d4e49f4071cdd90c876901106e"
+    },
+    "ph3_080_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_080_a_B2",
+      "source": "ph3_080_a_B2",
+      "final_hash": "eb649cae8baada2e65095c3b63ba1f0348dd8df884016da4bad410f430e563d6"
+    },
+    "ph3_080_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_080_b_B1",
+      "source": "ph3_080_b_B1",
+      "final_hash": "a0a97bb3bff3f593a5ec663b7be9cfc6ea029bf9bdcd1ad35da9cb4e84819957"
+    },
+    "ph3_080_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_080_c_B2",
+      "source": "ph3_080_c_B2",
+      "final_hash": "128135beb3a968ab1e87afaec9402377077255771b79e447df5621e89a0e6050"
+    },
+    "ph3_081_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_081_o_B2",
+      "source": "ph3_081_o_B2",
+      "final_hash": "581a96ec89a516e9e06c509621aef2ec727a79fb14120d7024fe86b41444a3eb"
+    },
+    "ph3_081_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_081_a_B2",
+      "source": "ph3_081_a_B2",
+      "final_hash": "92c65002a85787f910c9337be2096c63016c307fcafdd60e52a3be94011d8cc4"
+    },
+    "ph3_081_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_081_b_B2",
+      "source": "ph3_081_b_B2",
+      "final_hash": "665738cd98dd02b61f4b5431d9fa0ac9d15f43e8a5ed97779475c3ef6b4d82d8"
+    },
+    "ph3_081_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_081_c_B2",
+      "source": "ph3_081_c_B2",
+      "final_hash": "d8ba5e18938b14ad616f7d97f2646c22cb737d8755112b5bdf6f4feb6deada83"
+    },
+    "ph3_r082_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r082_o_B1",
+      "source": "ph3_r082_o_B1",
+      "final_hash": "ba99a4436a3833f28292c2da171858abcf2ef44fe929479a057a93676544721e"
+    },
+    "ph3_r082_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_r082_a_B7",
+      "source": "ph3_r082_a_B7",
+      "final_hash": "61eae86b2b697ee1cac2d0d52bcd3296e881441c76affc30cc14aff1fc121da4"
+    },
+    "ph3_r082_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r082_b_B2",
+      "source": "ph3_r082_b_B2",
+      "final_hash": "593df1e3dc08c496e07681a4bf748452407e3d57117e15bacc579bccd04803eb"
+    },
+    "ph3_r082_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r082_c_B1",
+      "source": "ph3_r082_c_B1",
+      "final_hash": "4dac1064df65e01719a0e6058ba5b543341f491388e6cc437226f9b1a308bcf6"
+    },
+    "ph3_083_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_083_o_B1",
+      "source": "ph3_083_o_B1",
+      "final_hash": "4a356e24ee3a034ac9508cd38177f75998f815bb9f4587f8361d32d5825ab86a"
+    },
+    "ph3_083_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_083_a_B1",
+      "source": "ph3_083_a_B1",
+      "final_hash": "67b69c4935a1845ee8c0d6e504c2303c40b09c9a6299844207ab4feb662a5ff3"
+    },
+    "ph3_083_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_083_b_B1",
+      "source": "ph3_083_b_B1",
+      "final_hash": "6c8063bb65f02a0d82622e936eeff75ca89eddab60ed194a328fd3841fa75cf5"
+    },
+    "ph3_083_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_083_c_B2",
+      "source": "ph3_083_c_B2",
+      "final_hash": "51d35d9d4c8d45ed3ebbf53c598364ac19c64942d7de75fb2ea2ade2d30f56cc"
+    },
+    "ph3_084_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_084_o_B2",
+      "source": "ph3_084_o_B2",
+      "final_hash": "574511b2d250532c407d4fc6ecb8c369ffc18a1cee5b124e4bb7eac594bb339f"
+    },
+    "ph3_084_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_084_a_B1",
+      "source": "ph3_084_a_B1",
+      "final_hash": "7fec5c81583ef4ca524df121b47ee43e2b0e17b2ae3f1362ce09cc8867599a0c"
+    },
+    "ph3_084_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_084_b_B2",
+      "source": "ph3_084_b_B2",
+      "final_hash": "2712b8dcd12f24b513ceb41f3b67268646105ce9d081e42bb4590f218cd1c7a4"
+    },
+    "ph3_084_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_084_c_B1",
+      "source": "ph3_084_c_B1",
+      "final_hash": "62f70bede52677a097b1ae48b2397d7116dc761188b389c2270be55255fb1656"
+    },
+    "ph3_r085_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r085_o_B2",
+      "source": "ph3_r085_o_B2",
+      "final_hash": "e2889cde1a4d7febc781f9534243d9c777dabcb67de455de7eb208b285cf4244"
+    },
+    "ph3_r085_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r085_a_B3",
+      "source": "ph3_r085_a_B3",
+      "final_hash": "5aa5f66ba9b241afef45503d4aa4b3ba8b853d7cf66bba27b3f839547b4f3d96"
+    },
+    "ph3_r085_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r085_b_B2",
+      "source": "ph3_r085_b_B2",
+      "final_hash": "4ae8f6a266ff0b25692a99288f6a1f3fe893827d60da879f4b4b6463cc8bcddc"
+    },
+    "ph3_r085_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r085_c_B2",
+      "source": "ph3_r085_c_B2",
+      "final_hash": "1e28a7536ad154dbaca6ab786c01a42c4dea93969c57fc55db4f7ae71de86e5a"
+    },
+    "ph3_086_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_086_o_B1",
+      "source": "ph3_086_o_B1",
+      "final_hash": "73c7a62cc8b7d1fb7e98984dbb70bac024a6ab8cc6f90f502a039b5aa3f4b588"
+    },
+    "ph3_086_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_086_a_B2",
+      "source": "ph3_086_a_B2",
+      "final_hash": "49ca8820e399324b9bc8b89ada18ca088a22e5906992742cc8feb986b78a7c6f"
+    },
+    "ph3_086_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_086_b_B4",
+      "source": "ph3_086_b_B4",
+      "final_hash": "a573795c5d864bfbb4c972fa9519fe71667f150a9e34f0effe7296f135ad04c5"
+    },
+    "ph3_086_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_086_c_B4",
+      "source": "ph3_086_c_B4",
+      "final_hash": "1c5fc7e70acd3682ddb5d38c05ff6f0bed4956873a31856d7de243d47cacee9b"
+    },
+    "ph3_087_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_087_o_B5",
+      "source": "ph3_087_o_B5",
+      "final_hash": "344e3145133ea0ad4801fbdc52a39f6167bc297c898034855e703f9fb6a27fcb"
+    },
+    "ph3_087_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_087_a_B1",
+      "source": "ph3_087_a_B1",
+      "final_hash": "760ce536033d98f8237081e5b1927e4f546c1ca73f0c04f384a2f028f6051ed7"
+    },
+    "ph3_087_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_087_b_B1",
+      "source": "ph3_087_b_B1",
+      "final_hash": "0900c35e4527d8c0c9413b7244b47ff71711d3995973c15b58233fac2a442d5e"
+    },
+    "ph3_087_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_087_c_B5",
+      "source": "ph3_087_c_B5",
+      "final_hash": "b1669d3147366d7a61e83781af3f7e6d038a955c3c2164bc9a94f366305f59cb"
+    },
+    "ph3_088_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_088_o_B3",
+      "source": "ph3_088_o_B3",
+      "final_hash": "24bce1183ab182138f9c46f8133bfb02268d0f5d44feb89566d079a0f0c1d1a0"
+    },
+    "ph3_088_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_088_a_B1",
+      "source": "ph3_088_a_B1",
+      "final_hash": "1290f5d8e09e41d1706fe3466ea6e95d910c7d61a2a429fd35169276218fca90"
+    },
+    "ph3_088_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_088_b_B6",
+      "source": "ph3_088_b_B6",
+      "final_hash": "90215b8a6cf96b9161afc047b7e892457a746b213bd65e905a6fecc5fc52a8b5"
+    },
+    "ph3_088_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_088_c_B1",
+      "source": "ph3_088_c_B1",
+      "final_hash": "ca5653302b1d4072c0e5d49690fa9f023d313e145ce77ae89917019666e4cd30"
+    },
+    "ph3_089_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_089_o_B1",
+      "source": "ph3_089_o_B1",
+      "final_hash": "e06ac5018b72e90e33a98114da21a411c0245d2bc25add19478024db6f6cf124"
+    },
+    "ph3_089_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_089_a_B2",
+      "source": "ph3_089_a_B2",
+      "final_hash": "29e2f756316ff992b9ca4d8be3ed8b53c384530c2d6549f7122bbd0d733a9f04"
+    },
+    "ph3_089_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_089_b_B1",
+      "source": "ph3_089_b_B1",
+      "final_hash": "a161324b5ae7ae7bdc69d3b2d157cbf19fe8e87bccc1b975a6858bb8ef10f1df"
+    },
+    "ph3_089_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_089_c_B7",
+      "source": "ph3_089_c_B7",
+      "final_hash": "bb52fa5317f7e3fa201a3ec6a38fba3e86a217163eb2a25ef8aa130a9689ab1c"
+    },
+    "ph3_090_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_090_o_B8",
+      "source": "ph3_090_o_B8",
+      "final_hash": "15776e5a67322840cd50f0ab69f3c474476efdd8639c9ccdc73a2588ae728e9e"
+    },
+    "ph3_090_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_090_a_B1",
+      "source": "ph3_090_a_B1",
+      "final_hash": "864a4cfef09771ba03b25f545b94e096a9e4be7e8b081b3b5b08323474b4f22f"
+    },
+    "ph3_090_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_090_b_B8",
+      "source": "ph3_090_b_B8",
+      "final_hash": "02fb1eed8abbf0ae97081ab2bedc21d52ca2c4584abc1a49e3275f45233332b6"
+    },
+    "ph3_090_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_090_c_B1",
+      "source": "ph3_090_c_B1",
+      "final_hash": "54a123b4ad627b7ec62870634e8586fdfd457c450274a54a9f822ac2e420f753"
+    },
+    "ph3_091_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_091_o_B1",
+      "source": "ph3_091_o_B1",
+      "final_hash": "446cc6f70be65ccfcea705e2e75fee445e12cc13d15e23465f5f8c14027451cc"
+    },
+    "ph3_091_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_091_a_B2",
+      "source": "ph3_091_a_B2",
+      "final_hash": "53070b380d8eaf857f9146ca7441aab0e61ca73053ef7eef08f8c4fd4b250162"
+    },
+    "ph3_091_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_091_b_B1",
+      "source": "ph3_091_b_B1",
+      "final_hash": "7e508c475de4467c458970c8780bad6f3cc164edd36d5a3fdd8e1027ff29c27b"
+    },
+    "ph3_091_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_091_c_B2",
+      "source": "ph3_091_c_B2",
+      "final_hash": "5a0618719d576d27ed7a41dd2bbb68932da9cedfe89a51bcc6bd31c32d48dada"
+    },
+    "ph3_092_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_092_o_B1",
+      "source": "ph3_092_o_B1",
+      "final_hash": "0170fa2eac298fb02486660ee166acec8dd54d33588e79b1211216b83f630ca9"
+    },
+    "ph3_092_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_092_a_B3",
+      "source": "ph3_092_a_B3",
+      "final_hash": "bd62f0788217cc934f7d2833e887e4c7db3075ef60de5d951ed0a7b72d7ddf20"
+    },
+    "ph3_092_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_092_b_B1",
+      "source": "ph3_092_b_B1",
+      "final_hash": "d12c335a869f60e0fffe9665a19b2f4c43485b211e6897c7e6ef2fdb21c60d62"
+    },
+    "ph3_092_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_092_c_B2",
+      "source": "ph3_092_c_B2",
+      "final_hash": "861191aec05384a64cb61d769b659b373895a5c0db6018dfa9f8563a48be81ae"
+    },
+    "ph3_093_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_093_o_B5",
+      "source": "ph3_093_o_B5",
+      "final_hash": "88744ae218742818bcd86605095c14c8d048addb48eb6a0f5f36d1d1c7dbf611"
+    },
+    "ph3_093_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_093_a_B1",
+      "source": "ph3_093_a_B1",
+      "final_hash": "d5fd43ff5e1581db4a4f903fc95d7af154de22a6948376dfc21f0b0f31bc62b2"
+    },
+    "ph3_093_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_093_b_B2",
+      "source": "ph3_093_b_B2",
+      "final_hash": "f455ca5a8344f5ae96bda084a32748cb052950451f2af30b511fe929db3a5bb0"
+    },
+    "ph3_093_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_093_c_B7",
+      "source": "ph3_093_c_B7",
+      "final_hash": "a174861a28870555f649b1c9f92644f0b39fbade2a97fee3b3ab01891dced81b"
+    },
+    "ph3_094_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_094_o_B4",
+      "source": "ph3_094_o_B4",
+      "final_hash": "c0944b21979e85d55da3dfdc070d90b6a0cfb4f8066d3fdbc2da735acfcad1ff"
+    },
+    "ph3_094_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_094_a_B2",
+      "source": "ph3_094_a_B2",
+      "final_hash": "e06395b034c429acce09b5993fb19829343597d8595e9f4904c6ef3a58251c88"
+    },
+    "ph3_094_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_094_b_B2",
+      "source": "ph3_094_b_B2",
+      "final_hash": "779d5105cae9b3fedde2bff493b6c22292a310c6d3d7cfcef084801205f11792"
+    },
+    "ph3_094_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_094_c_B1",
+      "source": "ph3_094_c_B1",
+      "final_hash": "07ae356cc2a524954259a9141a3a8f0213ce8b8b3def22486b4ee1b150ec612b"
+    },
+    "ph3_095_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_095_o_B3",
+      "source": "ph3_095_o_B3",
+      "final_hash": "220c5218eb392a2a9c4cfa357109665443bc7c6f0b2a7e876867b174e3be7319"
+    },
+    "ph3_095_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_095_a_B1",
+      "source": "ph3_095_a_B1",
+      "final_hash": "937701c3d7acd231a0236e93ba9cda09eeffbec632c6c30ecf962a2f75cfcff4"
+    },
+    "ph3_095_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_095_b_B3",
+      "source": "ph3_095_b_B3",
+      "final_hash": "77ff2437022100626989a0429d29d2b16f5c6ba15f898ef75c514efd468749cb"
+    },
+    "ph3_095_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_095_c_B1",
+      "source": "ph3_095_c_B1",
+      "final_hash": "4de68ea561fa5d0f58407ecb0657a0f677aa6d9d59ad9ee2dd7860e0c220fa4c"
+    },
+    "ph3_096_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_096_o_B1",
+      "source": "ph3_096_o_B1",
+      "final_hash": "6e888e2f979b4ac7a686c5081c9d9371bb9aa09c0f5f88afb902487cfd494763"
+    },
+    "ph3_096_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_096_a_B2",
+      "source": "ph3_096_a_B2",
+      "final_hash": "3325a742d19f1cf9020049295c52cb8019a5c37abce162b95f574448be3d48e6"
+    },
+    "ph3_096_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_096_b_B2",
+      "source": "ph3_096_b_B2",
+      "final_hash": "ad4dc1c0b5313c892419abdbbd1cafff6cda6f6ce693af3b4bb83e21342c64d8"
+    },
+    "ph3_096_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_096_c_B4",
+      "source": "ph3_096_c_B4",
+      "final_hash": "689ce9f65937890744ecd344741511aca75e2ac4a64342c54c35418c85bc967a"
+    },
+    "ph3_097_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_097_o_B5",
+      "source": "ph3_097_o_B5",
+      "final_hash": "ed486b2c9a89f0a0229531fb67fa928850cbeaa3278ae6d4a6246b9a1394696c"
+    },
+    "ph3_097_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_097_a_B1",
+      "source": "ph3_097_a_B1",
+      "final_hash": "9e4ada74b743412b9f2a728e52da758c266c369507aadd181206a43bbcade03b"
+    },
+    "ph3_097_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_097_b_B1",
+      "source": "ph3_097_b_B1",
+      "final_hash": "6ff464957beb261020c3e543c70789d3f8fdd6d411774e5fb16acadd2d43fa09"
+    },
+    "ph3_097_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_097_c_B1",
+      "source": "ph3_097_c_B1",
+      "final_hash": "e6909366d0ddeeebf8361f5f5612e124ef5375f6b912063e6b72479a1e2f9cbb"
+    },
+    "ph3_098_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_098_o_B2",
+      "source": "ph3_098_o_B2",
+      "final_hash": "b302dcec78c0148e1a49a1ee6f38f4c838ad3b2c69193a3b25329b710c0616ef"
+    },
+    "ph3_098_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_098_a_B2",
+      "source": "ph3_098_a_B2",
+      "final_hash": "866a247073c8a5144e8b4a66e828cac0ffd402680985b868718ab6c0ef34d4ae"
+    },
+    "ph3_098_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_098_b_B2",
+      "source": "ph3_098_b_B2",
+      "final_hash": "8fb0eaad38de99ab7ab7a4ca434a690cdaca1e674d67cb8d2172eed46bfc8cde"
+    },
+    "ph3_098_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_098_c_B2",
+      "source": "ph3_098_c_B2",
+      "final_hash": "7c42c86a1d93ae5a35faa9fe6d02db862b7001e0c722d7b64d2c6c0c7977d1fb"
+    },
+    "ph3_099_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_099_o_B2",
+      "source": "ph3_099_o_B2",
+      "final_hash": "36c0d2544124124b3e8aa285be4ca3b8275817179c1f2ef5365dd65f2a45bd39"
+    },
+    "ph3_099_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_099_a_B1",
+      "source": "ph3_099_a_B1",
+      "final_hash": "4e0d4a752bd46160b7e05f1673794adb0e01c46c3597b973187a90a49d04a4bc"
+    },
+    "ph3_099_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_099_b_B2",
+      "source": "ph3_099_b_B2",
+      "final_hash": "acb0274f8d4f959b1cdbc06d58c9d73c2727ffa84e2b5b70e5b2c97557297e63"
+    },
+    "ph3_099_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_099_c_B3",
+      "source": "ph3_099_c_B3",
+      "final_hash": "30fbe8b75ce37fc141ff729fd16d976b61091db8c54914d407c2357fe5896e98"
+    },
+    "ph3_100_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_100_o_B2",
+      "source": "ph3_100_o_B2",
+      "final_hash": "eac1179ebad52fc5cccccb013f7f706ae07d07f164736a8bcb88bdce5b0acf38"
+    },
+    "ph3_100_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_100_a_B1",
+      "source": "ph3_100_a_B1",
+      "final_hash": "0e76ca4b4560d345843dd325463f7a9f9f3800c7f06502045408cae04bd59eff"
+    },
+    "ph3_100_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_100_b_B1",
+      "source": "ph3_100_b_B1",
+      "final_hash": "8095ffd824228cdde703564110aec2d7c250fd6000b8786e0de1b6d726201bd8"
+    },
+    "ph3_100_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_100_c_B1",
+      "source": "ph3_100_c_B1",
+      "final_hash": "70a10bcd7d7a3b6339851f81db205c616eb963dbf7f3e22d541a9a931d1eba2a"
+    },
+    "ph3_101_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_101_o_B4",
+      "source": "ph3_101_o_B4",
+      "final_hash": "3bf4b3e9c7a9ceb4f7a8df7bcef4bd096e6a372f59c93ebbcbc4e26094a94e7c"
+    },
+    "ph3_101_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_101_a_B4",
+      "source": "ph3_101_a_B4",
+      "final_hash": "2a3b6b65257338e7d42d831cfb6a39062d0c422a6d263fa19a369630338b8465"
+    },
+    "ph3_101_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_101_b_B2",
+      "source": "ph3_101_b_B2",
+      "final_hash": "129ee9dabb4c27c6274c2b04502b24f757499f1662339a8f89fa30f9311a262c"
+    },
+    "ph3_101_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_101_c_B2",
+      "source": "ph3_101_c_B2",
+      "final_hash": "a0e97e0cca4475abdeb645c15828993206e677a5d136ac76c5a75534841f13a2"
+    },
+    "ph3_102_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_102_o_B1",
+      "source": "ph3_102_o_B1",
+      "final_hash": "e8d64a28f93eb472c524fc23e7e4c932bc05714a2bc9564c4f63bc67e3b684d4"
+    },
+    "ph3_102_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_102_a_B1",
+      "source": "ph3_102_a_B1",
+      "final_hash": "549501ab986867cf06433076b003a5336fb280f7053ee01f609fe417d3b981a1"
+    },
+    "ph3_102_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_102_b_B4",
+      "source": "ph3_102_b_B4",
+      "final_hash": "ee4a3996b4504ed8107edbd5cf4cd5f9cdb578a916a7944ba5fc6526c28f7fa4"
+    },
+    "ph3_102_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_102_c_B1",
+      "source": "ph3_102_c_B1",
+      "final_hash": "c9cf25fed3a52c6f5252bbb3a267fd7b18d3743fdcaf4243ecb9d7367605bcba"
+    },
+    "ph3_103_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_103_o_B2",
+      "source": "ph3_103_o_B2",
+      "final_hash": "6e889c7c41b3d3c7e81785a915e19e147cbadc1e03d345ac401bc418de50afa6"
+    },
+    "ph3_103_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_103_a_B2",
+      "source": "ph3_103_a_B2",
+      "final_hash": "2426de5fa57a41a4d9bf570e26f0320bf9c4f1f66d5b15c2414bbf64fa856cf2"
+    },
+    "ph3_103_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_103_b_B1",
+      "source": "ph3_103_b_B1",
+      "final_hash": "e6473216b9b7f88779d41d37e2a42fafa06bdd74b8577b48efa2fcd770e09be8"
+    },
+    "ph3_103_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_103_c_B1",
+      "source": "ph3_103_c_B1",
+      "final_hash": "a1fe3f4ab2ce83d530befab907c2fdef30ca6eddfc3f553571dc0b279e95edb9"
+    },
+    "ph3_r104_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r104_o_B2",
+      "source": "ph3_r104_o_B2",
+      "final_hash": "df9f5c151e9cafeaa230ba6f46d1e7d10f3b9dd7f5918447cd64c27252faf4db"
+    },
+    "ph3_r104_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_r104_a_B7",
+      "source": "ph3_r104_a_B7",
+      "final_hash": "1e06b8713d5cb20f974ca3f579ab56e4d7d6f1a3a4cd941c617ba6233aa38171"
+    },
+    "ph3_r104_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r104_b_B1",
+      "source": "ph3_r104_b_B1",
+      "final_hash": "5ad7bd94594f611260c1f1474f55062982dd0a229ccadb46937af9b6d088de90"
+    },
+    "ph3_r104_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r104_c_B2",
+      "source": "ph3_r104_c_B2",
+      "final_hash": "61c7857a7dfe94dd732accef6826ed36d71aa58b9291bf21799abd405dfa2c3b"
+    },
+    "ph3_105_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_105_o_B2",
+      "source": "ph3_105_o_B2",
+      "final_hash": "6c430a522b91361df090c09c5c6670a09b35701f73ff5aaaad17dbac4d100b6f"
+    },
+    "ph3_105_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_105_a_B2",
+      "source": "ph3_105_a_B2",
+      "final_hash": "46d72e8dd066915f7e6928e3b139da7c961558e4185820fe9dae936f4d1420e3"
+    },
+    "ph3_105_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_105_b_B2",
+      "source": "ph3_105_b_B2",
+      "final_hash": "d60831f02175611c9847bfeb5a91b8b3f6e59e496da232cf3f8bc3910d8749a2"
+    },
+    "ph3_105_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_105_c_B1",
+      "source": "ph3_105_c_B1",
+      "final_hash": "93fa407df71adb927d9962a6815be50de3fdcb49ea912acfb259fa63df10ecc2"
+    },
+    "ph3_r106_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r106_o_B1",
+      "source": "ph3_r106_o_B1",
+      "final_hash": "ffd78c53af371f8a2f9b7b1ea7fee20834967686fbb9594cc5ef8e921281e2fa"
+    },
+    "ph3_r106_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r106_a_B1",
+      "source": "ph3_r106_a_B1",
+      "final_hash": "dc715739d342cc931914a764a8e6451d9e8a4e1c4f83bdb3f3e11c1db6c50f65"
+    },
+    "ph3_r106_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r106_b_B1",
+      "source": "ph3_r106_b_B1",
+      "final_hash": "a472ad4555d14e29536a72b5e3003ece54fd5f617ffaab017d8875d955a44746"
+    },
+    "ph3_r106_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r106_c_B2",
+      "source": "ph3_r106_c_B2",
+      "final_hash": "bc9428836a543dfd66eebf5883ac1c2ac6e02b6f89b786e19eb1690c377a31ce"
+    },
+    "ph3_107_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_107_o_B1",
+      "source": "ph3_107_o_B1",
+      "final_hash": "e6aade2fd1332e4dee4daacc003871eab8f9fe962dedf045fabfe56e95fed80d"
+    },
+    "ph3_107_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_107_a_B2",
+      "source": "ph3_107_a_B2",
+      "final_hash": "4598663df6cc25dd32c71f26688b7703b03f1f89e266b0e0d8b3a63cd4f3187a"
+    },
+    "ph3_107_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_107_b_B2",
+      "source": "ph3_107_b_B2",
+      "final_hash": "c5ad53dba66e976eb54f37837b9f68a9c311900883ab62c1d86fa1677c2a120b"
+    },
+    "ph3_107_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_107_c_B2",
+      "source": "ph3_107_c_B2",
+      "final_hash": "3b47eacd3b33b37535206d12cab23c780f4db42a424fa52811c4929fc07581fe"
+    },
+    "ph3_108_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_108_o_B1",
+      "source": "ph3_108_o_B1",
+      "final_hash": "60baaff3a0bde9bb09d876c6154a3bc3207138f6fca44e348518ed5689c4cc9b"
+    },
+    "ph3_108_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_108_a_B1",
+      "source": "ph3_108_a_B1",
+      "final_hash": "2535c564e7e38de91a35da1f3a9b2250f003e09ad2d88872e3043c21a2d2f1b8"
+    },
+    "ph3_108_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_108_b_B7",
+      "source": "ph3_108_b_B7",
+      "final_hash": "50aaec4b64bb28ee6b486a5138129902613c7d0c3e204e58a7b5d738a1479642"
+    },
+    "ph3_108_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_108_c_B2",
+      "source": "ph3_108_c_B2",
+      "final_hash": "bf5ae9b0cb686b693b971c052fedfc948d9eebf5e8f8900cfb908987f99de84f"
+    },
+    "ph3_109_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_109_o_B2",
+      "source": "ph3_109_o_B2",
+      "final_hash": "9f842636e53d5e47469ce82a3a9da6f1974323bbbbc5625e34efd069e4ea015c"
+    },
+    "ph3_109_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_109_a_B1",
+      "source": "ph3_109_a_B1",
+      "final_hash": "52ea2dc7811e5c6abdf2ee83be3eb0ef393b7cfdbd18f822460facb5d1322d87"
+    },
+    "ph3_109_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_109_b_B1",
+      "source": "ph3_109_b_B1",
+      "final_hash": "7f86bcb21a95a60c07aa3401a91a806ab1fb5c3af177220928297e3f12deb119"
+    },
+    "ph3_109_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_109_c_B1",
+      "source": "ph3_109_c_B1",
+      "final_hash": "63af7a7dc8bf4bae27603f2917d8a9f0dcbe78b2169c2442b16cbeb3d2099869"
+    },
+    "ph3_110_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_110_o_B2",
+      "source": "ph3_110_o_B2",
+      "final_hash": "2152dabb303b549f2774a42a72103b7b7b5a3c35ba92878060b0f2d083985f2f"
+    },
+    "ph3_110_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_110_a_B2",
+      "source": "ph3_110_a_B2",
+      "final_hash": "811df604637678e96400cf4596c5b8206f3e037a7a3985bb0752e1bfa1b56377"
+    },
+    "ph3_110_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_110_b_B1",
+      "source": "ph3_110_b_B1",
+      "final_hash": "983d8f91c981bbbed361a8bcd077f72ec419f947ecfffc6725a79c5cf1b90885"
+    },
+    "ph3_110_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_110_c_B1",
+      "source": "ph3_110_c_B1",
+      "final_hash": "532c6a43411cf2851c159b9e86050cd84b20d66d8b4933e624a08a7692492d0b"
+    },
+    "ph3_111_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_111_o_B3",
+      "source": "ph3_111_o_B3",
+      "final_hash": "ebeb848ad484bbfc04a31dd308b33c7efc842b0fc17398469e55d6a5344e6860"
+    },
+    "ph3_111_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_111_a_B6",
+      "source": "ph3_111_a_B6",
+      "final_hash": "4ff0664d615ee485c959f74cfcee8bb5632e72352f1692343d0f438bfaa62edb"
+    },
+    "ph3_111_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_111_b_B7",
+      "source": "ph3_111_b_B7",
+      "final_hash": "8983cac864ae802c30d4902c02876bdfcea93ab724ea59d89c9743c250178359"
+    },
+    "ph3_111_c": {
+      "state": "author_modified",
+      "initial_state": "pending",
+      "initial": "ph3_111_c_B7",
+      "source": "ph3_111_c_B7",
+      "final_hash": "080216de7c89e06bd45bd2dd0888972b8c27ddbac15135a7c96671c8d22d42d0"
+    },
+    "ph3_112_o": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_112_o_B3",
+      "source": "ph3_112_o_B3",
+      "final_hash": "b4bdff1b7ca117f13a4d81a7708a1b9b418594f8049d42d9037106bbab1664b3"
+    },
+    "ph3_112_a": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_112_a_B1",
+      "source": "ph3_112_a_B1",
+      "final_hash": "fb83fcc253c9e2874ece971fd6b815c20460dcfd14618d80b0e79cde361ef69f"
+    },
+    "ph3_112_b": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_112_b_B1",
+      "source": "ph3_112_b_B1",
+      "final_hash": "2ccb15dd768cabd2b042a4cfcc3b967578c1b1e88565da545af5b919ec2ffe4a"
+    },
+    "ph3_112_c": {
+      "state": "author_reviewed",
+      "initial_state": "auto_selected",
+      "initial": "ph3_112_c_B2",
+      "source": "ph3_112_c_B2",
+      "final_hash": "61cf8d8da7e1fc71462bc2373ab0c7b7cbdbdf32f648eb6861bac53819e31833"
+    },
+    "ph3_113_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_113_o_B2",
+      "source": "ph3_113_o_B2",
+      "final_hash": "b9105f1527ff32d46a9eef796a78020e8ef38c642e8cce207b4b7c543c6ffba9"
+    },
+    "ph3_113_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_113_a_B1",
+      "source": "ph3_113_a_B1",
+      "final_hash": "492af5f6d851b398388a3218a12bc57be47f716d4049c3efa6d40075c04f7a0f"
+    },
+    "ph3_113_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_113_b_B2",
+      "source": "ph3_113_b_B2",
+      "final_hash": "e8bb3c9c4b1646b2bf45d3cd68feb6bc8305140f596d86eca20a8be47452de4b"
+    },
+    "ph3_113_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_113_c_B3",
+      "source": "ph3_113_c_B3",
+      "final_hash": "e09580271fb5b1200c122efeb99778c23dff463dff3e4cd7078d5fa4b05ed6b5"
+    },
+    "ph3_114_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_114_o_B2",
+      "source": "ph3_114_o_B2",
+      "final_hash": "47197f3facddec0de6640bc4fb4a810096d0bd1906fddc33330a886aa8511676"
+    },
+    "ph3_114_a": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_114_a_B5",
+      "source": "ph3_114_a_B5",
+      "final_hash": "13f072b0b03a8ec8c40e2ae98f6510746c6580cd16514b9a7e3b5afcb0ebe3d8"
+    },
+    "ph3_114_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_114_b_B6",
+      "source": "ph3_114_b_B6",
+      "final_hash": "e4e4a14be07ebbf98dba2456b60013230ca89ab4e3b6c7d71707f2dbda6d16a2"
+    },
+    "ph3_114_c": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_114_c_B8",
+      "source": "ph3_114_c_B8",
+      "final_hash": "a13db9e6d7f1074cd2c5ea9f5d4793317630e208ffa5bacfc2f0ff284158d954"
+    },
+    "ph3_r115_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r115_o_B1",
+      "source": "ph3_r115_o_B1",
+      "final_hash": "e9ac3fa29b6550a25229fb0b5feb75fdbeb1bdec8e8004cf61227b97d9326c83"
+    },
+    "ph3_r115_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r115_a_B1",
+      "source": "ph3_r115_a_B1",
+      "final_hash": "35d4af3dcebff269057d60e28625a110b8510e01a34ff3f9514de7ba56d24668"
+    },
+    "ph3_r115_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r115_b_B1",
+      "source": "ph3_r115_b_B1",
+      "final_hash": "c81ae231686b2cb2b53b7d6e9e2bb741315871964421836094878be59b571376"
+    },
+    "ph3_r115_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r115_c_B4",
+      "source": "ph3_r115_c_B4",
+      "final_hash": "591ead881b6b9163a8b1b9ae82fc9d293a76374e389e9497760b631acf4901f2"
+    },
+    "ph3_116_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_116_o_B1",
+      "source": "ph3_116_o_B1",
+      "final_hash": "544a19782a049c3e961dae14eeccfd3a7dd4c3b45002082057b50efa619d6207"
+    },
+    "ph3_116_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_116_a_B2",
+      "source": "ph3_116_a_B2",
+      "final_hash": "69e6a9f400fc738bab457e451ee6a7aae5fe7b43e7e0723bbdd520021d2e0685"
+    },
+    "ph3_116_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_116_b_B2",
+      "source": "ph3_116_b_B2",
+      "final_hash": "88803697676fcb6527cb38691bd55c94ae28d125c5c7dcab951ba2b869cde2df"
+    },
+    "ph3_116_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_116_c_B2",
+      "source": "ph3_116_c_B2",
+      "final_hash": "305867b23e5d68e4d3344699bcc96c09c934d03179ec37ba8b6d92c57985435b"
+    },
+    "ph3_117_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_117_o_B3",
+      "source": "ph3_117_o_B3",
+      "final_hash": "de9982963c2a37f5a578464060bfc38bc2937736a7153073ce961b7b16ff73c9"
+    },
+    "ph3_117_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_117_a_B3",
+      "source": "ph3_117_a_B3",
+      "final_hash": "92fe90d3358fd4093f01130f7cf4b698da4898b149fdbdd4f8b4945915006f45"
+    },
+    "ph3_117_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_117_b_B1",
+      "source": "ph3_117_b_B1",
+      "final_hash": "f4a5279b5cce298d59e5a033835c6e567a54b87dee301a1042009c660442b783"
+    },
+    "ph3_117_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_117_c_B2",
+      "source": "ph3_117_c_B2",
+      "final_hash": "742232a99e2e4eee3892eeffdaa1d6e8a2ac4f548c39e6c98e616c6210223511"
+    },
+    "ph3_118_o": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_118_o_B3",
+      "source": "ph3_118_o_B3",
+      "final_hash": "8685500b2dcca7d3fb4f7a4d1d2142d2cc186935701688a8734c5843843480fc"
+    },
+    "ph3_118_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_118_a_B1",
+      "source": "ph3_118_a_B1",
+      "final_hash": "8271ac6549b3c5f63af6d08584490c26d8ec096f5021875800787efc27fb1b1a"
+    },
+    "ph3_118_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_118_b_B1",
+      "source": "ph3_118_b_B1",
+      "final_hash": "3a4a1438f75640ea38265b501869ed07e7871c9bdb60118080817d03448e77de"
+    },
+    "ph3_118_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_118_c_B1",
+      "source": "ph3_118_c_B1",
+      "final_hash": "e997174a87ec39ec0577872995afed02b63f65bf43f9396c4cca457021ecee9e"
+    },
+    "ph3_119_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_119_o_B1",
+      "source": "ph3_119_o_B1",
+      "final_hash": "46cb9c4f25af16ce5126c0e3f484807c7d1ff2ef87a8eeee76a8c3abb71e86a7"
+    },
+    "ph3_119_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_119_a_B1",
+      "source": "ph3_119_a_B1",
+      "final_hash": "80593ed4c8f1e26ec18e542272f46da15bb61c7ad34a07bfd48786adafd5a151"
+    },
+    "ph3_119_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_119_b_B4",
+      "source": "ph3_119_b_B4",
+      "final_hash": "b47fd54fd5994dd4c6b8f06a2fd567af3305209d7bdd9360b6f966d97286785a"
+    },
+    "ph3_119_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_119_c_B1",
+      "source": "ph3_119_c_B1",
+      "final_hash": "b25a0596f62149cc68178d2ee59799f93660338b52c6a53fc3c2f92f457fc8bc"
+    },
+    "ph3_r120_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r120_o_B3",
+      "source": "ph3_r120_o_B3",
+      "final_hash": "96e68225efe5545a6f76e2319b0d3abe63e67cd38a2d13cefb6fbf9116b673d4"
+    },
+    "ph3_r120_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r120_a_B2",
+      "source": "ph3_r120_a_B2",
+      "final_hash": "e3052cef9fda030566a33afd0cc61db19da4bd0c37ee0b13a7280a454022f0ed"
+    },
+    "ph3_r120_b": {
+      "state": "author_reviewed",
+      "initial_state": "pending",
+      "initial": "ph3_r120_b_B2",
+      "source": "ph3_r120_b_B2",
+      "final_hash": "69249671d50a776a0a8090ec947e40d71fef45244b1dcd5720c18dbb3b3b65e2"
+    },
+    "ph3_r120_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_r120_c_B4",
+      "source": "ph3_r120_c_B4",
+      "final_hash": "fe70b9ed140c53556143a881745926c8f666a0e38a5f0a8526c97970e56f4ebf"
+    },
+    "ph3_121_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_121_o_B3",
+      "source": "ph3_121_o_B3",
+      "final_hash": "76d684c5fa81486422db945cfad6487b0afbcc21351daeaf91132ecf61f3321b"
+    },
+    "ph3_121_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_121_a_B1",
+      "source": "ph3_121_a_B1",
+      "final_hash": "197f6ad8c5c6e50a639e1d974ed1bdfa55e5fb077bab81ba3f4012916e687700"
+    },
+    "ph3_121_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_121_b_B3",
+      "source": "ph3_121_b_B3",
+      "final_hash": "925f1a961248487505e8ea0d5efd087ef71b70e5226c63ab34edc2dfaf9204be"
+    },
+    "ph3_121_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_121_c_B1",
+      "source": "ph3_121_c_B1",
+      "final_hash": "3ee86260614fbbf1786a3f94bea3a90e5dd2985a99924256a185fa7e1e20f51b"
+    },
+    "ph3_122_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_122_o_B3",
+      "source": "ph3_122_o_B3",
+      "final_hash": "57bdf3f056133be221ff63371333965ed069f851337d5d11665c3eefd7fbcafc"
+    },
+    "ph3_122_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_122_a_B4",
+      "source": "ph3_122_a_B4",
+      "final_hash": "57fcd1b9366897e95412e23a33427b0d70ad22e45f14f487d8b6d0e4f4cdb6db"
+    },
+    "ph3_122_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_122_b_B4",
+      "source": "ph3_122_b_B4",
+      "final_hash": "bcf658a5defc3600383c8114e3df42f47082f9aea2d01b6b6202392d93be6da7"
+    },
+    "ph3_122_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_122_c_B5",
+      "source": "ph3_122_c_B5",
+      "final_hash": "714a266b6b516a4ed1e6537d933b0d7b364a98c4bedaf5b7aa89349c13066ede"
+    },
+    "ph3_123_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_123_o_B5",
+      "source": "ph3_123_o_B5",
+      "final_hash": "8961c1414f7be259f57ba7c9408e2e6616dbe4070fccf7e8a4caac432ba2c0ef"
+    },
+    "ph3_123_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_123_a_B4",
+      "source": "ph3_123_a_B4",
+      "final_hash": "b5dc80503434328e7fc7252fd5ccef8b8c91e5314f15b8de111e44b9d23fae0c"
+    },
+    "ph3_123_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_123_b_B2",
+      "source": "ph3_123_b_B2",
+      "final_hash": "f9b88f2fa99695c2aade8b05ea75b0ef35350c9509d1c1f6841ef76537efc156"
+    },
+    "ph3_123_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_123_c_B2",
+      "source": "ph3_123_c_B2",
+      "final_hash": "877dd2a001d006798865379d90e8d1e763c7ee0ed7fd55476812346b92f17e96"
+    },
+    "ph3_124_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_124_o_B3",
+      "source": "ph3_124_o_B3",
+      "final_hash": "5a0732a1f978fdea305c9f0eea3544fbe558346808fe4fc6281c91ffb8a6854f"
+    },
+    "ph3_124_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_124_a_B4",
+      "source": "ph3_124_a_B4",
+      "final_hash": "2f5bc24998db8d0d3d605d7de8f5adf759637b0265515f7c7d022c8e62b4b388"
+    },
+    "ph3_124_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_124_b_B2",
+      "source": "ph3_124_b_B2",
+      "final_hash": "0be1509e42b3be7d19223ec9911e5c30ff52d6f7d5841ace6b2ec37721caaba8"
+    },
+    "ph3_124_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_124_c_B3",
+      "source": "ph3_124_c_B3",
+      "final_hash": "3574671a2fde4b9f035910f95d66c9965aa80147ca4b9856edb10107ae87aeec"
+    },
+    "ph3_125_o": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_125_o_B1",
+      "source": "ph3_125_o_B1",
+      "final_hash": "2db687da31c0f704fed881e7f803c0f1cbfa8def25d401d1214794729860e980"
+    },
+    "ph3_125_a": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_125_a_B6",
+      "source": "ph3_125_a_B6",
+      "final_hash": "31cbb3f2b7a8d5f2a56bb4f4521a4ebb90151f701753338f8f6e1da3f9ddbfaf"
+    },
+    "ph3_125_b": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_125_b_B2",
+      "source": "ph3_125_b_B2",
+      "final_hash": "70bf72b5db317dbf4eb6be55fe588143a2291b88ca3e5283ed49ac512f077ccb"
+    },
+    "ph3_125_c": {
+      "state": "auto_selected",
+      "initial_state": "auto_selected",
+      "initial": "ph3_125_c_B3",
+      "source": "ph3_125_c_B3",
+      "final_hash": "561fa3dfd6544698611984310abfb25908a4dd02673f6f23df1857df3bd6ae04"
+    }
+  }
+}

@@ -1,0 +1,1083 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_gemma_phase3_02",
+  "name": "小粉·沿湖散步",
+  "version": "0.1.0",
+  "scenes": [
+    {
+      "id": "ph3_026",
+      "title": "第一阵凉意",
+      "category": "散步",
+      "place": "湖边木栈道",
+      "season": "秋",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "我的袖口好像已经感觉到秋天的凉了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_026_a",
+          "label": "要回去吗？",
+          "lines": [
+            "再走一会儿吧，这景色还真不错呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_026_b",
+          "label": "我也有点冷",
+          "lines": [
+            "那咱们还是早点回屋歇会儿吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_026_c",
+          "label": "秋天来得真快",
+          "lines": [
+            "我超喜欢秋天傍晚湖面泛着的那种金光。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_027",
+      "title": "桥下的黄叶",
+      "category": "散步",
+      "place": "湖边小木桥",
+      "season": "秋",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "走过去看看这片黄叶会不会出来呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_027_a",
+          "label": "我去那头看",
+          "lines": [
+            "你过去的时候，帮我留意一下水面好吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_027_b",
+          "label": "会卡住吗？",
+          "lines": [
+            "我真不知道啊，等会儿再看看它。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_027_c",
+          "label": "走吧别等啦",
+          "lines": [
+            "那好吧，我跟上来呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_028",
+      "title": "风把刘海吹开了",
+      "category": "散步",
+      "place": "湖岸草坡",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我的刘海又被这风吹得乱七八糟的了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_028_a",
+          "label": "这样也好看",
+          "lines": [
+            "你可真会说话呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_028_b",
+          "label": "要我帮你挡风？",
+          "lines": [
+            "靠过来，让我躲到你身后去。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_028_c",
+          "label": "换个方向站吧",
+          "lines": [
+            "我往那边转过去站一下。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_029",
+      "title": "树下的空当",
+      "category": "散步",
+      "place": "樱树下的湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看那片樱花间隙，湖水好像也染上了粉色呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_029_a",
+          "label": "让我找找",
+          "lines": [
+            "你看那边，水面刚好对着那片花影。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_029_b",
+          "label": "花更好看",
+          "lines": [
+            "是呀，但那远方的水色，也挺让人心动的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_029_c",
+          "label": "想在这儿停停",
+          "lines": [
+            "嗯，那就在这儿慢慢看一会儿吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_030",
+      "title": "石阶的节拍",
+      "category": "散步",
+      "place": "鸟居外侧的石阶",
+      "season": "春",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我刚才鞋跟踩在石阶上，像是在敲春天的小鼓呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_030_a",
+          "label": "再走两步听听",
+          "lines": [
+            "好啊，我们再走两步试试看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_030_b",
+          "label": "像一小段鼓点",
+          "lines": [
+            "那可得是春天最欢快的节拍呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_030_c",
+          "label": "别吵醒春天",
+          "lines": [
+            "那我就走得轻一点了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_031",
+      "title": "等灯亮齐",
+      "category": "散步",
+      "place": "小公园步道",
+      "season": "夏",
+      "state": "日落",
+      "style": "口语",
+      "lines": [
+        "我就在这儿等远处那盏灯亮起来。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_031_a",
+          "label": "来猜还要多久",
+          "lines": [
+            "五分钟左右应该亮了吧？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_031_b",
+          "label": "也许它坏了",
+          "lines": [
+            "真的吗，那我们再等等看它吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_031_c",
+          "label": "先回去吧",
+          "lines": [
+            "好吧，那我们走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_032",
+      "title": "早起看露水",
+      "category": "散步",
+      "place": "小公园花架下",
+      "season": "夏",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你看这颗露珠，像个小小的晶莹球呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_032_a",
+          "label": "想接住它吗？",
+          "lines": [
+            "不接，就让它自然地滴下来吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_032_b",
+          "label": "别眨眼哦",
+          "lines": [
+            "看久了我的眼睛都开始发酸了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_032_c",
+          "label": "我来替你盯着",
+          "lines": [
+            "那就歇会儿，让它慢慢闪着光吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_033",
+      "title": "窄窄的干路",
+      "category": "散步",
+      "place": "湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "走那边吧，那条路看起来还算干燥呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_033_a",
+          "label": "你走前面",
+          "lines": [
+            "好，那我先走在前面帮你看看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_033_b",
+          "label": "我想踩水",
+          "lines": [
+            "你确定要踩吗，我可不想鞋上沾上那些水花啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_033_c",
+          "label": "绕远一点吧",
+          "lines": [
+            "行，那我们往那边走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_034",
+      "title": "影子爬上柱子",
+      "category": "散步",
+      "place": "鸟居外侧的石阶",
+      "season": "秋",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你看那红柱上，影子像秋天的藤蔓一样爬着呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_034_a",
+          "label": "真缠上去啦？",
+          "lines": [
+            "是呀，不过那只是树的影子而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_034_b",
+          "label": "往旁边挪挪",
+          "lines": [
+            "好吧，我稍微挪一下，你看看别的角度。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_034_c",
+          "label": "像画上去的",
+          "lines": [
+            "线条有点儿跳跃，不像真的藤蔓那么柔和呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_035",
+      "title": "草坡上的空白",
+      "category": "散步",
+      "place": "湖岸草坡",
+      "season": "夏",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "唉，我光盯着这水面，都忘了把笔拿起来了呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_035_a",
+          "label": "干脆不画了",
+          "lines": [
+            "那就只看就好，风景挺美的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_035_b",
+          "label": "先画岸边吧",
+          "lines": [
+            "好呀，就从这片草地开始描画吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_035_c",
+          "label": "能给我看看吗？",
+          "lines": [
+            "你看这白纸，还不如这湖面上的波光呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_036",
+      "title": "看花还是看路",
+      "category": "散步",
+      "place": "樱树下的湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我这腿好像被樱花给黏住了似的。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_036_a",
+          "label": "停下来慢慢看",
+          "lines": [
+            "好呀，就这么站着欣赏一会儿吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_036_b",
+          "label": "看路呀",
+          "lines": [
+            "嗯，对不起，我看看路。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_036_c",
+          "label": "要我领着走？",
+          "lines": [
+            "我自己来就好，你别担心我摔倒。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_037",
+      "title": "长椅的两端",
+      "category": "散步",
+      "place": "湖滨步道歇脚处",
+      "season": "冬",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "我坐到那头晒着太阳的椅子上吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_037_a",
+          "label": "我也想晒太阳",
+          "lines": [
+            "过来，我给你挪挪，一起晒太阳。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_037_b",
+          "label": "你怕冷呀？",
+          "lines": [
+            "不冷啦，我就是喜欢晒着那片暖意。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_037_c",
+          "label": "我想继续走",
+          "lines": [
+            "那我们还是接着走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_r038",
+      "title": "夏天的小扇子",
+      "category": "散步",
+      "place": "湖边木栈道",
+      "season": "夏",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "我收起这扇子，湖风吹过来凉快多了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r038_a",
+          "label": "风够凉了吗？",
+          "lines": [
+            "足够了呀，这风真舒服。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r038_b",
+          "label": "借我扇两下",
+          "lines": [
+            "拿去吧，吹着凉快一点。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r038_c",
+          "label": "我也想吹湖风",
+          "lines": [
+            "来吧，我们都站在这儿吹一会儿。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_039",
+      "title": "迟开的那朵",
+      "category": "散步",
+      "place": "樱树下的湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看那枝头，那个还没开的花苞，好像藏着整个春天呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_039_a",
+          "label": "它害羞了吧",
+          "lines": [
+            "它肯定在等一个最完美的瞬间才愿意张开呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_039_b",
+          "label": "过几天再来？",
+          "lines": [
+            "那好吧，我再过来看看它是不是开了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_039_c",
+          "label": "你为什么喜欢？",
+          "lines": [
+            "我觉得那种慢慢绽放的期待感才更让人心动呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_040",
+      "title": "衣摆沾了草籽",
+      "category": "散步",
+      "place": "湖岸草坡",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "哎呀，我这衣摆上粘了些秋天的草籽呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_040_a",
+          "label": "我帮你摘",
+          "lines": [
+            "好呀，就麻烦你帮我弄一下吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_040_b",
+          "label": "它们想搭便车",
+          "lines": [
+            "那它们是想一起飞到对岸去呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_040_c",
+          "label": "带回家种吗？",
+          "lines": [
+            "算了，就让它留在这一片阳光下吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_041",
+      "title": "栏杆有点冰",
+      "category": "散步",
+      "place": "湖边小木桥",
+      "season": "冬",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "这桥栏摸上去真像冰一样凉啊。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_041_a",
+          "label": "把手揣起来",
+          "lines": [
+            "嗯，我这就把手揣进兜里。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_041_b",
+          "label": "我也摸一下",
+          "lines": [
+            "小心点，这冰凉的真的会冻到你的手。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_041_c",
+          "label": "水结冰了吗？",
+          "lines": [
+            "没，你看那水纹还在动呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_042",
+      "title": "弯道以后",
+      "category": "散步",
+      "place": "小公园步道",
+      "season": "秋",
+      "state": "日落",
+      "style": "口语",
+      "lines": [
+        "要不我们往那弯道看看，那些落叶最后停在哪儿？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_042_a",
+          "label": "我和你去",
+          "lines": [
+            "那就慢慢走，看看那些落叶去了哪里。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_042_b",
+          "label": "它们在赛跑",
+          "lines": [
+            "它们跑得真欢啊，我都想去给它们加油鼓劲。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_042_c",
+          "label": "我想留在这",
+          "lines": [
+            "那好吧，我先站在这儿看一会儿。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_043",
+      "title": "小径上的花香",
+      "category": "散步",
+      "place": "湖畔小径",
+      "season": "夏",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这风里好像有股甜味儿，咱去寻寻那香味儿吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_043_a",
+          "label": "往湖边找吧",
+          "lines": [
+            "好啊，那咱们就往水边走走看吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_043_b",
+          "label": "我没闻到",
+          "lines": [
+            "是吗，我闻到的只是若有似无的一丝呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_043_c",
+          "label": "不找更有趣",
+          "lines": [
+            "那香味儿就让它自在地飘着吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_044",
+      "title": "脚步声的间隙",
+      "category": "散步",
+      "place": "湖边木栈道",
+      "season": "春",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "你听听那水拍木板的声音，好像春天的歌啊。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_044_a",
+          "label": "听见了",
+          "lines": [
+            "我最喜欢那一下轻轻的拍打声呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_044_b",
+          "label": "再走两步呢？",
+          "lines": [
+            "走两步试试，我的踩踏声和水声有区别吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_044_c",
+          "label": "我们别说话",
+          "lines": [
+            "好，我就静静地听着。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_045",
+      "title": "花架下的阴凉",
+      "category": "散步",
+      "place": "小公园花架下",
+      "season": "夏",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你可愿意陪我挪到那块阴凉处去呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_045_a",
+          "label": "我也过去",
+          "lines": [
+            "那就一起去那边坐下吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_045_b",
+          "label": "我想晒晒太阳",
+          "lines": [
+            "那好吧，你也好好享受阳光吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_045_c",
+          "label": "才走两步就累？",
+          "lines": [
+            "我不是累，只是这儿有点晒呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_046",
+      "title": "天边最后一抹橙",
+      "category": "散步",
+      "place": "湖滨步道歇脚处",
+      "season": "秋",
+      "state": "傍晚",
+      "style": "口语",
+      "lines": [
+        "这片秋日晚霞，该叫什么名字呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_046_a",
+          "label": "叫橘子糖吧",
+          "lines": [
+            "我喜欢这个名字，特别适合这片天空。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_046_b",
+          "label": "你来起名",
+          "lines": [
+            "那就叫它暮霭橙吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_046_c",
+          "label": "看着就好了",
+          "lines": [
+            "那我们就静静地看着它慢慢散掉吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_047",
+      "title": "花瓣落在鞋尖",
+      "category": "散步",
+      "place": "樱树下的湖畔小径",
+      "season": "春",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我这鞋尖上的樱花瓣，要不要抖落呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_047_a",
+          "label": "轻轻走一步",
+          "lines": [
+            "好吧，我试试看这一步。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_047_b",
+          "label": "伸手接住它",
+          "lines": [
+            "我伸手去接，看能不能稳稳地接住它。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_047_c",
+          "label": "干脆扎根吧",
+          "lines": [
+            "那我可要好好在这儿扎根一下了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_048",
+      "title": "转冷前的约定",
+      "category": "散步",
+      "place": "鸟居外侧的石阶",
+      "season": "冬",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "等下雪了我们再上来看看这些石阶吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_048_a",
+          "label": "到时一起吧",
+          "lines": [
+            "那下次一定跟你一起来看看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_048_b",
+          "label": "现在也好看",
+          "lines": [
+            "是啊，这风吹过石阶的凉意真好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_048_c",
+          "label": "会不会打滑？",
+          "lines": [
+            "那我们就找个平坦的地方看看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_049",
+      "title": "回头多看一眼",
+      "category": "散步",
+      "place": "湖畔小径",
+      "season": "秋",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你快看身后，这片秋色好像变了似的呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_049_a",
+          "label": "哪里不一样？",
+          "lines": [
+            "嗯，从这里看，那边的叶子颜色更深了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_049_b",
+          "label": "倒着走回去？",
+          "lines": [
+            "看一会儿就好，不用折返的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_049_c",
+          "label": "我喜欢这边",
+          "lines": [
+            "那我就偏爱这片更深沉的橘红吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    },
+    {
+      "id": "ph3_050",
+      "title": "影子先到路口",
+      "category": "散步",
+      "place": "小公园步道",
+      "season": "春",
+      "state": "日落",
+      "style": "口语",
+      "lines": [
+        "我的影子比我跑得还快呀，这春风可真够凉的。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_050_a",
+          "label": "它想早点回去",
+          "lines": [
+            "它可能在等我呢，我们再走一会儿吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_050_b",
+          "label": "我追得上吗？",
+          "lines": [
+            "哼，你可得快点，可别被我影子甩得太远了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_050_c",
+          "label": "咱们也回吧",
+          "lines": [
+            "那我们就一起走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Curious"
+      }
+    }
+  ]
+}

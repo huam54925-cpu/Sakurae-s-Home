@@ -1,0 +1,1083 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_gemma_phase3_05",
+  "name": "小粉·夜里的想象",
+  "version": "0.1.0",
+  "scenes": [
+    {
+      "id": "ph3_101",
+      "title": "雨点敲错拍",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我的指尖怎么总跟不上雨点的节拍呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_101_a",
+          "label": "是雨在捣乱",
+          "lines": [
+            "这雨点是不是故意乱来呀？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_101_b",
+          "label": "我来试试",
+          "lines": [
+            "那你试着打一下，我好好看看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_101_c",
+          "label": "光听就好了",
+          "lines": [
+            "嗯，我这就安静下来听。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_102",
+      "title": "床边的小岛",
+      "category": "夜话",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我梦到我的床竟然像个小岛漂在浅海里呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_102_a",
+          "label": "岛上有我吗？",
+          "lines": [
+            "没有啊，梦里只有我一个人在那儿。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_102_b",
+          "label": "能划走吗？",
+          "lines": [
+            "我用枕头划过去能走得远吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_102_c",
+          "label": "醒了怕不怕？",
+          "lines": [
+            "梦里一点也不怕，水面特别平静。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_103",
+      "title": "一个人的影子戏",
+      "category": "夜话",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我刚才对着墙上的影子鞠躬呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_103_a",
+          "label": "它也回礼了？",
+          "lines": [
+            "哈哈，它可就跟我一样，学什么都得同步才行呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_103_b",
+          "label": "再来一次吧",
+          "lines": [
+            "哎呀，好吧，那我就再试一次。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_103_c",
+          "label": "我来当观众",
+          "lines": [
+            "来呀，随便看看就好。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_r104",
+      "title": "帘角一下一下",
+      "category": "夜话",
+      "place": "粉色卧室窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "窗帘被风吹得鼓起来，真挺有意思的。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r104_a",
+          "label": "是在呼吸吗？",
+          "lines": [
+            "它现在是不是已经累得睡着了？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r104_b",
+          "label": "你想关窗吗？",
+          "lines": [
+            "不关，我喜欢这夜风吹进来一点点凉意。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r104_c",
+          "label": "我觉得有点凉",
+          "lines": [
+            "你觉得冷的话，我把窗户关上吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_105",
+      "title": "天花板上的湖",
+      "category": "夜话",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我梦到天花板上有个湖，水都没往下掉呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_105_a",
+          "label": "水会漏下来吗？",
+          "lines": [
+            "没有啊，那片水就是静静地漂在那儿。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_105_b",
+          "label": "能看到水底吗？",
+          "lines": [
+            "梦里我只看见那片水光亮亮的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_105_c",
+          "label": "想再梦见吗？",
+          "lines": [
+            "嗯，我想再梦一次那个湖面呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_r106",
+      "title": "雨后的青草味",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这雨打湿的青草味，真好闻啊。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r106_a",
+          "label": "我也闻到了",
+          "lines": [
+            "这带着泥土湿润的清香，特别舒服。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r106_b",
+          "label": "是从窗外来的吗",
+          "lines": [
+            "对啊，就是从外面飘进来的味儿。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r106_c",
+          "label": "还喜欢什么味道",
+          "lines": [
+            "我更喜欢泥土被雨水浸透后的那种味道。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_107",
+      "title": "等一阵雷过去",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "刚才那声雷，我差点就跳起来了呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_107_a",
+          "label": "我坐近些吧",
+          "lines": [
+            "你过来坐我旁边吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_107_b",
+          "label": "要捂耳朵吗？",
+          "lines": [
+            "不用啦，它已经安静下来了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_107_c",
+          "label": "怕也没关系",
+          "lines": [
+            "跟你在一起就没那么怕了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_108",
+      "title": "慢了一拍的镜子",
+      "category": "夜话",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "梦里镜子笑起来总是比我晚那么一拍。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_108_a",
+          "label": "它反应真慢",
+          "lines": [
+            "也许它在酝酿更完美的笑声吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_108_b",
+          "label": "会害怕吗？",
+          "lines": [
+            "不害怕，只是觉得有点奇怪呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_108_c",
+          "label": "要再照照吗？",
+          "lines": [
+            "现在不想看了，有点懒了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_109",
+      "title": "留给沉默的地方",
+      "category": "夜话",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我今晚只想静静待着，不想多说话。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_109_a",
+          "label": "我静静坐着",
+          "lines": [
+            "那太好了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_109_b",
+          "label": "需要我离开吗？",
+          "lines": [
+            "不用啦，你坐着就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_109_c",
+          "label": "那我去看书",
+          "lines": [
+            "好啊，那你慢慢看吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_110",
+      "title": "被雨洗淡的灯",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你快看那边的灯，像水彩晕染开了一样。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_110_a",
+          "label": "像一团颜料",
+          "lines": [
+            "我看着它像一点点淡紫色的水墨。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_110_b",
+          "label": "灯坏了吗？",
+          "lines": [
+            "哪有坏，是这雨水把光都晕开了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_110_c",
+          "label": "我想再看一会",
+          "lines": [
+            "嗯，就这么静静地看着它。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_111",
+      "title": "丢了一小段梦",
+      "category": "夜话",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "哎，我只记得梦里那把红伞了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_111_a",
+          "label": "伞是谁的？",
+          "lines": [
+            "我真不记得了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_111_b",
+          "label": "我帮你接个结尾",
+          "lines": [
+            "你打算让它变成什么样子呀？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_111_c",
+          "label": "忘了就忘了",
+          "lines": [
+            "算啦，记不住就不硬想了，留一把红伞也挺好的。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_112",
+      "title": "漂浮的书页",
+      "category": "夜话",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "梦里那些书页真的像翅膀一样飞起来了呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_112_a",
+          "label": "字也飞走了？",
+          "lines": [
+            "不，只是白色的翅膀飘起来了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_112_b",
+          "label": "你追上了吗？",
+          "lines": [
+            "我只是远远地看着它们飘啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_112_c",
+          "label": "像一群白鸟",
+          "lines": [
+            "是啊，真像一群安静的白鸟飞过来了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_113",
+      "title": "杯底的夜色",
+      "category": "夜话",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你看我杯底映出的这片蓝色光晕。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_113_a",
+          "label": "让我也试试",
+          "lines": [
+            "拿着吧，你也看看这蓝色。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_113_b",
+          "label": "里面还有水？",
+          "lines": [
+            "没有了，就剩这片蓝色的影子啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_113_c",
+          "label": "像一小片海",
+          "lines": [
+            "水下有好多看不见的影子在游呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_114",
+      "title": "数到睡着为止",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我数雨点数得眼睛都亮了，一点都不困了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_114_a",
+          "label": "那就别数了",
+          "lines": [
+            "行吧，就静静听雨声就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_114_b",
+          "label": "数到多少了？",
+          "lines": [
+            "都数成一团了，我也不记得多少了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_114_c",
+          "label": "聊一会吧",
+          "lines": [
+            "嗯，那我们随便说说话吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_r115",
+      "title": "把月色留给空椅",
+      "category": "夜话",
+      "place": "粉色卧室窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这把椅子我宣布留给月亮坐了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r115_a",
+          "label": "它坐得舒服吗？",
+          "lines": [
+            "月亮坐在上面觉得很凉快呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r115_b",
+          "label": "我坐哪儿呢？",
+          "lines": [
+            "你坐到我身边来，靠着我就行。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r115_c",
+          "label": "等它走了再坐",
+          "lines": [
+            "轮流坐也行，月亮它应该很喜欢这个位置。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_116",
+      "title": "一只没响的闹钟",
+      "category": "夜话",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我把闹钟关了，今晚就睡到自然醒吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_116_a",
+          "label": "我明早叫你？",
+          "lines": [
+            "不了，我想自己慢慢醒来。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_116_b",
+          "label": "那就好好睡",
+          "lines": [
+            "嗯，那就好好享受这份安静吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_116_c",
+          "label": "睡到下午呢？",
+          "lines": [
+            "下午？那可真是难得的奢侈呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_117",
+      "title": "不肯落地的雨",
+      "category": "夜话",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我梦里那雨点真的悬在半空了呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_117_a",
+          "label": "能用手碰吗？",
+          "lines": [
+            "我想摸上去，怕它一碰就会化成一团糖。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_117_b",
+          "label": "你淋湿了吗？",
+          "lines": [
+            "没有呀，只是那雨点停在那儿了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_117_c",
+          "label": "有声音吗？",
+          "lines": [
+            "没有声音，梦里特别安静。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_118",
+      "title": "没有开灯的几分钟",
+      "category": "夜话",
+      "place": "粉色卧室窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我先关了灯，我们待一会儿看这微光就好。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_118_a",
+          "label": "害怕黑吗？",
+          "lines": [
+            "我一点都不怕，只是想看看那窗外的光影。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_118_b",
+          "label": "那我陪你",
+          "lines": [
+            "那就这样吧，我们好好看看这夜色。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_118_c",
+          "label": "我想开一下",
+          "lines": [
+            "行啊，你开吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_119",
+      "title": "窗台上的小水珠",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "那滴水珠估计还要在窗台上纠结好久呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_119_a",
+          "label": "它在等谁？",
+          "lines": [
+            "它可能在等下一颗也像它一样犹豫的伙伴呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_119_b",
+          "label": "我也想等一等",
+          "lines": [
+            "看它怎么往下掉呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_119_c",
+          "label": "别替它着急",
+          "lines": [
+            "好吧，是我太替它操心了呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_r120",
+      "title": "厚书的最后一行",
+      "category": "夜话",
+      "place": "粉色房间地毯上",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这本书终于看完了，感觉脑袋里塞满了好多东西呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r120_a",
+          "label": "恭喜你呀",
+          "lines": [
+            "谢谢你，我真的觉得值了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r120_b",
+          "label": "读了多久？",
+          "lines": [
+            "感觉就花了好久好久的时间呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r120_c",
+          "label": "再读一本吗？",
+          "lines": [
+            "今天不看了，我只想躺一会儿。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_121",
+      "title": "在水上写字",
+      "category": "夜话",
+      "place": "粉色卧室床沿",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "梦里我试着用手指在水面上写字呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_121_a",
+          "label": "写了什么？",
+          "lines": [
+            "我……怎么都想不起来了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_121_b",
+          "label": "我也想试试",
+          "lines": [
+            "我们梦里要一起把字写到水面上去吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_121_c",
+          "label": "字还在吗？",
+          "lines": [
+            "都散了，转眼就看不见了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_122",
+      "title": "风吹开一页",
+      "category": "夜话",
+      "place": "粉色卧室窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你看看风是不是偷偷翻我的书呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_122_a",
+          "label": "风比你读得快",
+          "lines": [
+            "那我得赶紧把这一页翻过去才行呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_122_b",
+          "label": "要帮你压住吗？",
+          "lines": [
+            "你把书角压住，我就不让它再翻了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_122_c",
+          "label": "读到哪儿了？",
+          "lines": [
+            "这一页还没看完呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_123",
+      "title": "雨停之前不收伞",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "那把湿伞听起来也像在滴小雨呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_123_a",
+          "label": "屋里也下雨？",
+          "lines": [
+            "它只是在慢慢地沥干水珠呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_123_b",
+          "label": "要收起来吗？",
+          "lines": [
+            "等它把雨都滴干了再说吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_123_c",
+          "label": "我听听",
+          "lines": [
+            "就这么静静地听吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_124",
+      "title": "舍不得叫醒自己",
+      "category": "夜话",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我刚才梦到自己睡得特别踏实呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_124_a",
+          "label": "梦里又做梦吗？",
+          "lines": [
+            "我真不记得梦里还有没有下一层了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_124_b",
+          "label": "醒了就好",
+          "lines": [
+            "你就在这儿陪着我，我就觉得好安心。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_124_c",
+          "label": "还想睡吗？",
+          "lines": [
+            "我想再坐一会儿，慢慢回神呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    },
+    {
+      "id": "ph3_125",
+      "title": "最后一声晚安",
+      "category": "夜话",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你再给我说一遍晚安好不好？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_125_a",
+          "label": "晚安呀",
+          "lines": [
+            "你也早点休息，晚安呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_125_b",
+          "label": "你先说",
+          "lines": [
+            "我先说晚安，祝你有个甜甜的梦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_125_c",
+          "label": "我还不想睡",
+          "lines": [
+            "那咱们就再听一会儿雨声吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Neutral"
+      }
+    }
+  ]
+}

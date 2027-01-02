@@ -1,0 +1,15 @@
+{
+  "builtin": "532ee5666d4b205eaf1f2a4e4acd46ed2f6fa1067778b20188855c7664523448",
+  "first": "532ee5666d4b205eaf1f2a4e4acd46ed2f6fa1067778b20188855c7664523448",
+  "letters2": "ccfcc6ed9716d481af71dd0bcda93f8313fd01d7d066676c946730cd865ce9ad",
+  "letters3": "b7d888422fa0ab4d47fe445171a9ff62a0a3e87709d3fb4ff68c90204b817711",
+  "gemma101": "d5edcefcdd1d952c4dab14812e338b331ef92cb9a9a6bc37c6a724e54ced6ccb",
+  "original": "24b78b5152313c8aabf9d1035738c4279b28324c36bca38e16dee150ba739b3d",
+  "phase2": "d1753160b7e9378a1a6b63f899e12c853ad7f955c8e20532f9461aa62853ddda",
+  "fonts": {
+    "SerifSC.ttf": "9bbb7ca7225f383e92a4e3430e0f28f3a1dc2a13aaa3caeaf067a51fabd0ea4d",
+    "NotoSansSC.ttf": "1b2ca7b040a7d4e48aaf5e0fd76e894d962b6108cb4d151cd743d74b7116f4ab"
+  },
+  "rows": 8973,
+  "unique": 8877
+}

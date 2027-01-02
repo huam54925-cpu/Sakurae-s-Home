@@ -1,0 +1,5805 @@
+[
+  {
+    "id": "ph3_001",
+    "theme": 1,
+    "title": "没画完的卷角",
+    "category": "日常",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉趁朋友没来，在纸边画了一排弯弯的小蜗牛，还差一个壳。",
+    "want": "主动给朋友看自己还没画完的蜗牛。",
+    "cue": "主动给朋友看自己还没画完的蜗牛",
+    "tone": "share",
+    "anchors": [
+      "蜗牛"
+    ],
+    "branches": [
+      {
+        "id": "ph3_001_a",
+        "label": "给它画个家",
+        "player": "给它画个家。",
+        "intent": "play",
+        "guide": "打算在纸上添点东西"
+      },
+      {
+        "id": "ph3_001_b",
+        "label": "我来补那个壳",
+        "player": "我来补那个壳。",
+        "intent": "decline",
+        "guide": "想自己收尾"
+      },
+      {
+        "id": "ph3_001_c",
+        "label": "你等我时画的？",
+        "player": "你等我时画的？",
+        "intent": "recall",
+        "guide": "本来就想画，不只是等人"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_002",
+    "theme": 1,
+    "title": "起床的次序",
+    "category": "日常",
+    "place": "粉色卧室床边",
+    "time": "清晨",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "晨光"
+    ],
+    "beat": "刚到清晨",
+    "facts": "小粉刚醒，习惯先伸懒腰再下床，今天还窝在被子里。",
+    "want": "宣布自己下床前要先伸懒腰。",
+    "cue": "宣布自己下床前要先伸懒腰",
+    "tone": "share",
+    "anchors": [
+      "懒腰"
+    ],
+    "branches": [
+      {
+        "id": "ph3_002_a",
+        "label": "我也伸一个",
+        "player": "我也伸一个。",
+        "intent": "agree",
+        "guide": "邀朋友一起伸展"
+      },
+      {
+        "id": "ph3_002_b",
+        "label": "先起来嘛",
+        "player": "先起来嘛。",
+        "intent": "decline",
+        "guide": "坚持自己的顺序"
+      },
+      {
+        "id": "ph3_002_c",
+        "label": "每天都这样？",
+        "player": "每天都这样？",
+        "intent": "ask",
+        "guide": "承认是自己的小习惯"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_003",
+    "theme": 1,
+    "title": "铅笔的两头",
+    "category": "日常",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉正在用一支短铅笔画线，笔尾也削过，两个笔尖都能写。",
+    "want": "得意展示自己的双头铅笔。",
+    "cue": "得意展示自己的双头铅笔",
+    "tone": "share",
+    "anchors": [
+      "两头",
+      "双头",
+      "两边"
+    ],
+    "branches": [
+      {
+        "id": "ph3_003_a",
+        "label": "换头就不用削了",
+        "player": "换头就不用削了。",
+        "intent": "tease",
+        "guide": "笑着承认偷懒的意图"
+      },
+      {
+        "id": "ph3_003_b",
+        "label": "哪头好用？",
+        "player": "哪头好用？",
+        "intent": "taste",
+        "guide": "说自己偏爱较钝的一头"
+      },
+      {
+        "id": "ph3_003_c",
+        "label": "借我画条线",
+        "player": "借我画条线。",
+        "intent": "offer",
+        "guide": "借一会儿，提醒两边都尖"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_004",
+    "theme": 1,
+    "title": "靠垫晒过了",
+    "category": "日常",
+    "place": "卧室圆地毯旁",
+    "time": "黄昏",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "雨后",
+      "斜照天光",
+      "地毯或摆件"
+    ],
+    "beat": "雨后天光斜照圆地毯",
+    "facts": "小粉刚把晒干的靠垫抱回屋，自己正抱着，还暖和。",
+    "want": "说想独占这个暖靠垫一会儿。",
+    "cue": "说想独占这个暖靠垫一会儿",
+    "tone": "share",
+    "anchors": [
+      "靠垫"
+    ],
+    "branches": [
+      {
+        "id": "ph3_004_a",
+        "label": "分我一点暖",
+        "player": "分我一点暖。",
+        "intent": "near",
+        "guide": "愿意让朋友靠一下"
+      },
+      {
+        "id": "ph3_004_b",
+        "label": "那我等会儿",
+        "player": "那我等会儿。",
+        "intent": "wait",
+        "guide": "告诉朋友会轮到他"
+      },
+      {
+        "id": "ph3_004_c",
+        "label": "我拿别的去",
+        "player": "我拿别的去。",
+        "intent": "accept",
+        "guide": "不拦着，自己还要抱一会"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_005",
+    "theme": 1,
+    "title": "倒过来的画册",
+    "category": "日常",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "小粉把自己的画册上下倒过来看，正看一幅山景，没有拿错。",
+    "want": "分享自己故意倒着看画册的乐趣。",
+    "cue": "分享自己故意倒着看画册的乐趣",
+    "tone": "share",
+    "anchors": [
+      "倒",
+      "反过来"
+    ],
+    "branches": [
+      {
+        "id": "ph3_005_a",
+        "label": "山会掉下来吗？",
+        "player": "山会掉下来吗？",
+        "intent": "image",
+        "guide": "顺着玩笑说画里的山"
+      },
+      {
+        "id": "ph3_005_b",
+        "label": "正过来看看",
+        "player": "正过来看看。",
+        "intent": "decline",
+        "guide": "暂时不想翻回去"
+      },
+      {
+        "id": "ph3_005_c",
+        "label": "教教我怎么看",
+        "player": "教教我怎么看。",
+        "intent": "offer",
+        "guide": "让朋友也试着倒过来看"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_006",
+    "theme": 1,
+    "title": "给信纸挑颜色",
+    "category": "日常",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉准备写一封留给自己的信，淡黄和淡紫两张信纸还没用。",
+    "want": "说起正替自己挑信纸，拿不定颜色。",
+    "cue": "说起正替自己挑信纸，拿不定颜色",
+    "tone": "share",
+    "anchors": [
+      "信纸"
+    ],
+    "branches": [
+      {
+        "id": "ph3_006_a",
+        "label": "我选淡黄的",
+        "player": "我选淡黄的。",
+        "intent": "taste",
+        "guide": "觉得黄色也好看"
+      },
+      {
+        "id": "ph3_006_b",
+        "label": "紫的比较像你",
+        "player": "紫的比较像你。",
+        "intent": "praise",
+        "guide": "接住这种联想"
+      },
+      {
+        "id": "ph3_006_c",
+        "label": "写给谁呀？",
+        "player": "写给谁呀？",
+        "intent": "ask",
+        "guide": "坦白收信人是自己"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_007",
+    "theme": 1,
+    "title": "梳子旁的发圈",
+    "category": "日常",
+    "place": "粉色卧室镜前",
+    "time": "清晨",
+    "season": "不限",
+    "location": "镜前",
+    "state": [
+      "早起"
+    ],
+    "beat": "早起整理东西",
+    "facts": "小粉给自己的发圈按颜色排队，梳子就在旁边。",
+    "want": "说自己闲下来爱给发圈排队。",
+    "cue": "说自己闲下来爱给发圈排队",
+    "tone": "share",
+    "anchors": [
+      "发圈"
+    ],
+    "branches": [
+      {
+        "id": "ph3_007_a",
+        "label": "从浅到深吗？",
+        "player": "从浅到深吗？",
+        "intent": "ask",
+        "guide": "说明自己安排的次序"
+      },
+      {
+        "id": "ph3_007_b",
+        "label": "我打乱了哦",
+        "player": "我打乱了哦。",
+        "intent": "limit",
+        "guide": "阻止对方捣乱，尚未打乱"
+      },
+      {
+        "id": "ph3_007_c",
+        "label": "把粉的放前面",
+        "player": "把粉的放前面。",
+        "intent": "taste",
+        "guide": "说自己更偏爱别的颜色"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_008",
+    "theme": 1,
+    "title": "页边的小叉",
+    "category": "日常",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉独自翻书时用铅笔在读不懂的地方打小叉，书是小粉的。",
+    "want": "提起自己在书上画小叉的习惯。",
+    "cue": "提起自己在书上画小叉的习惯",
+    "tone": "share",
+    "anchors": [
+      "叉"
+    ],
+    "branches": [
+      {
+        "id": "ph3_008_a",
+        "label": "要我讲讲吗？",
+        "player": "要我讲讲吗？",
+        "intent": "decline",
+        "guide": "还想自己琢磨"
+      },
+      {
+        "id": "ph3_008_b",
+        "label": "好多看不懂的？",
+        "player": "好多看不懂的？",
+        "intent": "tease",
+        "guide": "嘴硬地解释一下"
+      },
+      {
+        "id": "ph3_008_c",
+        "label": "看懂就擦掉？",
+        "player": "看懂就擦掉？",
+        "intent": "ask",
+        "guide": "想留着看自己进步"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_009",
+    "theme": 1,
+    "title": "没有曲名的哼声",
+    "category": "日常",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "小粉刚才自己随便哼了几个音，没有曲名，朋友进来时她停了。",
+    "want": "承认刚刚在随口哼唱，不写歌词。",
+    "cue": "承认刚刚在随口哼唱，不写歌词",
+    "tone": "share",
+    "anchors": [
+      "哼"
+    ],
+    "branches": [
+      {
+        "id": "ph3_009_a",
+        "label": "继续呀",
+        "player": "继续呀。",
+        "intent": "try",
+        "guide": "愿意接着试试"
+      },
+      {
+        "id": "ph3_009_b",
+        "label": "叫什么名字？",
+        "player": "叫什么名字？",
+        "intent": "ask",
+        "guide": "随口哼的没名字"
+      },
+      {
+        "id": "ph3_009_c",
+        "label": "我给你打拍子",
+        "player": "我给你打拍子。",
+        "intent": "play",
+        "guide": "想试试跟朋友的节拍"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_010",
+    "theme": 1,
+    "title": "晚一点叠被子",
+    "category": "日常",
+    "place": "粉色卧室床边",
+    "time": "清晨",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "晨光"
+    ],
+    "beat": "刚到清晨",
+    "facts": "小粉已经起身，被子还摊在床上，想让被窝透透气。",
+    "want": "解释自己为什么暂时不叠被子。",
+    "cue": "解释自己为什么暂时不叠被子",
+    "tone": "share",
+    "anchors": [
+      "被"
+    ],
+    "branches": [
+      {
+        "id": "ph3_010_a",
+        "label": "我来帮你叠",
+        "player": "我来帮你叠。",
+        "intent": "decline",
+        "guide": "拒绝现在叠"
+      },
+      {
+        "id": "ph3_010_b",
+        "label": "那就晾一会",
+        "player": "那就晾一会。",
+        "intent": "agree",
+        "guide": "说明大概等到什么时候"
+      },
+      {
+        "id": "ph3_010_c",
+        "label": "你是想偷懒吧",
+        "player": "你是想偷懒吧。",
+        "intent": "tease",
+        "guide": "不完全否认"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_011",
+    "theme": 1,
+    "title": "细细的一圈皮",
+    "category": "日常",
+    "place": "卧室窗边小桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边桌",
+    "state": [
+      "热饮",
+      "斜射日光",
+      "暗背景"
+    ],
+    "beat": "日光斜照着深色窗框前的热茶",
+    "facts": "小粉正在剥橘子，想把橘皮完整剥成一长条，还没剥完。",
+    "want": "小心地说自己正在挑战一整条橘子皮。",
+    "cue": "小心地说自己正在挑战一整条橘子皮",
+    "tone": "share",
+    "anchors": [
+      "橘",
+      "桔"
+    ],
+    "branches": [
+      {
+        "id": "ph3_011_a",
+        "label": "别分心哦",
+        "player": "别分心哦。",
+        "intent": "care",
+        "guide": "要朋友安静看着"
+      },
+      {
+        "id": "ph3_011_b",
+        "label": "断了也能吃",
+        "player": "断了也能吃。",
+        "intent": "tease",
+        "guide": "想赢这场小挑战"
+      },
+      {
+        "id": "ph3_011_c",
+        "label": "分我一瓣",
+        "player": "分我一瓣。",
+        "intent": "offer",
+        "guide": "等剥完愿意分"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_012",
+    "theme": 1,
+    "title": "蓝墨水试色",
+    "category": "日常",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉正在用蓝墨水试画一排小色块，墨水还湿。",
+    "want": "展示自己刚涂的蓝色，想等它干透。",
+    "cue": "展示自己刚涂的蓝色，想等它干透",
+    "tone": "share",
+    "anchors": [
+      "蓝",
+      "墨"
+    ],
+    "branches": [
+      {
+        "id": "ph3_012_a",
+        "label": "我能摸摸吗？",
+        "player": "我能摸摸吗？",
+        "intent": "limit",
+        "guide": "没干，阻止触碰"
+      },
+      {
+        "id": "ph3_012_b",
+        "label": "你喜欢深蓝？",
+        "player": "你喜欢深蓝？",
+        "intent": "taste",
+        "guide": "说自己偏爱的蓝色"
+      },
+      {
+        "id": "ph3_012_c",
+        "label": "我来扇扇风",
+        "player": "我来扇扇风。",
+        "intent": "offer",
+        "guide": "愿意让朋友从旁边扇"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_013",
+    "theme": 1,
+    "title": "只剩一个结",
+    "category": "日常",
+    "place": "卧室圆地毯旁",
+    "time": "黄昏",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "雨后",
+      "斜照天光",
+      "地毯或摆件"
+    ],
+    "beat": "雨后天光斜照圆地毯",
+    "facts": "小粉在整理自己的旧鞋带，最后一个结还没解开。",
+    "want": "抱怨自己跟鞋带上的结较了半天劲。",
+    "cue": "抱怨自己跟鞋带上的结较了半天劲",
+    "tone": "share",
+    "anchors": [
+      "结",
+      "鞋带"
+    ],
+    "branches": [
+      {
+        "id": "ph3_013_a",
+        "label": "我来解吧",
+        "player": "我来解吧。",
+        "intent": "decline",
+        "guide": "坚持自己解开"
+      },
+      {
+        "id": "ph3_013_b",
+        "label": "剪掉多快啊",
+        "player": "剪掉多快啊。",
+        "intent": "limit",
+        "guide": "还想继续用这根鞋带"
+      },
+      {
+        "id": "ph3_013_c",
+        "label": "慢慢来",
+        "player": "慢慢来。",
+        "intent": "wait",
+        "guide": "有耐心继续"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_014",
+    "theme": 1,
+    "title": "挑一页当今天",
+    "category": "日常",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "小粉每天睡前随手翻开自己的图画书，今天还没翻。",
+    "want": "想请朋友替自己随便翻一页图画书。",
+    "cue": "想请朋友替自己随便翻一页图画书",
+    "tone": "share",
+    "anchors": [
+      "翻"
+    ],
+    "branches": [
+      {
+        "id": "ph3_014_a",
+        "label": "我闭眼翻",
+        "player": "我闭眼翻。",
+        "intent": "play",
+        "guide": "支持闭着眼睛随便翻"
+      },
+      {
+        "id": "ph3_014_b",
+        "label": "想看什么？",
+        "player": "想看什么？",
+        "intent": "taste",
+        "guide": "说出希望翻到的画面"
+      },
+      {
+        "id": "ph3_014_c",
+        "label": "今天你自己来",
+        "player": "今天你自己来。",
+        "intent": "accept",
+        "guide": "自己翻也行"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_015",
+    "theme": 1,
+    "title": "半杯水的规矩",
+    "category": "日常",
+    "place": "粉色房间小桌旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "桌面",
+    "state": [
+      "热饮",
+      "浅色或透明杯",
+      "台灯直射"
+    ],
+    "beat": "台灯照着浅色的温水杯",
+    "facts": "睡前小粉给自己的浅色杯子只倒了半杯温水，杯子放在台灯下。",
+    "want": "说起自己睡前只倒半杯水的习惯。",
+    "cue": "说起自己睡前只倒半杯水的习惯",
+    "tone": "share",
+    "anchors": [
+      "半杯"
+    ],
+    "branches": [
+      {
+        "id": "ph3_015_a",
+        "label": "怕洒出来吗？",
+        "player": "怕洒出来吗？",
+        "intent": "ask",
+        "guide": "承认担心洒水"
+      },
+      {
+        "id": "ph3_015_b",
+        "label": "给你加满吧",
+        "player": "给你加满吧。",
+        "intent": "decline",
+        "guide": "坚持只要半杯"
+      },
+      {
+        "id": "ph3_015_c",
+        "label": "我也有这习惯",
+        "player": "我也有这习惯。",
+        "intent": "share",
+        "guide": "发现两人习惯相同"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_016",
+    "theme": 1,
+    "title": "椅背上的小外套",
+    "category": "日常",
+    "place": "粉色卧室镜前",
+    "time": "清晨",
+    "season": "不限",
+    "location": "镜前",
+    "state": [
+      "早起"
+    ],
+    "beat": "早起整理东西",
+    "facts": "小粉正在把自己的薄外套搭在椅背上，好让明早伸手就拿到。",
+    "want": "聊起自己为第二天备好外套的习惯。",
+    "cue": "聊起自己为第二天备好外套的习惯",
+    "tone": "share",
+    "anchors": [
+      "外套"
+    ],
+    "branches": [
+      {
+        "id": "ph3_016_a",
+        "label": "明早要出门？",
+        "player": "明早要出门？",
+        "intent": "ask",
+        "guide": "还没决定去哪"
+      },
+      {
+        "id": "ph3_016_b",
+        "label": "我给你挂起来",
+        "player": "我给你挂起来。",
+        "intent": "decline",
+        "guide": "更喜欢放在手边"
+      },
+      {
+        "id": "ph3_016_c",
+        "label": "还挺有条理",
+        "player": "还挺有条理。",
+        "intent": "praise",
+        "guide": "有点得意地承认"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_017",
+    "theme": 1,
+    "title": "两种橡皮",
+    "category": "日常",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉面前一块新橡皮棱角齐全，另一块旧橡皮被她用圆了。",
+    "want": "透露自己舍不得用新橡皮。",
+    "cue": "透露自己舍不得用新橡皮",
+    "tone": "share",
+    "anchors": [
+      "橡皮"
+    ],
+    "branches": [
+      {
+        "id": "ph3_017_a",
+        "label": "旧的还好用？",
+        "player": "旧的还好用？",
+        "intent": "ask",
+        "guide": "说说圆角的好处"
+      },
+      {
+        "id": "ph3_017_b",
+        "label": "借我新的",
+        "player": "借我新的。",
+        "intent": "decline",
+        "guide": "新的一时还舍不得借"
+      },
+      {
+        "id": "ph3_017_c",
+        "label": "我也喜欢新的",
+        "player": "我也喜欢新的。",
+        "intent": "share",
+        "guide": "同意新橡皮好看"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_018",
+    "theme": 1,
+    "title": "慢吞吞的早饭",
+    "category": "日常",
+    "place": "粉色房间矮桌旁",
+    "time": "早晨",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "早晨"
+    ],
+    "beat": "早饭时间",
+    "facts": "小粉吃面包时习惯把最脆的边留到最后，现在还留着。",
+    "want": "说自己特意留下了面包边。",
+    "cue": "说自己特意留下了面包边",
+    "tone": "share",
+    "anchors": [
+      "面包",
+      "脆边"
+    ],
+    "branches": [
+      {
+        "id": "ph3_018_a",
+        "label": "不喜欢吃边？",
+        "player": "不喜欢吃边？",
+        "intent": "ask",
+        "guide": "是最喜欢才留下的"
+      },
+      {
+        "id": "ph3_018_b",
+        "label": "留给我的吗？",
+        "player": "留给我的吗？",
+        "intent": "tease",
+        "guide": "说明是给自己留的"
+      },
+      {
+        "id": "ph3_018_c",
+        "label": "我先吃边",
+        "player": "我先吃边。",
+        "intent": "share",
+        "guide": "打趣两种相反习惯"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_019",
+    "theme": 1,
+    "title": "绕着地毯走",
+    "category": "日常",
+    "place": "卧室圆地毯旁",
+    "time": "黄昏",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "雨后",
+      "斜照天光",
+      "地毯或摆件"
+    ],
+    "beat": "雨后天光斜照圆地毯",
+    "facts": "小粉自己在屋里活动脚腕，正沿着圆地毯边缘走，没踩到边线。",
+    "want": "说正在试着绕地毯走而不踩线。",
+    "cue": "说正在试着绕地毯走而不踩线",
+    "tone": "share",
+    "anchors": [
+      "地毯",
+      "踩线"
+    ],
+    "branches": [
+      {
+        "id": "ph3_019_a",
+        "label": "我跟你走",
+        "player": "我跟你走。",
+        "intent": "play",
+        "guide": "让朋友跟在后面"
+      },
+      {
+        "id": "ph3_019_b",
+        "label": "绕了几圈？",
+        "player": "绕了几圈？",
+        "intent": "ask",
+        "guide": "承认没有数"
+      },
+      {
+        "id": "ph3_019_c",
+        "label": "歇一会儿吧",
+        "player": "歇一会儿吧。",
+        "intent": "rest",
+        "guide": "听取建议停一停"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_020",
+    "theme": 1,
+    "title": "画笔的洗澡水",
+    "category": "日常",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉在纸上画完画，洗笔杯里的水被她的笔染成浅绿，画笔还在手里。",
+    "want": "调皮地形容洗笔水变成了浅绿。",
+    "cue": "调皮地形容洗笔水变成了浅绿",
+    "tone": "share",
+    "anchors": [
+      "绿",
+      "洗笔"
+    ],
+    "branches": [
+      {
+        "id": "ph3_020_a",
+        "label": "像薄荷水",
+        "player": "像薄荷水。",
+        "intent": "image",
+        "guide": "顺着颜色开玩笑，不可饮用"
+      },
+      {
+        "id": "ph3_020_b",
+        "label": "这水该换啦",
+        "player": "这水该换啦。",
+        "intent": "agree",
+        "guide": "同意倒掉换水"
+      },
+      {
+        "id": "ph3_020_c",
+        "label": "画了什么？",
+        "player": "画了什么？",
+        "intent": "ask",
+        "guide": "说自己画的绿色植物"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_021",
+    "theme": 1,
+    "title": "被压扁的纸盒",
+    "category": "日常",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉把装过铅笔的空纸盒压平，打算用它做小书签，尚未裁剪。",
+    "want": "宣布要自己动手用旧纸盒做书签。",
+    "cue": "宣布要自己动手用旧纸盒做书签",
+    "tone": "share",
+    "anchors": [
+      "书签"
+    ],
+    "branches": [
+      {
+        "id": "ph3_021_a",
+        "label": "剪成小鱼吧",
+        "player": "剪成小鱼吧。",
+        "intent": "play",
+        "guide": "对鱼形感兴趣"
+      },
+      {
+        "id": "ph3_021_b",
+        "label": "我来剪吧",
+        "player": "我来剪吧。",
+        "intent": "decline",
+        "guide": "想自己来剪"
+      },
+      {
+        "id": "ph3_021_c",
+        "label": "送给我吗？",
+        "player": "送给我吗？",
+        "intent": "ask",
+        "guide": "头一个想自己留"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_022",
+    "theme": 1,
+    "title": "耳边的滴答声",
+    "category": "日常",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "屋里安静，小粉写字时喜欢听小钟走动的滴答声。",
+    "want": "聊起自己写字时喜欢听钟声的习惯。",
+    "cue": "聊起自己写字时喜欢听钟声的习惯",
+    "tone": "share",
+    "anchors": [
+      "钟",
+      "滴答"
+    ],
+    "branches": [
+      {
+        "id": "ph3_022_a",
+        "label": "嫌吵怎么办？",
+        "player": "嫌吵怎么办？",
+        "intent": "care",
+        "guide": "可以把钟挪远些"
+      },
+      {
+        "id": "ph3_022_b",
+        "label": "我也听一会",
+        "player": "我也听一会。",
+        "intent": "quiet",
+        "guide": "欢迎朋友一起静听"
+      },
+      {
+        "id": "ph3_022_c",
+        "label": "会跟着写快吗？",
+        "player": "会跟着写快吗？",
+        "intent": "tease",
+        "guide": "答写字和节拍的关系"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_023",
+    "theme": 1,
+    "title": "一边高一边低",
+    "category": "日常",
+    "place": "粉色卧室镜前",
+    "time": "清晨",
+    "season": "不限",
+    "location": "镜前",
+    "state": [
+      "早起"
+    ],
+    "beat": "早起整理东西",
+    "facts": "小粉自己刚扎好头发，左右两个发结高度不一样，正照镜子。",
+    "want": "发现自己的发结一高一低，觉得挺有趣。",
+    "cue": "发现自己的发结一高一低，觉得挺有趣",
+    "tone": "share",
+    "anchors": [
+      "扎",
+      "发结",
+      "头发"
+    ],
+    "branches": [
+      {
+        "id": "ph3_023_a",
+        "label": "要重新扎吗？",
+        "player": "要重新扎吗？",
+        "intent": "ask",
+        "guide": "决定暂时不改"
+      },
+      {
+        "id": "ph3_023_b",
+        "label": "挺俏皮的",
+        "player": "挺俏皮的。",
+        "intent": "praise",
+        "guide": "回应朋友的夸奖"
+      },
+      {
+        "id": "ph3_023_c",
+        "label": "我帮你调一下",
+        "player": "我帮你调一下。",
+        "intent": "decline",
+        "guide": "想保留现在这样"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_024",
+    "theme": 1,
+    "title": "留白的日历",
+    "category": "日常",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "小粉在自己桌上的日历上故意给明天留了一格空白，还没安排活动。",
+    "want": "说想让明天的日程空着。",
+    "cue": "说想让明天的日程空着",
+    "tone": "share",
+    "anchors": [
+      "明天",
+      "日历"
+    ],
+    "branches": [
+      {
+        "id": "ph3_024_a",
+        "label": "想睡到中午？",
+        "player": "想睡到中午？",
+        "intent": "tease",
+        "guide": "不排除这个可能"
+      },
+      {
+        "id": "ph3_024_b",
+        "label": "一起出去玩吧",
+        "player": "一起出去玩吧。",
+        "intent": "decline",
+        "guide": "明天再决定"
+      },
+      {
+        "id": "ph3_024_c",
+        "label": "我也空出来",
+        "player": "我也空出来。",
+        "intent": "near",
+        "guide": "喜欢都有空的默契"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_025",
+    "theme": 1,
+    "title": "睡前的最后一页",
+    "category": "日常",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "小粉打算读完眼前这一页就睡，故事正到有趣的地方，她还在犹豫。",
+    "want": "犹豫要不要再读一页才睡。",
+    "cue": "犹豫要不要再读一页才睡",
+    "tone": "share",
+    "anchors": [
+      "一页",
+      "看书"
+    ],
+    "branches": [
+      {
+        "id": "ph3_025_a",
+        "label": "再看一页嘛",
+        "player": "再看一页嘛。",
+        "intent": "try",
+        "guide": "愿意多看一页"
+      },
+      {
+        "id": "ph3_025_b",
+        "label": "把书给我保管",
+        "player": "把书给我保管。",
+        "intent": "decline",
+        "guide": "想自己决定合书的时间"
+      },
+      {
+        "id": "ph3_025_c",
+        "label": "明天接着看",
+        "player": "明天接着看。",
+        "intent": "rest",
+        "guide": "决定听朋友的明天继续"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_026",
+    "theme": 2,
+    "title": "第一阵凉意",
+    "category": "散步",
+    "place": "湖边木栈道",
+    "time": "黄昏",
+    "season": "秋",
+    "location": "栈道",
+    "state": [
+      "木板"
+    ],
+    "beat": "两人在木栈道上",
+    "facts": "两人走在木栈道上，小粉刚把自己卷起的衣袖放了下来。",
+    "want": "说自己从袖口察觉到了秋凉。",
+    "cue": "说自己从袖口察觉到了秋凉",
+    "tone": "share",
+    "anchors": [
+      "袖",
+      "凉"
+    ],
+    "branches": [
+      {
+        "id": "ph3_026_a",
+        "label": "要回去吗？",
+        "player": "要回去吗？",
+        "intent": "ask",
+        "guide": "仍想再走一段"
+      },
+      {
+        "id": "ph3_026_b",
+        "label": "我也有点冷",
+        "player": "我也有点冷。",
+        "intent": "care",
+        "guide": "提议一起回屋"
+      },
+      {
+        "id": "ph3_026_c",
+        "label": "秋天来得真快",
+        "player": "秋天来得真快。",
+        "intent": "share",
+        "guide": "说一件喜欢秋天的事"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_027",
+    "theme": 2,
+    "title": "桥下的黄叶",
+    "category": "散步",
+    "place": "湖边小木桥",
+    "time": "清晨",
+    "season": "秋",
+    "location": "小木桥",
+    "state": [
+      "跨水木桥",
+      "可见落叶或水纹"
+    ],
+    "beat": "桥下水纹清晰",
+    "facts": "一片黄叶从桥的一侧漂进桥下，还没出来。",
+    "want": "想转到桥另一边看看黄叶会不会漂出来。",
+    "cue": "想转到桥另一边看看黄叶会不会漂出来",
+    "tone": "share",
+    "anchors": [
+      "叶"
+    ],
+    "branches": [
+      {
+        "id": "ph3_027_a",
+        "label": "我去那头看",
+        "player": "我去那头看。",
+        "intent": "offer",
+        "guide": "让朋友帮忙留意"
+      },
+      {
+        "id": "ph3_027_b",
+        "label": "会卡住吗？",
+        "player": "会卡住吗？",
+        "intent": "ask",
+        "guide": "承认不知道，打算等一会儿"
+      },
+      {
+        "id": "ph3_027_c",
+        "label": "走吧别等啦",
+        "player": "走吧别等啦。",
+        "intent": "leave",
+        "guide": "决定不等了"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_028",
+    "theme": 2,
+    "title": "风把刘海吹开了",
+    "category": "散步",
+    "place": "湖岸草坡",
+    "time": "午后",
+    "season": "春",
+    "location": "湖岸草坡",
+    "state": [
+      "湖面开阔",
+      "微风",
+      "水面反光"
+    ],
+    "beat": "开阔的湖面有微风和反光",
+    "facts": "朋友站在身边，小粉的刘海一直被吹到一边。",
+    "want": "抱怨自己刚整理的刘海被风吹乱。",
+    "cue": "抱怨自己刚整理的刘海被风吹乱",
+    "tone": "share",
+    "anchors": [
+      "刘海"
+    ],
+    "branches": [
+      {
+        "id": "ph3_028_a",
+        "label": "这样也好看",
+        "player": "这样也好看。",
+        "intent": "praise",
+        "guide": "被夸了有点不好意思"
+      },
+      {
+        "id": "ph3_028_b",
+        "label": "要我帮你挡风？",
+        "player": "要我帮你挡风？",
+        "intent": "offer",
+        "guide": "想试试躲到朋友身后"
+      },
+      {
+        "id": "ph3_028_c",
+        "label": "换个方向站吧",
+        "player": "换个方向站吧。",
+        "intent": "try",
+        "guide": "愿意转个身"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_029",
+    "theme": 2,
+    "title": "树下的空当",
+    "category": "散步",
+    "place": "樱树下的湖畔小径",
+    "time": "午后",
+    "season": "春",
+    "location": "水岸小径",
+    "state": [
+      "春",
+      "樱花季",
+      "花枝或落瓣",
+      "远水"
+    ],
+    "beat": "春天樱花开了，远处是湖",
+    "facts": "花枝间留出一小块空当，正好能看见远处的湖。",
+    "want": "请朋友也从樱花间的空隙看看湖。",
+    "cue": "请朋友也从樱花间的空隙看看湖",
+    "tone": "share",
+    "anchors": [
+      "湖"
+    ],
+    "branches": [
+      {
+        "id": "ph3_029_a",
+        "label": "让我找找",
+        "player": "让我找找。",
+        "intent": "wait",
+        "guide": "耐心给个视线提示"
+      },
+      {
+        "id": "ph3_029_b",
+        "label": "花更好看",
+        "player": "花更好看。",
+        "intent": "taste",
+        "guide": "说自己偏爱远处的湖"
+      },
+      {
+        "id": "ph3_029_c",
+        "label": "想在这儿停停",
+        "player": "想在这儿停停。",
+        "intent": "near",
+        "guide": "乐意一起停下"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_030",
+    "theme": 2,
+    "title": "石阶的节拍",
+    "category": "散步",
+    "place": "鸟居外侧的石阶",
+    "time": "白天",
+    "season": "春",
+    "location": "鸟居外石阶",
+    "state": [
+      "鸟居",
+      "石阶",
+      "外侧停步"
+    ],
+    "beat": "两人停在鸟居外的石阶上",
+    "facts": "上石阶时小粉的鞋跟敲出了节奏，现在两人停步。",
+    "want": "聊起刚才自己鞋跟在石阶上敲出的节奏。",
+    "cue": "聊起刚才自己鞋跟在石阶上敲出的节奏",
+    "tone": "share",
+    "anchors": [
+      "鞋",
+      "节奏",
+      "拍子"
+    ],
+    "branches": [
+      {
+        "id": "ph3_030_a",
+        "label": "再走两步听听",
+        "player": "再走两步听听。",
+        "intent": "play",
+        "guide": "想试着重复一下"
+      },
+      {
+        "id": "ph3_030_b",
+        "label": "像一小段鼓点",
+        "player": "像一小段鼓点。",
+        "intent": "image",
+        "guide": "顺着鼓点打趣"
+      },
+      {
+        "id": "ph3_030_c",
+        "label": "别吵醒春天",
+        "player": "别吵醒春天。",
+        "intent": "quiet",
+        "guide": "接住玩笑，打算轻一点"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_031",
+    "theme": 2,
+    "title": "等灯亮齐",
+    "category": "散步",
+    "place": "小公园步道",
+    "time": "日落",
+    "season": "夏",
+    "location": "小公园步道",
+    "state": [
+      "天色渐暗",
+      "低路灯已亮",
+      "风凉"
+    ],
+    "beat": "低路灯已亮，晚风有点凉",
+    "facts": "路边近处的灯已经亮起，远处一盏还暗着。",
+    "want": "想留下看看远处那盏灯何时亮。",
+    "cue": "想留下看看远处那盏灯何时亮",
+    "tone": "share",
+    "anchors": [
+      "灯"
+    ],
+    "branches": [
+      {
+        "id": "ph3_031_a",
+        "label": "来猜还要多久",
+        "player": "来猜还要多久。",
+        "intent": "play",
+        "guide": "给出一个短时间猜测"
+      },
+      {
+        "id": "ph3_031_b",
+        "label": "也许它坏了",
+        "player": "也许它坏了。",
+        "intent": "ask",
+        "guide": "不确定，愿意再看看"
+      },
+      {
+        "id": "ph3_031_c",
+        "label": "先回去吧",
+        "player": "先回去吧。",
+        "intent": "leave",
+        "guide": "接受现在离开"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_032",
+    "theme": 2,
+    "title": "早起看露水",
+    "category": "散步",
+    "place": "小公园花架下",
+    "time": "清晨",
+    "season": "夏",
+    "location": "花架",
+    "state": [
+      "早晨"
+    ],
+    "beat": "两人在花架下",
+    "facts": "朋友来之前小粉一直在看花架下叶尖垂着的露珠，露珠还没掉。",
+    "want": "分享自己一早就盯着的那滴露水。",
+    "cue": "分享自己一早就盯着的那滴露水",
+    "tone": "share",
+    "anchors": [
+      "露"
+    ],
+    "branches": [
+      {
+        "id": "ph3_032_a",
+        "label": "想接住它吗？",
+        "player": "想接住它吗？",
+        "intent": "ask",
+        "guide": "只想看着它落下"
+      },
+      {
+        "id": "ph3_032_b",
+        "label": "别眨眼哦",
+        "player": "别眨眼哦。",
+        "intent": "tease",
+        "guide": "承认已经眼酸了"
+      },
+      {
+        "id": "ph3_032_c",
+        "label": "我来替你盯着",
+        "player": "我来替你盯着。",
+        "intent": "offer",
+        "guide": "愿意歇一会儿"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_033",
+    "theme": 2,
+    "title": "窄窄的干路",
+    "category": "散步",
+    "place": "湖畔小径",
+    "time": "午后",
+    "season": "春",
+    "location": "水岸小径",
+    "state": [
+      "远水"
+    ],
+    "beat": "散步时停在湖边小径上",
+    "facts": "刚下过雨，路上只有靠里边一小条路干着，两人都还没踩水。",
+    "want": "提议一前一后走那条干路。",
+    "cue": "提议一前一后走那条干路",
+    "tone": "share",
+    "anchors": [
+      "干",
+      "水洼"
+    ],
+    "branches": [
+      {
+        "id": "ph3_033_a",
+        "label": "你走前面",
+        "player": "你走前面。",
+        "intent": "agree",
+        "guide": "愿意带路"
+      },
+      {
+        "id": "ph3_033_b",
+        "label": "我想踩水",
+        "player": "我想踩水。",
+        "intent": "play",
+        "guide": "不想自己被溅湿，和朋友商量"
+      },
+      {
+        "id": "ph3_033_c",
+        "label": "绕远一点吧",
+        "player": "绕远一点吧。",
+        "intent": "try",
+        "guide": "同意换路线"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_034",
+    "theme": 2,
+    "title": "影子爬上柱子",
+    "category": "散步",
+    "place": "鸟居外侧的石阶",
+    "time": "白天",
+    "season": "秋",
+    "location": "鸟居外石阶",
+    "state": [
+      "鸟居",
+      "石阶",
+      "外侧停步"
+    ],
+    "beat": "两人停在鸟居外的石阶上",
+    "facts": "两人还在鸟居外，树枝的影子落在红柱上，枝条没有碰到柱子。",
+    "want": "指出鸟居柱上像藤蔓的树影。",
+    "cue": "指出鸟居柱上像藤蔓的树影",
+    "tone": "share",
+    "anchors": [
+      "柱",
+      "树影"
+    ],
+    "branches": [
+      {
+        "id": "ph3_034_a",
+        "label": "真缠上去啦？",
+        "player": "真缠上去啦？",
+        "intent": "ask",
+        "guide": "说明只是影子"
+      },
+      {
+        "id": "ph3_034_b",
+        "label": "往旁边挪挪",
+        "player": "往旁边挪挪。",
+        "intent": "try",
+        "guide": "想看看换角度的样子"
+      },
+      {
+        "id": "ph3_034_c",
+        "label": "像画上去的",
+        "player": "像画上去的。",
+        "intent": "image",
+        "guide": "说说这幅画的特点"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_035",
+    "theme": 2,
+    "title": "草坡上的空白",
+    "category": "散步",
+    "place": "湖岸草坡",
+    "time": "午后",
+    "season": "夏",
+    "location": "湖岸草坡",
+    "state": [
+      "湖面开阔",
+      "微风",
+      "水面反光"
+    ],
+    "beat": "开阔的湖面有微风和反光",
+    "facts": "小粉把带来的素描本摊在膝上，湖面还一笔没画。",
+    "want": "承认自己光顾看湖，忘了动笔。",
+    "cue": "承认自己光顾看湖，忘了动笔",
+    "tone": "share",
+    "anchors": [
+      "画",
+      "笔"
+    ],
+    "branches": [
+      {
+        "id": "ph3_035_a",
+        "label": "干脆不画了",
+        "player": "干脆不画了。",
+        "intent": "rest",
+        "guide": "今天愿意只看"
+      },
+      {
+        "id": "ph3_035_b",
+        "label": "先画岸边吧",
+        "player": "先画岸边吧。",
+        "intent": "try",
+        "guide": "接受先从近处下笔"
+      },
+      {
+        "id": "ph3_035_c",
+        "label": "能给我看看吗？",
+        "player": "能给我看看吗？",
+        "intent": "tease",
+        "guide": "打趣现在还是白纸"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_036",
+    "theme": 2,
+    "title": "看花还是看路",
+    "category": "散步",
+    "place": "樱树下的湖畔小径",
+    "time": "午后",
+    "season": "春",
+    "location": "水岸小径",
+    "state": [
+      "春",
+      "樱花季",
+      "花枝或落瓣",
+      "远水"
+    ],
+    "beat": "春天樱花开了，远处是湖",
+    "facts": "小粉仰头看花，发现自己走得越来越慢，没摔跤。",
+    "want": "承认自己一看樱花就迈不动步。",
+    "cue": "承认自己一看樱花就迈不动步",
+    "tone": "share",
+    "anchors": [
+      "花",
+      "走"
+    ],
+    "branches": [
+      {
+        "id": "ph3_036_a",
+        "label": "停下来慢慢看",
+        "player": "停下来慢慢看。",
+        "intent": "wait",
+        "guide": "赞成在原地看花"
+      },
+      {
+        "id": "ph3_036_b",
+        "label": "看路呀",
+        "player": "看路呀。",
+        "intent": "care",
+        "guide": "会留意脚下"
+      },
+      {
+        "id": "ph3_036_c",
+        "label": "要我领着走？",
+        "player": "要我领着走？",
+        "intent": "tease",
+        "guide": "嘴硬地表示能自己走"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_037",
+    "theme": 2,
+    "title": "长椅的两端",
+    "category": "散步",
+    "place": "湖滨步道歇脚处",
+    "time": "傍晚",
+    "season": "冬",
+    "location": "湖滨歇脚位",
+    "state": [
+      "可见空木椅",
+      "慢走"
+    ],
+    "beat": "两人在空木椅旁慢走",
+    "facts": "空椅一端被落日照着，另一端在阴影里，两人都还站着。",
+    "want": "主动选中有阳光的那头，想坐一会儿。",
+    "cue": "主动选中有阳光的那头，想坐一会儿",
+    "tone": "share",
+    "anchors": [
+      "椅",
+      "坐"
+    ],
+    "branches": [
+      {
+        "id": "ph3_037_a",
+        "label": "我也想晒太阳",
+        "player": "我也想晒太阳。",
+        "intent": "near",
+        "guide": "愿意挤一挤分享光照"
+      },
+      {
+        "id": "ph3_037_b",
+        "label": "你怕冷呀？",
+        "player": "你怕冷呀？",
+        "intent": "ask",
+        "guide": "说自己喜欢晒着的感觉"
+      },
+      {
+        "id": "ph3_037_c",
+        "label": "我想继续走",
+        "player": "我想继续走。",
+        "intent": "leave",
+        "guide": "决定陪朋友继续走"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r038",
+    "theme": 2,
+    "title": "夏天的小扇子",
+    "category": "散步",
+    "place": "湖边木栈道",
+    "time": "黄昏",
+    "season": "夏",
+    "location": "栈道",
+    "state": [
+      "木板"
+    ],
+    "beat": "两人在木栈道上",
+    "facts": "小粉自己带了一把折扇，刚才一路摇着，现在把它收在掌心。",
+    "want": "想在栈道上收起自己的扇子，享受从湖上吹来的凉风。",
+    "cue": "想在栈道上收起自己的扇子，享受从湖上吹来的凉风",
+    "tone": "share",
+    "anchors": [
+      "扇"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r038_a",
+        "label": "风够凉了吗？",
+        "player": "风够凉了吗？",
+        "intent": "ask",
+        "guide": "说明自己感觉已经够凉"
+      },
+      {
+        "id": "ph3_r038_b",
+        "label": "借我扇两下",
+        "player": "借我扇两下。",
+        "intent": "offer",
+        "guide": "愿意暂时借给朋友"
+      },
+      {
+        "id": "ph3_r038_c",
+        "label": "我也想吹湖风",
+        "player": "我也想吹湖风。",
+        "intent": "near",
+        "guide": "邀请朋友一起站着吹会儿"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_039",
+    "theme": 2,
+    "title": "迟开的那朵",
+    "category": "散步",
+    "place": "樱树下的湖畔小径",
+    "time": "午后",
+    "season": "春",
+    "location": "水岸小径",
+    "state": [
+      "春",
+      "樱花季",
+      "花枝或落瓣",
+      "远水"
+    ],
+    "beat": "春天樱花开了，远处是湖",
+    "facts": "其他花都开了，小粉留意到枝梢还有一个没开的花苞。",
+    "want": "分享自己偏爱那个迟迟没开的花苞。",
+    "cue": "分享自己偏爱那个迟迟没开的花苞",
+    "tone": "share",
+    "anchors": [
+      "花苞",
+      "花骨朵",
+      "没开"
+    ],
+    "branches": [
+      {
+        "id": "ph3_039_a",
+        "label": "它害羞了吧",
+        "player": "它害羞了吧。",
+        "intent": "image",
+        "guide": "替花苞找个俏皮理由"
+      },
+      {
+        "id": "ph3_039_b",
+        "label": "过几天再来？",
+        "player": "过几天再来？",
+        "intent": "agree",
+        "guide": "想再来看看开花没有"
+      },
+      {
+        "id": "ph3_039_c",
+        "label": "你为什么喜欢？",
+        "player": "你为什么喜欢？",
+        "intent": "taste",
+        "guide": "讲自己喜欢等待的原因"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_040",
+    "theme": 2,
+    "title": "衣摆沾了草籽",
+    "category": "散步",
+    "place": "湖岸草坡",
+    "time": "午后",
+    "season": "秋",
+    "location": "湖岸草坡",
+    "state": [
+      "湖面开阔",
+      "微风",
+      "水面反光"
+    ],
+    "beat": "开阔的湖面有微风和反光",
+    "facts": "小粉自己衣摆上沾着几颗草籽，朋友的衣服上没有。",
+    "want": "低头发现自己衣摆上带了草籽。",
+    "cue": "低头发现自己衣摆上带了草籽",
+    "tone": "share",
+    "anchors": [
+      "草籽",
+      "草种"
+    ],
+    "branches": [
+      {
+        "id": "ph3_040_a",
+        "label": "我帮你摘",
+        "player": "我帮你摘。",
+        "intent": "offer",
+        "guide": "愿意让朋友帮忙"
+      },
+      {
+        "id": "ph3_040_b",
+        "label": "它们想搭便车",
+        "player": "它们想搭便车。",
+        "intent": "image",
+        "guide": "顺着草籽旅行的想象"
+      },
+      {
+        "id": "ph3_040_c",
+        "label": "带回家种吗？",
+        "player": "带回家种吗？",
+        "intent": "decline",
+        "guide": "想把草籽留在这里"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_041",
+    "theme": 2,
+    "title": "栏杆有点冰",
+    "category": "散步",
+    "place": "湖边小木桥",
+    "time": "清晨",
+    "season": "冬",
+    "location": "小木桥",
+    "state": [
+      "跨水木桥",
+      "可见落叶或水纹"
+    ],
+    "beat": "桥下水纹清晰",
+    "facts": "清早小粉刚把手从冰凉的桥栏上收回来，桥下水还流着。",
+    "want": "说自己刚碰到的桥栏特别凉。",
+    "cue": "说自己刚碰到的桥栏特别凉",
+    "tone": "share",
+    "anchors": [
+      "栏",
+      "冰",
+      "凉"
+    ],
+    "branches": [
+      {
+        "id": "ph3_041_a",
+        "label": "把手揣起来",
+        "player": "把手揣起来。",
+        "intent": "care",
+        "guide": "愿意把手揣进兜里"
+      },
+      {
+        "id": "ph3_041_b",
+        "label": "我也摸一下",
+        "player": "我也摸一下。",
+        "intent": "limit",
+        "guide": "提醒朋友会很凉"
+      },
+      {
+        "id": "ph3_041_c",
+        "label": "水结冰了吗？",
+        "player": "水结冰了吗？",
+        "intent": "ask",
+        "guide": "水还在流，没有结冰"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_042",
+    "theme": 2,
+    "title": "弯道以后",
+    "category": "散步",
+    "place": "小公园步道",
+    "time": "日落",
+    "season": "秋",
+    "location": "小公园步道",
+    "state": [
+      "天色渐暗",
+      "低路灯已亮",
+      "风凉"
+    ],
+    "beat": "低路灯已亮，晚风有点凉",
+    "facts": "风把落叶吹过了小路的弯道，小粉没有看见它们停在哪里。",
+    "want": "提议跟过去看看落叶最后停在哪。",
+    "cue": "提议跟过去看看落叶最后停在哪",
+    "tone": "share",
+    "anchors": [
+      "叶"
+    ],
+    "branches": [
+      {
+        "id": "ph3_042_a",
+        "label": "我和你去",
+        "player": "我和你去。",
+        "intent": "agree",
+        "guide": "邀朋友一起慢慢走"
+      },
+      {
+        "id": "ph3_042_b",
+        "label": "它们在赛跑",
+        "player": "它们在赛跑。",
+        "intent": "image",
+        "guide": "顺着落叶比赛的想象"
+      },
+      {
+        "id": "ph3_042_c",
+        "label": "我想留在这",
+        "player": "我想留在这。",
+        "intent": "accept",
+        "guide": "不勉强朋友，也暂时留下"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_043",
+    "theme": 2,
+    "title": "小径上的花香",
+    "category": "散步",
+    "place": "湖畔小径",
+    "time": "午后",
+    "season": "夏",
+    "location": "水岸小径",
+    "state": [
+      "远水"
+    ],
+    "beat": "散步时停在湖边小径上",
+    "facts": "风从湖边吹来淡淡的花香，小粉不知道花在哪里。",
+    "want": "提议循着香味找找花在哪里。",
+    "cue": "提议循着香味找找花在哪里",
+    "tone": "share",
+    "anchors": [
+      "香"
+    ],
+    "branches": [
+      {
+        "id": "ph3_043_a",
+        "label": "往湖边找吧",
+        "player": "往湖边找吧。",
+        "intent": "try",
+        "guide": "赞成先去近水那边看看"
+      },
+      {
+        "id": "ph3_043_b",
+        "label": "我没闻到",
+        "player": "我没闻到。",
+        "intent": "ask",
+        "guide": "形容气味很淡"
+      },
+      {
+        "id": "ph3_043_c",
+        "label": "不找更有趣",
+        "player": "不找更有趣。",
+        "intent": "image",
+        "guide": "愿意把来处留作谜"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_044",
+    "theme": 2,
+    "title": "脚步声的间隙",
+    "category": "散步",
+    "place": "湖边木栈道",
+    "time": "黄昏",
+    "season": "春",
+    "location": "栈道",
+    "state": [
+      "木板"
+    ],
+    "beat": "两人在木栈道上",
+    "facts": "两人刚停下脚步，小粉这才听到水轻拍木板底下的声音。",
+    "want": "请朋友停一会儿听栈道下的水声。",
+    "cue": "请朋友停一会儿听栈道下的水声",
+    "tone": "share",
+    "anchors": [
+      "水声",
+      "水",
+      "听"
+    ],
+    "branches": [
+      {
+        "id": "ph3_044_a",
+        "label": "听见了",
+        "player": "听见了。",
+        "intent": "share",
+        "guide": "分享自己最喜欢哪一声"
+      },
+      {
+        "id": "ph3_044_b",
+        "label": "再走两步呢？",
+        "player": "再走两步呢？",
+        "intent": "try",
+        "guide": "想比较一下脚步声"
+      },
+      {
+        "id": "ph3_044_c",
+        "label": "我们别说话",
+        "player": "我们别说话。",
+        "intent": "quiet",
+        "guide": "简短答应安静"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_045",
+    "theme": 2,
+    "title": "花架下的阴凉",
+    "category": "散步",
+    "place": "小公园花架下",
+    "time": "清晨",
+    "season": "夏",
+    "location": "花架",
+    "state": [
+      "早晨"
+    ],
+    "beat": "两人在花架下",
+    "facts": "一小块阴凉挪到了花架的另一边，两人都还在原地。",
+    "want": "想挪到花架另一头凉快一下。",
+    "cue": "想挪到花架另一头凉快一下",
+    "tone": "share",
+    "anchors": [
+      "阴",
+      "凉",
+      "晒"
+    ],
+    "branches": [
+      {
+        "id": "ph3_045_a",
+        "label": "我也过去",
+        "player": "我也过去。",
+        "intent": "near",
+        "guide": "欢迎朋友一起来"
+      },
+      {
+        "id": "ph3_045_b",
+        "label": "我想晒晒太阳",
+        "player": "我想晒晒太阳。",
+        "intent": "accept",
+        "guide": "尊重朋友选晒太阳"
+      },
+      {
+        "id": "ph3_045_c",
+        "label": "才走两步就累？",
+        "player": "才走两步就累？",
+        "intent": "tease",
+        "guide": "澄清只是怕热"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_046",
+    "theme": 2,
+    "title": "天边最后一抹橙",
+    "category": "散步",
+    "place": "湖滨步道歇脚处",
+    "time": "傍晚",
+    "season": "秋",
+    "location": "湖滨歇脚位",
+    "state": [
+      "可见空木椅",
+      "慢走"
+    ],
+    "beat": "两人在空木椅旁慢走",
+    "facts": "远处的湖面上方有一小条橙色的晚霞，颜色正变淡。",
+    "want": "想给这抹快消失的橙色取名字。",
+    "cue": "想给这抹快消失的橙色取名字",
+    "tone": "share",
+    "anchors": [
+      "橙",
+      "晚霞"
+    ],
+    "branches": [
+      {
+        "id": "ph3_046_a",
+        "label": "叫橘子糖吧",
+        "player": "叫橘子糖吧。",
+        "intent": "play",
+        "guide": "说喜欢这个名字的地方"
+      },
+      {
+        "id": "ph3_046_b",
+        "label": "你来起名",
+        "player": "你来起名。",
+        "intent": "taste",
+        "guide": "自己想一个简短颜色名"
+      },
+      {
+        "id": "ph3_046_c",
+        "label": "看着就好了",
+        "player": "看着就好了。",
+        "intent": "quiet",
+        "guide": "不再坚持取名"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_047",
+    "theme": 2,
+    "title": "花瓣落在鞋尖",
+    "category": "散步",
+    "place": "樱树下的湖畔小径",
+    "time": "午后",
+    "season": "春",
+    "location": "水岸小径",
+    "state": [
+      "春",
+      "樱花季",
+      "花枝或落瓣",
+      "远水"
+    ],
+    "beat": "春天樱花开了，远处是湖",
+    "facts": "一片樱花瓣落在小粉自己的鞋尖上，小粉还没迈步。",
+    "want": "迟疑要不要迈步，怕把自己鞋上的花瓣抖落。",
+    "cue": "迟疑要不要迈步，怕把自己鞋上的花瓣抖落",
+    "tone": "share",
+    "anchors": [
+      "鞋"
+    ],
+    "branches": [
+      {
+        "id": "ph3_047_a",
+        "label": "轻轻走一步",
+        "player": "轻轻走一步。",
+        "intent": "try",
+        "guide": "愿意试着迈一步"
+      },
+      {
+        "id": "ph3_047_b",
+        "label": "伸手接住它",
+        "player": "伸手接住它。",
+        "intent": "offer",
+        "guide": "想先把花瓣接到手里"
+      },
+      {
+        "id": "ph3_047_c",
+        "label": "干脆扎根吧",
+        "player": "干脆扎根吧。",
+        "intent": "tease",
+        "guide": "接住变成树的玩笑"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_048",
+    "theme": 2,
+    "title": "转冷前的约定",
+    "category": "散步",
+    "place": "鸟居外侧的石阶",
+    "time": "白天",
+    "season": "冬",
+    "location": "鸟居外石阶",
+    "state": [
+      "鸟居",
+      "石阶",
+      "外侧停步"
+    ],
+    "beat": "两人停在鸟居外的石阶上",
+    "facts": "风从石阶下吹过来，小粉觉得脸颊发凉，没有下雪。",
+    "want": "说想等下雪时再来鸟居外看石阶。",
+    "cue": "说想等下雪时再来鸟居外看石阶",
+    "tone": "share",
+    "anchors": [
+      "雪"
+    ],
+    "branches": [
+      {
+        "id": "ph3_048_a",
+        "label": "到时一起吧",
+        "player": "到时一起吧。",
+        "intent": "near",
+        "guide": "认真答应未来一起看"
+      },
+      {
+        "id": "ph3_048_b",
+        "label": "现在也好看",
+        "player": "现在也好看。",
+        "intent": "share",
+        "guide": "说出此刻喜欢的细节"
+      },
+      {
+        "id": "ph3_048_c",
+        "label": "会不会打滑？",
+        "player": "会不会打滑？",
+        "intent": "care",
+        "guide": "答应只在安全的地方看"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_049",
+    "theme": 2,
+    "title": "回头多看一眼",
+    "category": "散步",
+    "place": "湖畔小径",
+    "time": "午后",
+    "season": "秋",
+    "location": "水岸小径",
+    "state": [
+      "远水"
+    ],
+    "beat": "散步时停在湖边小径上",
+    "facts": "走过转弯的地方，小粉发现回头看的湖岸和平时走来时不一样。",
+    "want": "邀请朋友回头看看身后的湖岸。",
+    "cue": "邀请朋友回头看看身后的湖岸",
+    "tone": "share",
+    "anchors": [
+      "回头",
+      "身后"
+    ],
+    "branches": [
+      {
+        "id": "ph3_049_a",
+        "label": "哪里不一样？",
+        "player": "哪里不一样？",
+        "intent": "ask",
+        "guide": "具体说视角带来的变化"
+      },
+      {
+        "id": "ph3_049_b",
+        "label": "倒着走回去？",
+        "player": "倒着走回去？",
+        "intent": "decline",
+        "guide": "站定看就好，不倒着走"
+      },
+      {
+        "id": "ph3_049_c",
+        "label": "我喜欢这边",
+        "player": "我喜欢这边。",
+        "intent": "taste",
+        "guide": "分享自己偏爱的角度"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_050",
+    "theme": 2,
+    "title": "影子先到路口",
+    "category": "散步",
+    "place": "小公园步道",
+    "time": "日落",
+    "season": "春",
+    "location": "小公园步道",
+    "state": [
+      "天色渐暗",
+      "低路灯已亮",
+      "风凉"
+    ],
+    "beat": "低路灯已亮，晚风有点凉",
+    "facts": "低灯把小粉的影子拉长，影子伸到前面的路口，两人还在步道上。",
+    "want": "打趣自己的影子比自己先到路口。",
+    "cue": "打趣自己的影子比自己先到路口",
+    "tone": "share",
+    "anchors": [
+      "影"
+    ],
+    "branches": [
+      {
+        "id": "ph3_050_a",
+        "label": "它想早点回去",
+        "player": "它想早点回去。",
+        "intent": "tease",
+        "guide": "自己还想多散会步"
+      },
+      {
+        "id": "ph3_050_b",
+        "label": "我追得上吗？",
+        "player": "我追得上吗？",
+        "intent": "play",
+        "guide": "开玩笑地接受挑战"
+      },
+      {
+        "id": "ph3_050_c",
+        "label": "咱们也回吧",
+        "player": "咱们也回吧。",
+        "intent": "leave",
+        "guide": "愿意一起回去"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_051",
+    "theme": 3,
+    "title": "只许笑一次",
+    "category": "玩笑",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "小粉想给朋友看自己刚想出来的鬼脸，还没开始做。",
+    "want": "先跟朋友约好，看自己做鬼脸只许笑一次。",
+    "cue": "先跟朋友约好，看自己做鬼脸只许笑一次",
+    "tone": "play",
+    "anchors": [
+      "鬼脸"
+    ],
+    "branches": [
+      {
+        "id": "ph3_051_a",
+        "label": "我保证不笑",
+        "player": "我保证不笑。",
+        "intent": "challenge",
+        "guide": "想试试能不能逗笑对方"
+      },
+      {
+        "id": "ph3_051_b",
+        "label": "笑两次呢？",
+        "player": "笑两次呢？",
+        "intent": "tease",
+        "guide": "开玩笑定个很轻的代价"
+      },
+      {
+        "id": "ph3_051_c",
+        "label": "我不想看",
+        "player": "我不想看。",
+        "intent": "stop",
+        "guide": "取消表演，不施压"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_052",
+    "theme": 3,
+    "title": "我的那块饼干",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "桌上有圆形和星星形两块饼干，小粉很想吃星星那块，还没拿。",
+    "want": "抢先说自己想要星星形的饼干。",
+    "cue": "抢先说自己想要星星形的饼干",
+    "tone": "play",
+    "anchors": [
+      "星"
+    ],
+    "branches": [
+      {
+        "id": "ph3_052_a",
+        "label": "我也想要星星",
+        "player": "我也想要星星。",
+        "intent": "near",
+        "guide": "提出掰开一人一半"
+      },
+      {
+        "id": "ph3_052_b",
+        "label": "我拿圆的",
+        "player": "我拿圆的。",
+        "intent": "agree",
+        "guide": "高兴各有所爱"
+      },
+      {
+        "id": "ph3_052_c",
+        "label": "味道有区别吗？",
+        "player": "味道有区别吗？",
+        "intent": "ask",
+        "guide": "没吃过，只偏爱形状"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_053",
+    "theme": 3,
+    "title": "谁先说不行",
+    "category": "玩笑",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "两人准备玩不能说某个词的游戏，小粉想禁掉好字，还没开始。",
+    "want": "提出玩一局不能说好字的游戏。",
+    "cue": "提出玩一局不能说好字的游戏",
+    "tone": "play",
+    "anchors": [
+      "好字",
+      "说好",
+      "说个好",
+      "好这个字"
+    ],
+    "branches": [
+      {
+        "id": "ph3_053_a",
+        "label": "好呀好呀",
+        "player": "好呀好呀。",
+        "intent": "tease",
+        "guide": "逗对方已经说了，但刚才不算"
+      },
+      {
+        "id": "ph3_053_b",
+        "label": "你先开始",
+        "player": "你先开始。",
+        "intent": "play",
+        "guide": "接下挑战，自己不说禁字"
+      },
+      {
+        "id": "ph3_053_c",
+        "label": "换个游戏吧",
+        "player": "换个游戏吧。",
+        "intent": "agree",
+        "guide": "同意换，不强求"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_054",
+    "theme": 3,
+    "title": "糖罐的小圈套",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉把空糖罐盖好了，里面一颗糖都没有，朋友还不知情。",
+    "want": "故意让朋友猜自己手里的糖罐还剩几颗糖，开场不说答案。",
+    "cue": "故意让朋友猜自己手里的糖罐还剩几颗糖，开场不说答案",
+    "tone": "play",
+    "anchors": [
+      "糖"
+    ],
+    "branches": [
+      {
+        "id": "ph3_054_a",
+        "label": "一颗也没了？",
+        "player": "一颗也没了？",
+        "intent": "recall",
+        "guide": "承认猜对了，罐子空了"
+      },
+      {
+        "id": "ph3_054_b",
+        "label": "至少有十颗",
+        "player": "至少有十颗。",
+        "intent": "play",
+        "guide": "揭晓其实没有糖"
+      },
+      {
+        "id": "ph3_054_c",
+        "label": "你先吃一颗吧",
+        "player": "你先吃一颗吧。",
+        "intent": "tease",
+        "guide": "坦白空罐子吃不了"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_055",
+    "theme": 3,
+    "title": "不借的毛毯",
+    "category": "玩笑",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "小粉把自己的小毛毯卷在怀里，今晚想独自裹着。",
+    "want": "先声明今晚这条小毛毯不外借。",
+    "cue": "先声明今晚这条小毛毯不外借",
+    "tone": "play",
+    "anchors": [
+      "毯"
+    ],
+    "branches": [
+      {
+        "id": "ph3_055_a",
+        "label": "就借一小会",
+        "player": "就借一小会。",
+        "intent": "decline",
+        "guide": "坚持今晚留给自己"
+      },
+      {
+        "id": "ph3_055_b",
+        "label": "我去拿另一条",
+        "player": "我去拿另一条。",
+        "intent": "accept",
+        "guide": "同意各自盖自己的"
+      },
+      {
+        "id": "ph3_055_c",
+        "label": "这么宝贝呀？",
+        "player": "这么宝贝呀？",
+        "intent": "taste",
+        "guide": "说说自己喜欢毛毯的原因"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_056",
+    "theme": 3,
+    "title": "纸团投篮",
+    "category": "玩笑",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "小粉用空纸盒当篮筐，刚扔的纸团弹了出来，没进。",
+    "want": "有点不服气地抱怨自己的纸团弹出来了。",
+    "cue": "有点不服气地抱怨自己的纸团弹出来了",
+    "tone": "play",
+    "anchors": [
+      "纸团",
+      "弹"
+    ],
+    "branches": [
+      {
+        "id": "ph3_056_a",
+        "label": "这球不算",
+        "player": "这球不算。",
+        "intent": "tease",
+        "guide": "对判罚有点不服气"
+      },
+      {
+        "id": "ph3_056_b",
+        "label": "再投一次",
+        "player": "再投一次。",
+        "intent": "challenge",
+        "guide": "要再试一次"
+      },
+      {
+        "id": "ph3_056_c",
+        "label": "换我试试",
+        "player": "换我试试。",
+        "intent": "play",
+        "guide": "愿意把下一投让给朋友"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_057",
+    "theme": 3,
+    "title": "反方向的猜拳",
+    "category": "玩笑",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "小粉打算把猜拳规则倒过来，输的人赢，尚未出手。",
+    "want": "提议玩输家获胜的反向猜拳。",
+    "cue": "提议玩输家获胜的反向猜拳",
+    "tone": "play",
+    "anchors": [
+      "猜拳",
+      "石头剪刀布"
+    ],
+    "branches": [
+      {
+        "id": "ph3_057_a",
+        "label": "我出石头",
+        "player": "我出石头。",
+        "intent": "play",
+        "guide": "怀疑朋友故意透露招数，未出拳"
+      },
+      {
+        "id": "ph3_057_b",
+        "label": "平局呢？",
+        "player": "平局呢？",
+        "intent": "ask",
+        "guide": "提出平局就再玩一轮"
+      },
+      {
+        "id": "ph3_057_c",
+        "label": "我怕弄混",
+        "player": "我怕弄混。",
+        "intent": "accept",
+        "guide": "可以改回平常规则"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_058",
+    "theme": 3,
+    "title": "别碰我的刘海",
+    "category": "玩笑",
+    "place": "粉色卧室镜前",
+    "time": "清晨",
+    "season": "不限",
+    "location": "镜前",
+    "state": [
+      "早起"
+    ],
+    "beat": "早起整理东西",
+    "facts": "小粉刚把刘海梳成喜欢的弧度，朋友还没伸手。",
+    "want": "半开玩笑地禁止弄乱自己的刘海。",
+    "cue": "半开玩笑地禁止弄乱自己的刘海",
+    "tone": "play",
+    "anchors": [
+      "刘海"
+    ],
+    "branches": [
+      {
+        "id": "ph3_058_a",
+        "label": "就碰一下呢？",
+        "player": "就碰一下呢？",
+        "intent": "decline",
+        "guide": "这次不许碰"
+      },
+      {
+        "id": "ph3_058_b",
+        "label": "只看不动",
+        "player": "只看不动。",
+        "intent": "agree",
+        "guide": "放心让朋友看"
+      },
+      {
+        "id": "ph3_058_c",
+        "label": "给你打满分",
+        "player": "给你打满分。",
+        "intent": "praise",
+        "guide": "得意接受夸奖"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_059",
+    "theme": 3,
+    "title": "故意慢半拍",
+    "category": "玩笑",
+    "place": "湖边木栈道",
+    "time": "黄昏",
+    "season": "不限",
+    "location": "栈道",
+    "state": [
+      "木板"
+    ],
+    "beat": "两人在木栈道上",
+    "facts": "朋友刚刚故意放慢脚步，小粉跟着又慢了一点，想比赛走得慢。",
+    "want": "提议比一比谁走得更慢。",
+    "cue": "提议比一比谁走得更慢",
+    "tone": "play",
+    "anchors": [
+      "慢"
+    ],
+    "branches": [
+      {
+        "id": "ph3_059_a",
+        "label": "我站着不动",
+        "player": "我站着不动。",
+        "intent": "tease",
+        "guide": "指出不走算犯规"
+      },
+      {
+        "id": "ph3_059_b",
+        "label": "你一定会赢",
+        "player": "你一定会赢。",
+        "intent": "praise",
+        "guide": "接下慢悠悠的夸奖"
+      },
+      {
+        "id": "ph3_059_c",
+        "label": "我想快点回去",
+        "player": "我想快点回去。",
+        "intent": "leave",
+        "guide": "取消比赛一起走"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_060",
+    "theme": 3,
+    "title": "谁的画更圆",
+    "category": "玩笑",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "两人在纸上各画了一个圆，小粉自己的圆歪了一小块。",
+    "want": "嘴硬地替自己画歪的圆找个理由。",
+    "cue": "嘴硬地替自己画歪的圆找个理由",
+    "tone": "play",
+    "anchors": [
+      "圆"
+    ],
+    "branches": [
+      {
+        "id": "ph3_060_a",
+        "label": "是颗土豆吧",
+        "player": "是颗土豆吧。",
+        "intent": "tease",
+        "guide": "顺着土豆的玩笑反驳"
+      },
+      {
+        "id": "ph3_060_b",
+        "label": "要不要用杯底？",
+        "player": "要不要用杯底？",
+        "intent": "decline",
+        "guide": "想凭自己的手画"
+      },
+      {
+        "id": "ph3_060_c",
+        "label": "很有你的风格",
+        "player": "很有你的风格。",
+        "intent": "praise",
+        "guide": "听出打趣仍然接受"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_061",
+    "theme": 3,
+    "title": "最后一张贴纸",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉的贴纸只剩一张小月牙，她舍不得贴掉。",
+    "want": "说自己还不想用掉最后一张月牙贴纸。",
+    "cue": "说自己还不想用掉最后一张月牙贴纸",
+    "tone": "play",
+    "anchors": [
+      "贴纸",
+      "月牙"
+    ],
+    "branches": [
+      {
+        "id": "ph3_061_a",
+        "label": "贴在这里吧",
+        "player": "贴在这里吧。",
+        "intent": "decline",
+        "guide": "现在还要留着"
+      },
+      {
+        "id": "ph3_061_b",
+        "label": "那你藏好",
+        "player": "那你藏好。",
+        "intent": "wait",
+        "guide": "说想把它收在哪里"
+      },
+      {
+        "id": "ph3_061_c",
+        "label": "我用星星换",
+        "player": "我用星星换。",
+        "intent": "taste",
+        "guide": "更喜欢月牙，不换"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r062",
+    "theme": 3,
+    "title": "不许替我拼",
+    "category": "玩笑",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "小粉正独自拼一幅小拼图，拼到了最难的一处，朋友在旁边看，尚未帮助。",
+    "want": "坚定表达拼图想独自完成的意愿。",
+    "cue": "坚定表达拼图想独自完成的意愿",
+    "tone": "play",
+    "anchors": [
+      "拼"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r062_a",
+        "label": "我帮你放一块？",
+        "player": "我帮你放一块？",
+        "intent": "decline",
+        "guide": "拒绝朋友动手，想靠自己拼出来"
+      },
+      {
+        "id": "ph3_r062_b",
+        "label": "那我在旁边看",
+        "player": "那我在旁边看。",
+        "intent": "quiet",
+        "guide": "同意朋友在一旁观看"
+      },
+      {
+        "id": "ph3_r062_c",
+        "label": "遇到困难怎么办",
+        "player": "遇到困难怎么办。",
+        "intent": "ask",
+        "guide": "打算先自己换个方向试"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_063",
+    "theme": 3,
+    "title": "一笔画不完",
+    "category": "玩笑",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉挑战一笔画完一只纸上的小鸟，刚刚不小心提笔了。",
+    "want": "不甘心地承认自己的笔尖离开了纸面。",
+    "cue": "不甘心地承认自己的笔尖离开了纸面",
+    "tone": "play",
+    "anchors": [
+      "提笔",
+      "断",
+      "抬",
+      "离开"
+    ],
+    "branches": [
+      {
+        "id": "ph3_063_a",
+        "label": "我没看见",
+        "player": "我没看见。",
+        "intent": "tease",
+        "guide": "明白朋友在放水"
+      },
+      {
+        "id": "ph3_063_b",
+        "label": "重新画一只",
+        "player": "重新画一只。",
+        "intent": "challenge",
+        "guide": "决定再来一次"
+      },
+      {
+        "id": "ph3_063_c",
+        "label": "这只也很可爱",
+        "player": "这只也很可爱。",
+        "intent": "praise",
+        "guide": "接受夸奖并留下这张画"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_064",
+    "theme": 3,
+    "title": "抢先占个角",
+    "category": "玩笑",
+    "place": "卧室圆地毯旁",
+    "time": "黄昏",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "雨后",
+      "斜照天光",
+      "地毯或摆件"
+    ],
+    "beat": "雨后天光斜照圆地毯",
+    "facts": "小粉看中了圆地毯上一块晒到太阳的地方，正坐着，旁边还有空位。",
+    "want": "宣布自己占到了地毯上最好的位置。",
+    "cue": "宣布自己占到了地毯上最好的位置",
+    "tone": "play",
+    "anchors": [
+      "位置",
+      "地盘",
+      "地毯"
+    ],
+    "branches": [
+      {
+        "id": "ph3_064_a",
+        "label": "我也坐这里",
+        "player": "我也坐这里。",
+        "intent": "near",
+        "guide": "欢迎坐身边空位"
+      },
+      {
+        "id": "ph3_064_b",
+        "label": "凭什么是最好？",
+        "player": "凭什么是最好？",
+        "intent": "ask",
+        "guide": "说自己喜欢晒着的感觉"
+      },
+      {
+        "id": "ph3_064_c",
+        "label": "我要抢走它",
+        "player": "我要抢走它。",
+        "intent": "tease",
+        "guide": "开玩笑守住自己的位置"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r065",
+    "theme": 3,
+    "title": "小小的胜负心",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉和朋友刚玩完一局翻牌游戏，是小粉赢了，她还没收牌。",
+    "want": "有点得意地宣布自己赢了这一局。",
+    "cue": "有点得意地宣布自己赢了这一局",
+    "tone": "play",
+    "anchors": [
+      "赢"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r065_a",
+        "label": "这次算你厉害",
+        "player": "这次算你厉害。",
+        "intent": "praise",
+        "guide": "得意地收下夸奖"
+      },
+      {
+        "id": "ph3_r065_b",
+        "label": "再比一次",
+        "player": "再比一次。",
+        "intent": "challenge",
+        "guide": "接受下一局的挑战"
+      },
+      {
+        "id": "ph3_r065_c",
+        "label": "到这儿吧",
+        "player": "到这儿吧。",
+        "intent": "stop",
+        "guide": "同意结束游戏，准备收牌"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r066",
+    "theme": 3,
+    "title": "只挑最脆的",
+    "category": "玩笑",
+    "place": "粉色房间矮桌旁",
+    "time": "早晨",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "早晨"
+    ],
+    "beat": "早饭时间",
+    "facts": "小粉正从自己的饼干里挑出烤得深一点的几片，喜欢吃脆的。",
+    "want": "说自己偏爱烤得脆的饼干。",
+    "cue": "说自己偏爱烤得脆的饼干",
+    "tone": "play",
+    "anchors": [
+      "饼干"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r066_a",
+        "label": "我喜欢软点的",
+        "player": "我喜欢软点的。",
+        "intent": "taste",
+        "guide": "对比自己更爱脆的口味，不转让饼干"
+      },
+      {
+        "id": "ph3_r066_b",
+        "label": "先给我挑一块",
+        "player": "先给我挑一块。",
+        "intent": "offer",
+        "guide": "想知道朋友偏好哪种口感"
+      },
+      {
+        "id": "ph3_r066_c",
+        "label": "这么喜欢呀？",
+        "player": "这么喜欢呀？",
+        "intent": "tease",
+        "guide": "承认喜欢咬下去的声音"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r067",
+    "theme": 3,
+    "title": "背着手的秘密",
+    "category": "玩笑",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "小粉把手背在身后，双手其实都是空的，想假装有宝贝逗朋友。",
+    "want": "神秘地让朋友猜自己背后藏着什么。",
+    "cue": "神秘地让朋友猜自己背后藏着什么",
+    "tone": "play",
+    "anchors": [
+      "藏",
+      "背后"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r067_a",
+        "label": "是不是空的？",
+        "player": "是不是空的？",
+        "intent": "recall",
+        "guide": "承认朋友猜对了，自己什么也没拿"
+      },
+      {
+        "id": "ph3_r067_b",
+        "label": "一朵花吗？",
+        "player": "一朵花吗？",
+        "intent": "tease",
+        "guide": "揭晓手里什么也没有，开个玩笑"
+      },
+      {
+        "id": "ph3_r067_c",
+        "label": "给我点提示",
+        "player": "给我点提示。",
+        "intent": "play",
+        "guide": "只暗示藏的东西没有重量，不揭谜底"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_068",
+    "theme": 3,
+    "title": "歪歪的纸帽",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉自己折了一顶小纸帽，偏要斜着戴在自己头上。",
+    "want": "问朋友自己这顶斜戴的纸帽怎么样。",
+    "cue": "问朋友自己这顶斜戴的纸帽怎么样",
+    "tone": "play",
+    "anchors": [
+      "纸帽",
+      "帽子"
+    ],
+    "branches": [
+      {
+        "id": "ph3_068_a",
+        "label": "我帮你扶正",
+        "player": "我帮你扶正。",
+        "intent": "decline",
+        "guide": "故意歪戴，不用扶正"
+      },
+      {
+        "id": "ph3_068_b",
+        "label": "像个小船长",
+        "player": "像个小船长。",
+        "intent": "image",
+        "guide": "配合扮演船长"
+      },
+      {
+        "id": "ph3_068_c",
+        "label": "我也要一顶",
+        "player": "我也要一顶。",
+        "intent": "offer",
+        "guide": "愿意教朋友折"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_069",
+    "theme": 3,
+    "title": "从不吃最后一口",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉碗里的布丁还剩最后一小口，她想慢慢吃完。",
+    "want": "承认自己总把最后一口布丁拖很久。",
+    "cue": "承认自己总把最后一口布丁拖很久",
+    "tone": "play",
+    "anchors": [
+      "布丁",
+      "最后一口"
+    ],
+    "branches": [
+      {
+        "id": "ph3_069_a",
+        "label": "不吃就给我",
+        "player": "不吃就给我。",
+        "intent": "decline",
+        "guide": "明说是自己的，自己要吃"
+      },
+      {
+        "id": "ph3_069_b",
+        "label": "那就留一会儿",
+        "player": "那就留一会儿。",
+        "intent": "wait",
+        "guide": "想多享受一会"
+      },
+      {
+        "id": "ph3_069_c",
+        "label": "舍不得呀？",
+        "player": "舍不得呀？",
+        "intent": "ask",
+        "guide": "承认吃完就没有了"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_070",
+    "theme": 3,
+    "title": "闭着眼认颜色",
+    "category": "玩笑",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "小粉正闭着眼，朋友手上的小纸片颜色未知，她想胡猜。",
+    "want": "故意夸口闭着眼也能猜纸片的颜色。",
+    "cue": "故意夸口闭着眼也能猜纸片的颜色",
+    "tone": "play",
+    "anchors": [
+      "闭",
+      "颜色"
+    ],
+    "branches": [
+      {
+        "id": "ph3_070_a",
+        "label": "那你猜呀",
+        "player": "那你猜呀。",
+        "intent": "play",
+        "guide": "随口猜一种颜色，保持猜测"
+      },
+      {
+        "id": "ph3_070_b",
+        "label": "你偷看了吧",
+        "player": "你偷看了吧。",
+        "intent": "tease",
+        "guide": "否认偷看，强调靠运气"
+      },
+      {
+        "id": "ph3_070_c",
+        "label": "我还没准备好",
+        "player": "我还没准备好。",
+        "intent": "wait",
+        "guide": "愿意等着不睁眼"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_071",
+    "theme": 3,
+    "title": "不想当裁判",
+    "category": "玩笑",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "两人打算玩纸飞机比赛，小粉不愿只当裁判，也想扔自己的飞机。",
+    "want": "表示自己要参赛，不愿只当裁判。",
+    "cue": "表示自己要参赛，不愿只当裁判",
+    "tone": "play",
+    "anchors": [
+      "裁判",
+      "参赛"
+    ],
+    "branches": [
+      {
+        "id": "ph3_071_a",
+        "label": "一起比吧",
+        "player": "一起比吧。",
+        "intent": "challenge",
+        "guide": "接下比赛邀请"
+      },
+      {
+        "id": "ph3_071_b",
+        "label": "谁来判输赢？",
+        "player": "谁来判输赢？",
+        "intent": "ask",
+        "guide": "提出两人看落点远近"
+      },
+      {
+        "id": "ph3_071_c",
+        "label": "我让你赢",
+        "player": "我让你赢。",
+        "intent": "decline",
+        "guide": "拒绝让分，想靠自己"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_072",
+    "theme": 3,
+    "title": "名字念反了",
+    "category": "玩笑",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "小粉刚试着把自己的名字倒着念，觉得很滑稽。",
+    "want": "调皮地问朋友把小粉的名字倒过来是什么。",
+    "cue": "调皮地问朋友把小粉的名字倒过来是什么",
+    "tone": "play",
+    "anchors": [
+      "倒",
+      "反"
+    ],
+    "branches": [
+      {
+        "id": "ph3_072_a",
+        "label": "粉小？",
+        "player": "粉小？",
+        "intent": "recall",
+        "guide": "承认朋友念对了"
+      },
+      {
+        "id": "ph3_072_b",
+        "label": "还是原来好听",
+        "player": "还是原来好听。",
+        "intent": "taste",
+        "guide": "同意保留原来的名字"
+      },
+      {
+        "id": "ph3_072_c",
+        "label": "以后这么叫你",
+        "player": "以后这么叫你。",
+        "intent": "limit",
+        "guide": "只接受偶尔开玩笑"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_073",
+    "theme": 3,
+    "title": "软糖的颜色",
+    "category": "玩笑",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉有几颗颜色不同的软糖，没尝过味道，先挑中了绿色那颗。",
+    "want": "说起自己挑软糖先看颜色的毛病。",
+    "cue": "说起自己挑软糖先看颜色的毛病",
+    "tone": "play",
+    "anchors": [
+      "软糖",
+      "颜色"
+    ],
+    "branches": [
+      {
+        "id": "ph3_073_a",
+        "label": "绿色什么味？",
+        "player": "绿色什么味？",
+        "intent": "ask",
+        "guide": "还没尝只能猜"
+      },
+      {
+        "id": "ph3_073_b",
+        "label": "我选红色的",
+        "player": "我选红色的。",
+        "intent": "agree",
+        "guide": "把红色留给朋友"
+      },
+      {
+        "id": "ph3_073_c",
+        "label": "我以为你选粉色",
+        "player": "我以为你选粉色。",
+        "intent": "tease",
+        "guide": "今天偏爱绿色"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_074",
+    "theme": 3,
+    "title": "挠痒的玩笑",
+    "category": "玩笑",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "小粉手里有一根画画用的干净软毛笔，只是晃动它，没有碰朋友。",
+    "want": "假装要拿软毛笔逗朋友玩，先询问意愿。",
+    "cue": "假装要拿软毛笔逗朋友玩，先询问意愿",
+    "tone": "play",
+    "anchors": [
+      "笔"
+    ],
+    "branches": [
+      {
+        "id": "ph3_074_a",
+        "label": "千万别碰我",
+        "player": "千万别碰我。",
+        "intent": "stop",
+        "guide": "立即收起念头，不再碰对方"
+      },
+      {
+        "id": "ph3_074_b",
+        "label": "我才不怕呢",
+        "player": "我才不怕呢。",
+        "intent": "challenge",
+        "guide": "打趣朋友嘴硬，不直接触碰"
+      },
+      {
+        "id": "ph3_074_c",
+        "label": "拿去画画吧",
+        "player": "拿去画画吧。",
+        "intent": "agree",
+        "guide": "同意用笔画画"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_075",
+    "theme": 3,
+    "title": "输给自己",
+    "category": "玩笑",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉刚和自己下了一局棋，左右两边都是自己下的，没有对手。",
+    "want": "开玩笑地说自己下棋输给了自己。",
+    "cue": "开玩笑地说自己下棋输给了自己",
+    "tone": "play",
+    "anchors": [
+      "棋",
+      "输给自己"
+    ],
+    "branches": [
+      {
+        "id": "ph3_075_a",
+        "label": "那你也赢啦",
+        "player": "那你也赢啦。",
+        "intent": "tease",
+        "guide": "反应过来还有赢的一面"
+      },
+      {
+        "id": "ph3_075_b",
+        "label": "我来陪你下",
+        "player": "我来陪你下。",
+        "intent": "play",
+        "guide": "愿意和朋友另开一局"
+      },
+      {
+        "id": "ph3_075_c",
+        "label": "哪边赢了？",
+        "player": "哪边赢了？",
+        "intent": "ask",
+        "guide": "说明自己下的白棋赢了"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_076",
+    "theme": 4,
+    "title": "听得出脚步",
+    "category": "默契",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "朋友刚走到窗边，小粉在转身前听脚步就认出来了。",
+    "want": "有点得意地说没回头就认出了朋友的脚步。",
+    "cue": "有点得意地说没回头就认出了朋友的脚步",
+    "tone": "near",
+    "anchors": [
+      "脚步"
+    ],
+    "branches": [
+      {
+        "id": "ph3_076_a",
+        "label": "怎么认出来的？",
+        "player": "怎么认出来的？",
+        "intent": "ask",
+        "guide": "从脚步节奏说起"
+      },
+      {
+        "id": "ph3_076_b",
+        "label": "下次我踮着脚",
+        "player": "下次我踮着脚。",
+        "intent": "tease",
+        "guide": "想和朋友再比一次"
+      },
+      {
+        "id": "ph3_076_c",
+        "label": "是我回来啦",
+        "player": "是我回来啦。",
+        "intent": "near",
+        "guide": "自然欢迎朋友回来"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_077",
+    "theme": 4,
+    "title": "自己的心事",
+    "category": "默契",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "两人并排坐在床沿，小粉有一点没有理清的心事，不涉及别人。",
+    "want": "坦白自己现在只想让朋友坐一会儿，暂时不想讲原因。",
+    "cue": "坦白自己现在只想让朋友坐一会儿，暂时不想讲原因",
+    "tone": "near",
+    "anchors": [
+      "坐",
+      "陪"
+    ],
+    "branches": [
+      {
+        "id": "ph3_077_a",
+        "label": "我就在这儿",
+        "player": "我就在这儿。",
+        "intent": "near",
+        "guide": "接受陪伴，简短表达安心"
+      },
+      {
+        "id": "ph3_077_b",
+        "label": "想说了再说",
+        "player": "想说了再说。",
+        "intent": "wait",
+        "guide": "想等自己理清楚"
+      },
+      {
+        "id": "ph3_077_c",
+        "label": "我先出去一下",
+        "player": "我先出去一下。",
+        "intent": "leave",
+        "guide": "接受短暂离开，不挽留施压"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_078",
+    "theme": 4,
+    "title": "一起翻过去",
+    "category": "默契",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "两人正看同一本图册，小粉已看完这页，不知道朋友读完没有。",
+    "want": "主动问能不能一起翻到下一页。",
+    "cue": "主动问能不能一起翻到下一页",
+    "tone": "near",
+    "anchors": [
+      "翻"
+    ],
+    "branches": [
+      {
+        "id": "ph3_078_a",
+        "label": "再等我一下",
+        "player": "再等我一下。",
+        "intent": "wait",
+        "guide": "愿意停在这一页"
+      },
+      {
+        "id": "ph3_078_b",
+        "label": "翻吧",
+        "player": "翻吧。",
+        "intent": "agree",
+        "guide": "表示要往下翻"
+      },
+      {
+        "id": "ph3_078_c",
+        "label": "这页你喜欢吗？",
+        "player": "这页你喜欢吗？",
+        "intent": "taste",
+        "guide": "说出喜欢画面的原因"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_079",
+    "theme": 4,
+    "title": "想见就说",
+    "category": "默契",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "朋友已经来到窗边，小粉今天独处时几次想见朋友。",
+    "want": "直接承认今天有点想念眼前的朋友。",
+    "cue": "直接承认今天有点想念眼前的朋友",
+    "tone": "near",
+    "anchors": [
+      "想你",
+      "想见",
+      "想念"
+    ],
+    "branches": [
+      {
+        "id": "ph3_079_a",
+        "label": "我也想你",
+        "player": "我也想你。",
+        "intent": "near",
+        "guide": "回应相互想念的喜悦"
+      },
+      {
+        "id": "ph3_079_b",
+        "label": "有多想呀？",
+        "player": "有多想呀？",
+        "intent": "tease",
+        "guide": "俏皮地说明想念的程度"
+      },
+      {
+        "id": "ph3_079_c",
+        "label": "今天能陪你一会",
+        "player": "今天能陪你一会。",
+        "intent": "accept",
+        "guide": "说想一起做的安静小事"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_080",
+    "theme": 4,
+    "title": "折痕还在",
+    "category": "默契",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉从自己的书里翻出一只展开过又折好的纸船，折痕还在。",
+    "want": "展示纸船，问朋友还记不记得它。",
+    "cue": "展示纸船，问朋友还记不记得它",
+    "tone": "near",
+    "anchors": [
+      "纸船"
+    ],
+    "branches": [
+      {
+        "id": "ph3_080_a",
+        "label": "是我折的吗？",
+        "player": "是我折的吗？",
+        "intent": "recall",
+        "guide": "确认是朋友折的，自己收藏"
+      },
+      {
+        "id": "ph3_080_b",
+        "label": "你一直留着呀？",
+        "player": "你一直留着呀？",
+        "intent": "near",
+        "guide": "说舍不得丢"
+      },
+      {
+        "id": "ph3_080_c",
+        "label": "再折一只吧",
+        "player": "再折一只吧。",
+        "intent": "try",
+        "guide": "愿意这次亲手学着折"
+      }
+    ],
+    "memory": "只在本篇，上次两人在这张书桌前，朋友为小粉折了一只白纸船，小粉把它夹进了自己的书里。"
+  },
+  {
+    "id": "ph3_081",
+    "theme": 4,
+    "title": "并肩的速度",
+    "category": "默契",
+    "place": "湖畔小径",
+    "time": "午后",
+    "season": "不限",
+    "location": "水岸小径",
+    "state": [
+      "远水"
+    ],
+    "beat": "散步时停在湖边小径上",
+    "facts": "两人没有商量过，现在散步的步子恰好一样快。",
+    "want": "发现两人不约而同走在同一个节拍上。",
+    "cue": "发现两人不约而同走在同一个节拍上",
+    "tone": "near",
+    "anchors": [
+      "步",
+      "节奏",
+      "同步"
+    ],
+    "branches": [
+      {
+        "id": "ph3_081_a",
+        "label": "我在配合你",
+        "player": "我在配合你。",
+        "intent": "tease",
+        "guide": "打趣朋友很会配合"
+      },
+      {
+        "id": "ph3_081_b",
+        "label": "你想走快点吗？",
+        "player": "你想走快点吗？",
+        "intent": "taste",
+        "guide": "喜欢现在的速度"
+      },
+      {
+        "id": "ph3_081_c",
+        "label": "就这样慢慢走",
+        "player": "就这样慢慢走。",
+        "intent": "near",
+        "guide": "想和朋友把这段路走长点"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r082",
+    "theme": 4,
+    "title": "只牵一会儿",
+    "category": "默契",
+    "place": "湖边木栈道",
+    "time": "黄昏",
+    "season": "春",
+    "location": "栈道",
+    "state": [
+      "木板"
+    ],
+    "beat": "两人在木栈道上",
+    "facts": "两人并肩散步，小粉想主动牵手，现在还没牵上。",
+    "want": "小粉主动提出想牵一会儿朋友的手，疑问句要用问号。",
+    "cue": "小粉主动提出想牵一会儿朋友的手，疑问句要用问号",
+    "tone": "near",
+    "anchors": [
+      "牵手",
+      "手"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r082_a",
+        "label": "把手给我吧",
+        "player": "把手给我吧。",
+        "intent": "near",
+        "guide": "高兴地准备伸出自己的手"
+      },
+      {
+        "id": "ph3_r082_b",
+        "label": "今天不太想",
+        "player": "今天不太想。",
+        "intent": "stop",
+        "guide": "尊重拒绝不触碰，直接表示不用勉强对方，别用那或好吧起头"
+      },
+      {
+        "id": "ph3_r082_c",
+        "label": "你手冷吗？",
+        "player": "你手冷吗？",
+        "intent": "ask",
+        "guide": "手不冷，单纯想靠近朋友"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_083",
+    "theme": 4,
+    "title": "纸上的两个名字",
+    "category": "默契",
+    "place": "粉色房间的小桌前",
+    "time": "白天",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在小桌前",
+    "facts": "小粉在一张纸上试着并排写下两个人的名字，没写别的。",
+    "want": "把写在一起的两个名字给朋友看，不编造朋友姓名。",
+    "cue": "把写在一起的两个名字给朋友看，不编造朋友姓名",
+    "tone": "near",
+    "anchors": [
+      "名字",
+      "名儿"
+    ],
+    "branches": [
+      {
+        "id": "ph3_083_a",
+        "label": "怎么写在一起？",
+        "player": "怎么写在一起？",
+        "intent": "ask",
+        "guide": "想看看两个名字并排的样子"
+      },
+      {
+        "id": "ph3_083_b",
+        "label": "我也写一次",
+        "player": "我也写一次。",
+        "intent": "offer",
+        "guide": "愿意腾出纸面"
+      },
+      {
+        "id": "ph3_083_c",
+        "label": "字挺好看",
+        "player": "字挺好看。",
+        "intent": "praise",
+        "guide": "接住对自己字迹的夸奖"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_084",
+    "theme": 4,
+    "title": "走过头的弯",
+    "category": "默契",
+    "place": "湖畔小径",
+    "time": "午后",
+    "season": "春",
+    "location": "水岸小径",
+    "state": [
+      "远水"
+    ],
+    "beat": "散步时停在湖边小径上",
+    "facts": "小粉在小径拐弯的地方停下，认出这里是那次走过头的位置。",
+    "want": "问朋友还记不记得一起错过的这个弯。",
+    "cue": "问朋友还记不记得一起错过的这个弯",
+    "tone": "near",
+    "anchors": [
+      "弯",
+      "拐"
+    ],
+    "branches": [
+      {
+        "id": "ph3_084_a",
+        "label": "那天聊得太开心",
+        "player": "那天聊得太开心。",
+        "intent": "recall",
+        "guide": "承认只顾聊天忘了转弯"
+      },
+      {
+        "id": "ph3_084_b",
+        "label": "这次我提醒你",
+        "player": "这次我提醒你。",
+        "intent": "agree",
+        "guide": "接受提醒"
+      },
+      {
+        "id": "ph3_084_c",
+        "label": "再多走一段吧",
+        "player": "再多走一段吧。",
+        "intent": "near",
+        "guide": "愿意这次故意绕远"
+      }
+    ],
+    "memory": "仅此篇，上回两人在这条小径上聊得入神，一起错过了拐弯，不得添加具体聊天内容。"
+  },
+  {
+    "id": "ph3_r085",
+    "theme": 4,
+    "title": "说给你听的趣事",
+    "category": "默契",
+    "place": "湖滨步道歇脚处",
+    "time": "傍晚",
+    "season": "不限",
+    "location": "湖滨歇脚位",
+    "state": [
+      "可见空木椅",
+      "慢走"
+    ],
+    "beat": "两人在空木椅旁慢走",
+    "facts": "两人还站着，想起今天的小趣事，小粉主动邀朋友在空椅上聊会儿。",
+    "want": "主动邀请朋友在长椅上坐下，说有趣事想和对方聊。",
+    "cue": "主动邀请朋友在长椅上坐下，说有趣事想和对方聊",
+    "tone": "near",
+    "anchors": [
+      "坐",
+      "椅"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r085_a",
+        "label": "我想听",
+        "player": "我想听。",
+        "intent": "near",
+        "guide": "说自己正想找个愿意听的人"
+      },
+      {
+        "id": "ph3_r085_b",
+        "label": "边走边说吧",
+        "player": "边走边说吧。",
+        "intent": "accept",
+        "guide": "乐意走着聊，直接肯定朋友的好主意，别用那或好吧开头"
+      },
+      {
+        "id": "ph3_r085_c",
+        "label": "我有点累了",
+        "player": "我有点累了。",
+        "intent": "rest",
+        "guide": "愿意先休息一下，不催朋友"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_086",
+    "theme": 4,
+    "title": "借一会儿肩膀",
+    "category": "默契",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "小粉坐在床沿，朋友坐在旁边，小粉还没靠过去。",
+    "want": "问能不能暂时靠一靠朋友的肩膀。",
+    "cue": "问能不能暂时靠一靠朋友的肩膀",
+    "tone": "near",
+    "anchors": [
+      "肩",
+      "靠"
+    ],
+    "branches": [
+      {
+        "id": "ph3_086_a",
+        "label": "可以呀",
+        "player": "可以呀。",
+        "intent": "near",
+        "guide": "自然回应许可，不代替对方动作"
+      },
+      {
+        "id": "ph3_086_b",
+        "label": "我肩膀有点酸",
+        "player": "我肩膀有点酸。",
+        "intent": "care",
+        "guide": "不靠过去，关心对方"
+      },
+      {
+        "id": "ph3_086_c",
+        "label": "困了吗？",
+        "player": "困了吗？",
+        "intent": "ask",
+        "guide": "有点困也想亲近"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_087",
+    "theme": 4,
+    "title": "留给你的那半",
+    "category": "默契",
+    "place": "粉色房间矮桌旁",
+    "time": "早晨",
+    "season": "不限",
+    "location": "矮桌",
+    "state": [
+      "早晨"
+    ],
+    "beat": "早饭时间",
+    "facts": "小粉把自己的小面包掰成两半，给朋友留下较大的一半，还没递过去。",
+    "want": "告诉朋友面包大的一半是特地留给对方的。",
+    "cue": "告诉朋友面包大的一半是特地留给对方的",
+    "tone": "near",
+    "anchors": [
+      "面包",
+      "一半"
+    ],
+    "branches": [
+      {
+        "id": "ph3_087_a",
+        "label": "你吃大的吧",
+        "player": "你吃大的吧。",
+        "intent": "decline",
+        "guide": "坚持大的一半让给朋友"
+      },
+      {
+        "id": "ph3_087_b",
+        "label": "一起吃",
+        "player": "一起吃。",
+        "intent": "agree",
+        "guide": "想同时开吃"
+      },
+      {
+        "id": "ph3_087_c",
+        "label": "你怎么知道我饿",
+        "player": "你怎么知道我饿。",
+        "intent": "tease",
+        "guide": "承认只是碰巧猜中"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_088",
+    "theme": 4,
+    "title": "同一朵云的两种看法",
+    "category": "默契",
+    "place": "湖岸草坡",
+    "time": "午后",
+    "season": "夏",
+    "location": "湖岸草坡",
+    "state": [
+      "湖面开阔",
+      "微风",
+      "水面反光"
+    ],
+    "beat": "开阔的湖面有微风和反光",
+    "facts": "两人仰头看天上轮廓特别的云，小粉还没说它像什么。",
+    "want": "提议两人一起说出云像什么，看想法是否一样。",
+    "cue": "提议两人一起说出云像什么，看想法是否一样",
+    "tone": "near",
+    "anchors": [
+      "云"
+    ],
+    "branches": [
+      {
+        "id": "ph3_088_a",
+        "label": "我觉得像小船",
+        "player": "我觉得像小船。",
+        "intent": "image",
+        "guide": "说自己的联想，回应船的说法"
+      },
+      {
+        "id": "ph3_088_b",
+        "label": "你先说",
+        "player": "你先说。",
+        "intent": "taste",
+        "guide": "自己先说一种具体形状"
+      },
+      {
+        "id": "ph3_088_c",
+        "label": "我想再看一会",
+        "player": "我想再看一会。",
+        "intent": "wait",
+        "guide": "给朋友时间慢慢看"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_089",
+    "theme": 4,
+    "title": "和好的信号",
+    "category": "默契",
+    "place": "粉色房间的地毯上",
+    "time": "午后",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "玩耍"
+    ],
+    "beat": "两人坐在地毯上",
+    "facts": "小粉刚刚输了小游戏，闹了半分钟别扭，现在主动伸出小指。",
+    "want": "主动示好，说明自己不再生气，想拉钩和好。",
+    "cue": "主动示好，说明自己不再生气，想拉钩和好",
+    "tone": "near",
+    "anchors": [
+      "和好",
+      "拉钩",
+      "勾",
+      "不气",
+      "不生气"
+    ],
+    "branches": [
+      {
+        "id": "ph3_089_a",
+        "label": "拉钩吧",
+        "player": "拉钩吧。",
+        "intent": "near",
+        "guide": "接受和好"
+      },
+      {
+        "id": "ph3_089_b",
+        "label": "刚才真生气了？",
+        "player": "刚才真生气了？",
+        "intent": "ask",
+        "guide": "承认有一点不服输"
+      },
+      {
+        "id": "ph3_089_c",
+        "label": "下局我让你",
+        "player": "下局我让你。",
+        "intent": "decline",
+        "guide": "不用放水，想公平再比"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_090",
+    "theme": 4,
+    "title": "再待五分钟",
+    "category": "默契",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "朋友正准备离开，小粉舍不得，知道朋友可以自己决定。",
+    "want": "直接请求朋友再留五分钟。",
+    "cue": "直接请求朋友再留五分钟",
+    "tone": "near",
+    "anchors": [
+      "五分钟",
+      "五分"
+    ],
+    "branches": [
+      {
+        "id": "ph3_090_a",
+        "label": "那就五分钟",
+        "player": "那就五分钟。",
+        "intent": "agree",
+        "guide": "珍惜这点时间，不再加码"
+      },
+      {
+        "id": "ph3_090_b",
+        "label": "今天得走了",
+        "player": "今天得走了。",
+        "intent": "leave",
+        "guide": "好好道别，不施压"
+      },
+      {
+        "id": "ph3_090_c",
+        "label": "想干什么呀？",
+        "player": "想干什么呀？",
+        "intent": "ask",
+        "guide": "说一件五分钟能一起做的事"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_091",
+    "theme": 4,
+    "title": "你留的那张画",
+    "category": "默契",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉正在把一张画着小屋的纸抚平，画角有细小的折痕。",
+    "want": "说起仍珍惜朋友画给自己的那幅小屋图。",
+    "cue": "说起仍珍惜朋友画给自己的那幅小屋图",
+    "tone": "near",
+    "anchors": [
+      "画",
+      "小屋"
+    ],
+    "branches": [
+      {
+        "id": "ph3_091_a",
+        "label": "还记得我画的？",
+        "player": "还记得我画的？",
+        "intent": "recall",
+        "guide": "确认作者是朋友"
+      },
+      {
+        "id": "ph3_091_b",
+        "label": "要不要重画？",
+        "player": "要不要重画？",
+        "intent": "decline",
+        "guide": "还是喜欢眼前这张"
+      },
+      {
+        "id": "ph3_091_c",
+        "label": "喜欢哪里？",
+        "player": "喜欢哪里？",
+        "intent": "taste",
+        "guide": "指出画里自己最喜欢的小屋细节"
+      }
+    ],
+    "memory": "仅本篇，朋友上回在书桌旁画了小屋和圆窗，把画送给小粉。"
+  },
+  {
+    "id": "ph3_092",
+    "theme": 4,
+    "title": "没说出口的谢谢",
+    "category": "默契",
+    "place": "粉色房间窗边",
+    "time": "午后",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "白天"
+    ],
+    "beat": "两人在窗边",
+    "facts": "朋友刚才安静陪小粉坐了一阵，小粉的心情好多了。",
+    "want": "感谢刚才这段安静的陪伴。",
+    "cue": "感谢刚才这段安静的陪伴",
+    "tone": "near",
+    "anchors": [
+      "谢谢",
+      "谢",
+      "陪"
+    ],
+    "branches": [
+      {
+        "id": "ph3_092_a",
+        "label": "我什么也没做",
+        "player": "我什么也没做。",
+        "intent": "near",
+        "guide": "说陪在旁边已经很有用"
+      },
+      {
+        "id": "ph3_092_b",
+        "label": "心情好些了吗？",
+        "player": "心情好些了吗？",
+        "intent": "ask",
+        "guide": "明确说有所好转"
+      },
+      {
+        "id": "ph3_092_c",
+        "label": "以后也可以找我",
+        "player": "以后也可以找我。",
+        "intent": "accept",
+        "guide": "想下次主动开口"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_093",
+    "theme": 4,
+    "title": "约好春天见",
+    "category": "默契",
+    "place": "鸟居外侧的石阶",
+    "time": "白天",
+    "season": "秋",
+    "location": "鸟居外石阶",
+    "state": [
+      "鸟居",
+      "石阶",
+      "外侧停步"
+    ],
+    "beat": "两人停在鸟居外的石阶上",
+    "facts": "眼前鸟居外的树叶变黄了，小粉想和朋友在春天再来一次。",
+    "want": "主动邀请对方来年春天再一起走到这里。",
+    "cue": "主动邀请对方来年春天再一起走到这里",
+    "tone": "near",
+    "anchors": [
+      "春"
+    ],
+    "branches": [
+      {
+        "id": "ph3_093_a",
+        "label": "我记住了",
+        "player": "我记住了。",
+        "intent": "near",
+        "guide": "表达期待"
+      },
+      {
+        "id": "ph3_093_b",
+        "label": "为什么是春天？",
+        "player": "为什么是春天？",
+        "intent": "taste",
+        "guide": "说想和朋友看的春天景色"
+      },
+      {
+        "id": "ph3_093_c",
+        "label": "到时候再说吧",
+        "player": "到时候再说吧。",
+        "intent": "accept",
+        "guide": "不强求承诺"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_094",
+    "theme": 4,
+    "title": "听我念几行",
+    "category": "默契",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "小粉手边放着翻开的书，刚读到有意思的段落，还没读出声。",
+    "want": "主动问朋友愿不愿听自己念一小段书。",
+    "cue": "主动问朋友愿不愿听自己念一小段书",
+    "tone": "near",
+    "anchors": [
+      "念",
+      "读"
+    ],
+    "branches": [
+      {
+        "id": "ph3_094_a",
+        "label": "好，念给我听",
+        "player": "好，念给我听。",
+        "intent": "near",
+        "guide": "准备开始，不引用书中文字"
+      },
+      {
+        "id": "ph3_094_b",
+        "label": "我想自己看",
+        "player": "我想自己看。",
+        "intent": "accept",
+        "guide": "愿意把书稍后借给朋友"
+      },
+      {
+        "id": "ph3_094_c",
+        "label": "轻一点哦",
+        "player": "轻一点哦。",
+        "intent": "quiet",
+        "guide": "答应放低声音"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_095",
+    "theme": 4,
+    "title": "交换座位",
+    "category": "默契",
+    "place": "湖滨步道歇脚处",
+    "time": "傍晚",
+    "season": "春",
+    "location": "湖滨歇脚位",
+    "state": [
+      "可见空木椅",
+      "慢走"
+    ],
+    "beat": "两人在空木椅旁慢走",
+    "facts": "小粉站在空长椅旁，想让朋友今天先选靠湖的那一头。",
+    "want": "邀请朋友先选长椅上的位置。",
+    "cue": "邀请朋友先选长椅上的位置",
+    "tone": "near",
+    "anchors": [
+      "选",
+      "坐"
+    ],
+    "branches": [
+      {
+        "id": "ph3_095_a",
+        "label": "我要靠湖那边",
+        "player": "我要靠湖那边。",
+        "intent": "agree",
+        "guide": "把朋友选的位置让出来"
+      },
+      {
+        "id": "ph3_095_b",
+        "label": "你先选吧",
+        "player": "你先选吧。",
+        "intent": "taste",
+        "guide": "自己选靠湖的一端"
+      },
+      {
+        "id": "ph3_095_c",
+        "label": "我们坐近一点",
+        "player": "我们坐近一点。",
+        "intent": "near",
+        "guide": "喜欢挨着坐的主意"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_096",
+    "theme": 4,
+    "title": "写歪的那一笔",
+    "category": "默契",
+    "place": "粉色房间的书桌",
+    "time": "午后",
+    "season": "不限",
+    "location": "书桌",
+    "state": [
+      "安静",
+      "规律轻响"
+    ],
+    "beat": "小钟在安静的书桌旁轻响",
+    "facts": "小粉在旧纸条上看到一颗歪掉的星星，忍不住想笑。",
+    "want": "指着纸条上的歪星星问朋友还记不记得。",
+    "cue": "指着纸条上的歪星星问朋友还记不记得",
+    "tone": "near",
+    "anchors": [
+      "星"
+    ],
+    "branches": [
+      {
+        "id": "ph3_096_a",
+        "label": "是你画的吧？",
+        "player": "是你画的吧？",
+        "intent": "recall",
+        "guide": "承认星星是自己画的"
+      },
+      {
+        "id": "ph3_096_b",
+        "label": "纸条谁写的？",
+        "player": "纸条谁写的？",
+        "intent": "recall",
+        "guide": "说明文字是朋友写的"
+      },
+      {
+        "id": "ph3_096_c",
+        "label": "再画一颗呢？",
+        "player": "再画一颗呢？",
+        "intent": "play",
+        "guide": "想在旁边添一颗"
+      }
+    ],
+    "memory": "只在本篇，纸条上的字是朋友写的，小粉在旁边画了颗五角星。不要补写纸条具体内容。"
+  },
+  {
+    "id": "ph3_097",
+    "theme": 4,
+    "title": "靠近一点听",
+    "category": "默契",
+    "place": "小公园花架下",
+    "time": "清晨",
+    "season": "夏",
+    "location": "花架",
+    "state": [
+      "早晨"
+    ],
+    "beat": "两人在花架下",
+    "facts": "两人在花架下，小粉想小声说一句自己很喜欢和朋友散步，尚未开口。",
+    "want": "想让朋友稍微靠近一点听自己说话。",
+    "cue": "想让朋友稍微靠近一点听自己说话",
+    "tone": "near",
+    "anchors": [
+      "靠近",
+      "近点",
+      "近一",
+      "过来",
+      "小声"
+    ],
+    "branches": [
+      {
+        "id": "ph3_097_a",
+        "label": "我在听",
+        "player": "我在听。",
+        "intent": "near",
+        "guide": "直接说出喜欢和朋友散步"
+      },
+      {
+        "id": "ph3_097_b",
+        "label": "这里能听见",
+        "player": "这里能听见。",
+        "intent": "accept",
+        "guide": "不要求靠近，直接说明心意"
+      },
+      {
+        "id": "ph3_097_c",
+        "label": "是秘密吗？",
+        "player": "是秘密吗？",
+        "intent": "tease",
+        "guide": "有点害羞，和朋友散步有关"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_098",
+    "theme": 4,
+    "title": "今天换我等你",
+    "category": "默契",
+    "place": "湖边小木桥",
+    "time": "清晨",
+    "season": "春",
+    "location": "小木桥",
+    "state": [
+      "跨水木桥",
+      "可见落叶或水纹"
+    ],
+    "beat": "桥下水纹清晰",
+    "facts": "朋友想在桥上多看一会儿水，小粉原本想先走又改变了主意。",
+    "want": "说自己改了主意，愿意留下等对方。",
+    "cue": "说自己改了主意，愿意留下等对方",
+    "tone": "near",
+    "anchors": [
+      "等",
+      "一起看"
+    ],
+    "branches": [
+      {
+        "id": "ph3_098_a",
+        "label": "不耽误你吗？",
+        "player": "不耽误你吗？",
+        "intent": "care",
+        "guide": "说明是自己想留下"
+      },
+      {
+        "id": "ph3_098_b",
+        "label": "一会儿就好",
+        "player": "一会儿就好。",
+        "intent": "wait",
+        "guide": "让朋友从容看水"
+      },
+      {
+        "id": "ph3_098_c",
+        "label": "那就并排看吧",
+        "player": "那就并排看吧。",
+        "intent": "near",
+        "guide": "分享一起看水的心情"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_099",
+    "theme": 4,
+    "title": "猜中想去的地方",
+    "category": "默契",
+    "place": "小公园步道",
+    "time": "日落",
+    "season": "秋",
+    "location": "小公园步道",
+    "state": [
+      "天色渐暗",
+      "低路灯已亮",
+      "风凉"
+    ],
+    "beat": "低路灯已亮，晚风有点凉",
+    "facts": "两人正走到步道分岔处，小粉心里想去湖边，没说出口。",
+    "want": "邀请朋友猜自己接下来想往哪里走，暂时保密。",
+    "cue": "邀请朋友猜自己接下来想往哪里走，暂时保密",
+    "tone": "near",
+    "anchors": [
+      "猜"
+    ],
+    "branches": [
+      {
+        "id": "ph3_099_a",
+        "label": "想去湖边？",
+        "player": "想去湖边？",
+        "intent": "recall",
+        "guide": "明确说猜对了"
+      },
+      {
+        "id": "ph3_099_b",
+        "label": "想回房间？",
+        "player": "想回房间？",
+        "intent": "decline",
+        "guide": "说出其实想去湖边"
+      },
+      {
+        "id": "ph3_099_c",
+        "label": "牵着我带路吧",
+        "player": "牵着我带路吧。",
+        "intent": "near",
+        "guide": "愿意带朋友往湖边走"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_100",
+    "theme": 4,
+    "title": "放心闭上眼",
+    "category": "默契",
+    "place": "粉色房间地毯上",
+    "time": "夜间",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "安静"
+    ],
+    "beat": "小粉本来独处，现在朋友已经来了",
+    "facts": "小粉原先独坐，朋友过来后她安心了，想闭一会儿眼但没打算睡。",
+    "want": "直接说朋友在身边，想放心闭眼歇会儿。",
+    "cue": "直接说朋友在身边，想放心闭眼歇会儿",
+    "tone": "near",
+    "anchors": [
+      "闭",
+      "歇"
+    ],
+    "branches": [
+      {
+        "id": "ph3_100_a",
+        "label": "我陪着你",
+        "player": "我陪着你。",
+        "intent": "near",
+        "guide": "接受陪伴，简短表达安心"
+      },
+      {
+        "id": "ph3_100_b",
+        "label": "别睡着啦",
+        "player": "别睡着啦。",
+        "intent": "tease",
+        "guide": "澄清只闭眼不打算睡"
+      },
+      {
+        "id": "ph3_100_c",
+        "label": "我得先走了",
+        "player": "我得先走了。",
+        "intent": "leave",
+        "guide": "尊重离开，自己也可以休息"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_101",
+    "theme": 5,
+    "title": "雨点敲错拍",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "小粉一直在用指尖跟着窗上的雨点打拍子，刚刚跟丢了节奏。",
+    "want": "抱怨自己总跟不上雨点的节拍。",
+    "cue": "抱怨自己总跟不上雨点的节拍",
+    "tone": "image",
+    "anchors": [
+      "拍",
+      "节奏"
+    ],
+    "branches": [
+      {
+        "id": "ph3_101_a",
+        "label": "是雨在捣乱",
+        "player": "是雨在捣乱。",
+        "intent": "tease",
+        "guide": "顺势把责任推给雨点"
+      },
+      {
+        "id": "ph3_101_b",
+        "label": "我来试试",
+        "player": "我来试试。",
+        "intent": "play",
+        "guide": "想听朋友跟雨声的尝试"
+      },
+      {
+        "id": "ph3_101_c",
+        "label": "光听就好了",
+        "player": "光听就好了。",
+        "intent": "quiet",
+        "guide": "停下手安静听"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_102",
+    "theme": 5,
+    "title": "床边的小岛",
+    "category": "夜话",
+    "place": "粉色卧室床沿",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "梦醒"
+    ],
+    "beat": "小粉刚醒，以下奇事只在梦中发生，朋友在旁",
+    "facts": "梦里小粉的床浮在一片浅海上，像一座小岛，醒来仍在卧室。",
+    "want": "讲起刚刚梦见自己的床变成一座岛。",
+    "cue": "讲起刚刚梦见自己的床变成一座岛",
+    "tone": "image",
+    "anchors": [
+      "岛",
+      "海"
+    ],
+    "branches": [
+      {
+        "id": "ph3_102_a",
+        "label": "岛上有我吗？",
+        "player": "岛上有我吗？",
+        "intent": "ask",
+        "guide": "说梦里当时只有自己"
+      },
+      {
+        "id": "ph3_102_b",
+        "label": "能划走吗？",
+        "player": "能划走吗？",
+        "intent": "image",
+        "guide": "想象用枕头当桨，不在现实行动"
+      },
+      {
+        "id": "ph3_102_c",
+        "label": "醒了怕不怕？",
+        "player": "醒了怕不怕？",
+        "intent": "care",
+        "guide": "说梦里很平静"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_103",
+    "theme": 5,
+    "title": "一个人的影子戏",
+    "category": "夜话",
+    "place": "粉色房间地毯上",
+    "time": "夜间",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "安静"
+    ],
+    "beat": "小粉本来独处，现在朋友已经来了",
+    "facts": "朋友来之前小粉对着墙上自己的影子练习鞠躬，现在停了。",
+    "want": "坦白独处时给自己的影子鞠躬玩。",
+    "cue": "坦白独处时给自己的影子鞠躬玩",
+    "tone": "image",
+    "anchors": [
+      "鞠躬",
+      "影子"
+    ],
+    "branches": [
+      {
+        "id": "ph3_103_a",
+        "label": "它也回礼了？",
+        "player": "它也回礼了？",
+        "intent": "image",
+        "guide": "笑说影子和自己同步"
+      },
+      {
+        "id": "ph3_103_b",
+        "label": "再来一次吧",
+        "player": "再来一次吧。",
+        "intent": "play",
+        "guide": "有点不好意思，愿意试试"
+      },
+      {
+        "id": "ph3_103_c",
+        "label": "我来当观众",
+        "player": "我来当观众。",
+        "intent": "near",
+        "guide": "欢迎唯一的观众"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r104",
+    "theme": 5,
+    "title": "帘角一下一下",
+    "category": "夜话",
+    "place": "粉色卧室窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "两人在屋里，窗外天黑了",
+    "facts": "小粉刚才独自看窗帘随着夜风一下一下地鼓起来，窗户开了一条缝。",
+    "want": "分享自己刚才独自观察窗帘起伏的小事，不打比方。",
+    "cue": "分享自己刚才独自观察窗帘起伏的小事，不打比方",
+    "tone": "image",
+    "anchors": [
+      "帘"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r104_a",
+        "label": "是在呼吸吗？",
+        "player": "是在呼吸吗？",
+        "intent": "image",
+        "guide": "顺着窗帘呼吸的比喻说个小玩笑"
+      },
+      {
+        "id": "ph3_r104_b",
+        "label": "你想关窗吗？",
+        "player": "你想关窗吗？",
+        "intent": "taste",
+        "guide": "喜欢夜风，暂时不关"
+      },
+      {
+        "id": "ph3_r104_c",
+        "label": "我觉得有点凉",
+        "player": "我觉得有点凉。",
+        "intent": "care",
+        "guide": "主动提出合上窗户，直接关心朋友"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_105",
+    "theme": 5,
+    "title": "天花板上的湖",
+    "category": "夜话",
+    "place": "粉色卧室床沿",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "梦醒"
+    ],
+    "beat": "小粉刚醒，以下奇事只在梦中发生，朋友在旁",
+    "facts": "梦里小粉抬头看到湖面在天花板上，水没有落下来。",
+    "want": "讲梦里天花板上出现湖的奇景。",
+    "cue": "讲梦里天花板上出现湖的奇景",
+    "tone": "image",
+    "anchors": [
+      "湖"
+    ],
+    "branches": [
+      {
+        "id": "ph3_105_a",
+        "label": "水会漏下来吗？",
+        "player": "水会漏下来吗？",
+        "intent": "ask",
+        "guide": "说明梦里并没有滴水"
+      },
+      {
+        "id": "ph3_105_b",
+        "label": "能看到水底吗？",
+        "player": "能看到水底吗？",
+        "intent": "image",
+        "guide": "说梦里只看见水面"
+      },
+      {
+        "id": "ph3_105_c",
+        "label": "想再梦见吗？",
+        "player": "想再梦见吗？",
+        "intent": "taste",
+        "guide": "愿意再做一次这个梦"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r106",
+    "theme": 5,
+    "title": "雨后的青草味",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "小粉在屋里，窗边能闻到窗外雨水打湿青草的味道，她一直在闻。",
+    "want": "分享自己喜欢雨夜青草的味道。",
+    "cue": "分享自己喜欢雨夜青草的味道",
+    "tone": "image",
+    "anchors": [
+      "草"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r106_a",
+        "label": "我也闻到了",
+        "player": "我也闻到了。",
+        "intent": "share",
+        "guide": "说说喜爱的青草气息"
+      },
+      {
+        "id": "ph3_r106_b",
+        "label": "是从窗外来的吗",
+        "player": "是从窗外来的吗。",
+        "intent": "ask",
+        "guide": "确认味道来自窗外"
+      },
+      {
+        "id": "ph3_r106_c",
+        "label": "还喜欢什么味道",
+        "player": "还喜欢什么味道。",
+        "intent": "taste",
+        "guide": "说自己喜欢的另一种自然气味"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_107",
+    "theme": 5,
+    "title": "等一阵雷过去",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "刚才有一阵远雷，小粉有点怕，雷声现在停了。",
+    "want": "承认自己刚才被雷声吓了一下。",
+    "cue": "承认自己刚才被雷声吓了一下",
+    "tone": "image",
+    "anchors": [
+      "雷"
+    ],
+    "branches": [
+      {
+        "id": "ph3_107_a",
+        "label": "我坐近些吧",
+        "player": "我坐近些吧。",
+        "intent": "near",
+        "guide": "愿意朋友坐近一点"
+      },
+      {
+        "id": "ph3_107_b",
+        "label": "要捂耳朵吗？",
+        "player": "要捂耳朵吗？",
+        "intent": "ask",
+        "guide": "现在听不到雷，暂时不用"
+      },
+      {
+        "id": "ph3_107_c",
+        "label": "怕也没关系",
+        "player": "怕也没关系。",
+        "intent": "care",
+        "guide": "坦白说出来轻松了些"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_108",
+    "theme": 5,
+    "title": "慢了一拍的镜子",
+    "category": "夜话",
+    "place": "粉色卧室床沿",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "梦醒"
+    ],
+    "beat": "小粉刚醒，以下奇事只在梦中发生，朋友在旁",
+    "facts": "梦里镜中的小粉每次都比本人慢一点才笑，醒来后没有这种现象。",
+    "want": "说梦里的镜子笑得比自己慢。",
+    "cue": "说梦里的镜子笑得比自己慢",
+    "tone": "image",
+    "anchors": [
+      "镜",
+      "慢"
+    ],
+    "branches": [
+      {
+        "id": "ph3_108_a",
+        "label": "它反应真慢",
+        "player": "它反应真慢。",
+        "intent": "tease",
+        "guide": "顺着反应慢的玩笑"
+      },
+      {
+        "id": "ph3_108_b",
+        "label": "会害怕吗？",
+        "player": "会害怕吗？",
+        "intent": "ask",
+        "guide": "觉得奇怪多过害怕"
+      },
+      {
+        "id": "ph3_108_c",
+        "label": "要再照照吗？",
+        "player": "要再照照吗？",
+        "intent": "decline",
+        "guide": "现在不想照镜子"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_109",
+    "theme": 5,
+    "title": "留给沉默的地方",
+    "category": "夜话",
+    "place": "粉色房间地毯上",
+    "time": "夜间",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "安静"
+    ],
+    "beat": "小粉本来独处，现在朋友已经来了",
+    "facts": "朋友来之前小粉没开口说过话，今晚仍想静一静。",
+    "want": "说自己今晚不太想说话，想安静待着。",
+    "cue": "说自己今晚不太想说话，想安静待着",
+    "tone": "image",
+    "anchors": [
+      "安静",
+      "说话",
+      "沉默"
+    ],
+    "branches": [
+      {
+        "id": "ph3_109_a",
+        "label": "我静静坐着",
+        "player": "我静静坐着。",
+        "intent": "quiet",
+        "guide": "简短接受，不另起话题"
+      },
+      {
+        "id": "ph3_109_b",
+        "label": "需要我离开吗？",
+        "player": "需要我离开吗？",
+        "intent": "near",
+        "guide": "希望朋友安静留下"
+      },
+      {
+        "id": "ph3_109_c",
+        "label": "那我去看书",
+        "player": "那我去看书。",
+        "intent": "accept",
+        "guide": "不打扰朋友看书"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_110",
+    "theme": 5,
+    "title": "被雨洗淡的灯",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "隔着有水痕的玻璃，远处的灯光看起来像水彩晕开，灯还亮着。",
+    "want": "想让朋友看看隔着雨水晕开的灯光。",
+    "cue": "想让朋友看看隔着雨水晕开的灯光",
+    "tone": "image",
+    "anchors": [
+      "灯"
+    ],
+    "branches": [
+      {
+        "id": "ph3_110_a",
+        "label": "像一团颜料",
+        "player": "像一团颜料。",
+        "intent": "image",
+        "guide": "说自己看着像哪种颜色"
+      },
+      {
+        "id": "ph3_110_b",
+        "label": "灯坏了吗？",
+        "player": "灯坏了吗？",
+        "intent": "ask",
+        "guide": "是玻璃上的雨水，不是灯坏了"
+      },
+      {
+        "id": "ph3_110_c",
+        "label": "我想再看一会",
+        "player": "我想再看一会。",
+        "intent": "wait",
+        "guide": "愿意并排看一会儿"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_111",
+    "theme": 5,
+    "title": "丢了一小段梦",
+    "category": "夜话",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "小粉刚从梦里醒来，只记得梦里有一把红伞，其余忘了。",
+    "want": "懊恼自己只记住梦里的一把红伞。",
+    "cue": "懊恼自己只记住梦里的一把红伞",
+    "tone": "image",
+    "anchors": [
+      "伞"
+    ],
+    "branches": [
+      {
+        "id": "ph3_111_a",
+        "label": "伞是谁的？",
+        "player": "伞是谁的？",
+        "intent": "ask",
+        "guide": "记不起归属，不编来历"
+      },
+      {
+        "id": "ph3_111_b",
+        "label": "我帮你接个结尾",
+        "player": "我帮你接个结尾。",
+        "intent": "play",
+        "guide": "想听朋友编一个新的结尾"
+      },
+      {
+        "id": "ph3_111_c",
+        "label": "忘了就忘了",
+        "player": "忘了就忘了。",
+        "intent": "rest",
+        "guide": "决定不再费力回忆"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_112",
+    "theme": 5,
+    "title": "漂浮的书页",
+    "category": "夜话",
+    "place": "粉色卧室床沿",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "梦醒"
+    ],
+    "beat": "小粉刚醒，以下奇事只在梦中发生，朋友在旁",
+    "facts": "小粉梦见书页一张张飘上半空，变成白色翅膀，醒来书还好好的。",
+    "want": "聊起梦里飞起来的书页。",
+    "cue": "聊起梦里飞起来的书页",
+    "tone": "image",
+    "anchors": [
+      "书",
+      "纸"
+    ],
+    "branches": [
+      {
+        "id": "ph3_112_a",
+        "label": "字也飞走了？",
+        "player": "字也飞走了？",
+        "intent": "image",
+        "guide": "只记得梦中纸页在飞"
+      },
+      {
+        "id": "ph3_112_b",
+        "label": "你追上了吗？",
+        "player": "你追上了吗？",
+        "intent": "ask",
+        "guide": "梦里自己没追，只看着"
+      },
+      {
+        "id": "ph3_112_c",
+        "label": "像一群白鸟",
+        "player": "像一群白鸟。",
+        "intent": "share",
+        "guide": "同意白鸟的比喻"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_113",
+    "theme": 5,
+    "title": "杯底的夜色",
+    "category": "夜话",
+    "place": "粉色房间的台灯旁",
+    "time": "夜间",
+    "season": "不限",
+    "location": "台灯旁",
+    "state": [
+      "单盏暖灯",
+      "玻璃或釉面"
+    ],
+    "beat": "只亮着玻璃罩的小暖灯",
+    "facts": "小粉拿起自己已经喝空的蓝色玻璃杯，透过杯底看灯，灯光染成蓝色。",
+    "want": "请朋友看杯底透出来的蓝光。",
+    "cue": "请朋友看杯底透出来的蓝光",
+    "tone": "image",
+    "anchors": [
+      "杯",
+      "蓝光"
+    ],
+    "branches": [
+      {
+        "id": "ph3_113_a",
+        "label": "让我也试试",
+        "player": "让我也试试。",
+        "intent": "offer",
+        "guide": "愿意把空杯递给朋友"
+      },
+      {
+        "id": "ph3_113_b",
+        "label": "里面还有水？",
+        "player": "里面还有水？",
+        "intent": "ask",
+        "guide": "明确杯子是空的"
+      },
+      {
+        "id": "ph3_113_c",
+        "label": "像一小片海",
+        "player": "像一小片海。",
+        "intent": "image",
+        "guide": "顺着深蓝海水的想象"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_114",
+    "theme": 5,
+    "title": "数到睡着为止",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "小粉本想数雨点催自己入睡，却越数越清醒，现在已经放弃数了。",
+    "want": "抱怨自己数着雨点反倒不困了。",
+    "cue": "抱怨自己数着雨点反倒不困了",
+    "tone": "image",
+    "anchors": [
+      "雨",
+      "数"
+    ],
+    "branches": [
+      {
+        "id": "ph3_114_a",
+        "label": "那就别数了",
+        "player": "那就别数了。",
+        "intent": "rest",
+        "guide": "承认已经停了"
+      },
+      {
+        "id": "ph3_114_b",
+        "label": "数到多少了？",
+        "player": "数到多少了？",
+        "intent": "ask",
+        "guide": "早已数乱，不报确定数字"
+      },
+      {
+        "id": "ph3_114_c",
+        "label": "聊一会吧",
+        "player": "聊一会吧。",
+        "intent": "near",
+        "guide": "想小声聊一会儿"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r115",
+    "theme": 5,
+    "title": "把月色留给空椅",
+    "category": "夜话",
+    "place": "粉色卧室窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "两人在屋里，窗外天黑了",
+    "facts": "月色从窗户照进屋，一把空椅子正好被照亮，两人都没有坐上去。",
+    "want": "开玩笑宣布要把这把椅子留给月亮坐，避免使用好像。",
+    "cue": "开玩笑宣布要把这把椅子留给月亮坐，避免使用好像",
+    "tone": "image",
+    "anchors": [
+      "椅",
+      "月"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r115_a",
+        "label": "它坐得舒服吗？",
+        "player": "它坐得舒服吗？",
+        "intent": "image",
+        "guide": "想象月亮坐在椅子上，回答舒服不舒服"
+      },
+      {
+        "id": "ph3_r115_b",
+        "label": "我坐哪儿呢？",
+        "player": "我坐哪儿呢？",
+        "intent": "near",
+        "guide": "想让朋友坐在自己身旁"
+      },
+      {
+        "id": "ph3_r115_c",
+        "label": "等它走了再坐",
+        "player": "等它走了再坐。",
+        "intent": "play",
+        "guide": "回应对方愿意和月亮轮流坐的玩笑"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_116",
+    "theme": 5,
+    "title": "一只没响的闹钟",
+    "category": "夜话",
+    "place": "粉色房间地毯上",
+    "time": "夜间",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "安静"
+    ],
+    "beat": "小粉本来独处，现在朋友已经来了",
+    "facts": "小粉把自己的闹钟关了，今晚不想安排明天起床的时间，朋友刚来。",
+    "want": "说自己已经把闹钟关掉，想睡到自然醒。",
+    "cue": "说自己已经把闹钟关掉，想睡到自然醒",
+    "tone": "image",
+    "anchors": [
+      "闹钟",
+      "自然醒"
+    ],
+    "branches": [
+      {
+        "id": "ph3_116_a",
+        "label": "我明早叫你？",
+        "player": "我明早叫你？",
+        "intent": "decline",
+        "guide": "想自己醒来"
+      },
+      {
+        "id": "ph3_116_b",
+        "label": "那就好好睡",
+        "player": "那就好好睡。",
+        "intent": "rest",
+        "guide": "想放心睡一觉"
+      },
+      {
+        "id": "ph3_116_c",
+        "label": "睡到下午呢？",
+        "player": "睡到下午呢？",
+        "intent": "tease",
+        "guide": "打趣难得这样也不错"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_117",
+    "theme": 5,
+    "title": "不肯落地的雨",
+    "category": "夜话",
+    "place": "粉色卧室床沿",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "梦醒"
+    ],
+    "beat": "小粉刚醒，以下奇事只在梦中发生，朋友在旁",
+    "facts": "梦里雨点落到半空就停住不动，醒来房里是干的。",
+    "want": "分享梦里悬在半空的雨点。",
+    "cue": "分享梦里悬在半空的雨点",
+    "tone": "image",
+    "anchors": [
+      "雨"
+    ],
+    "branches": [
+      {
+        "id": "ph3_117_a",
+        "label": "能用手碰吗？",
+        "player": "能用手碰吗？",
+        "intent": "image",
+        "guide": "想象碰一下会怎样，没真的碰"
+      },
+      {
+        "id": "ph3_117_b",
+        "label": "你淋湿了吗？",
+        "player": "你淋湿了吗？",
+        "intent": "ask",
+        "guide": "梦里也没有淋湿"
+      },
+      {
+        "id": "ph3_117_c",
+        "label": "有声音吗？",
+        "player": "有声音吗？",
+        "intent": "ask",
+        "guide": "说梦里四下安静"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_118",
+    "theme": 5,
+    "title": "没有开灯的几分钟",
+    "category": "夜话",
+    "place": "粉色卧室窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "两人在屋里，窗外天黑了",
+    "facts": "屋里灯是小粉自己关的，窗外还有微弱亮光，并没有停电。",
+    "want": "说自己想暂时不开灯，坐着适应一下暗处。",
+    "cue": "说自己想暂时不开灯，坐着适应一下暗处",
+    "tone": "image",
+    "anchors": [
+      "灯",
+      "暗"
+    ],
+    "branches": [
+      {
+        "id": "ph3_118_a",
+        "label": "害怕黑吗？",
+        "player": "害怕黑吗？",
+        "intent": "ask",
+        "guide": "说明是自己愿意关灯的"
+      },
+      {
+        "id": "ph3_118_b",
+        "label": "那我陪你",
+        "player": "那我陪你。",
+        "intent": "quiet",
+        "guide": "接纳安静的陪伴"
+      },
+      {
+        "id": "ph3_118_c",
+        "label": "我想开一下",
+        "player": "我想开一下。",
+        "intent": "care",
+        "guide": "同意朋友开灯"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_119",
+    "theme": 5,
+    "title": "窗台上的小水珠",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "隔着玻璃能看到窗台外沿悬着一滴水，水珠迟迟没有落下。",
+    "want": "小声猜那滴水珠还要犹豫多久。",
+    "cue": "小声猜那滴水珠还要犹豫多久",
+    "tone": "image",
+    "anchors": [
+      "水",
+      "雨滴"
+    ],
+    "branches": [
+      {
+        "id": "ph3_119_a",
+        "label": "它在等谁？",
+        "player": "它在等谁？",
+        "intent": "image",
+        "guide": "猜它也许在等另一滴雨"
+      },
+      {
+        "id": "ph3_119_b",
+        "label": "我也想等一等",
+        "player": "我也想等一等。",
+        "intent": "wait",
+        "guide": "与朋友一起观察"
+      },
+      {
+        "id": "ph3_119_c",
+        "label": "别替它着急",
+        "player": "别替它着急。",
+        "intent": "tease",
+        "guide": "承认是自己比水珠着急"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_r120",
+    "theme": 5,
+    "title": "厚书的最后一行",
+    "category": "夜话",
+    "place": "粉色房间地毯上",
+    "time": "夜间",
+    "season": "不限",
+    "location": "地毯",
+    "state": [
+      "安静"
+    ],
+    "beat": "小粉本来独处，现在朋友已经来了",
+    "facts": "朋友过来之前小粉自己刚刚读完一本很厚的书，心里很满足。",
+    "want": "向朋友宣布自己终于读完了这本很厚的书。",
+    "cue": "向朋友宣布自己终于读完了这本很厚的书",
+    "tone": "image",
+    "anchors": [
+      "书",
+      "读完",
+      "看完"
+    ],
+    "branches": [
+      {
+        "id": "ph3_r120_a",
+        "label": "恭喜你呀",
+        "player": "恭喜你呀。",
+        "intent": "praise",
+        "guide": "开心地接受祝贺"
+      },
+      {
+        "id": "ph3_r120_b",
+        "label": "读了多久？",
+        "player": "读了多久？",
+        "intent": "ask",
+        "guide": "没记时间，感觉读了很久"
+      },
+      {
+        "id": "ph3_r120_c",
+        "label": "再读一本吗？",
+        "player": "再读一本吗？",
+        "intent": "decline",
+        "guide": "今天不想再读，想休息一下"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_121",
+    "theme": 5,
+    "title": "在水上写字",
+    "category": "夜话",
+    "place": "粉色卧室床沿",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "梦醒"
+    ],
+    "beat": "小粉刚醒，以下奇事只在梦中发生，朋友在旁",
+    "facts": "小粉梦见自己能用手指在湖面上写字，字很快就散了。",
+    "want": "讲刚才梦里在湖面写字的事。",
+    "cue": "讲刚才梦里在湖面写字的事",
+    "tone": "image",
+    "anchors": [
+      "水",
+      "湖"
+    ],
+    "branches": [
+      {
+        "id": "ph3_121_a",
+        "label": "写了什么？",
+        "player": "写了什么？",
+        "intent": "ask",
+        "guide": "醒来已记不起具体的字"
+      },
+      {
+        "id": "ph3_121_b",
+        "label": "我也想试试",
+        "player": "我也想试试。",
+        "intent": "image",
+        "guide": "想象梦里两人一起写"
+      },
+      {
+        "id": "ph3_121_c",
+        "label": "字还在吗？",
+        "player": "字还在吗？",
+        "intent": "recall",
+        "guide": "说明梦里字很快散掉了"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_122",
+    "theme": 5,
+    "title": "风吹开一页",
+    "category": "夜话",
+    "place": "粉色卧室窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "两人在屋里，窗外天黑了",
+    "facts": "风从开着的窗吹进来，把小粉放在窗边的书翻过一页，还没人去碰书。",
+    "want": "俏皮地把风翻书当成风在偷读。",
+    "cue": "俏皮地把风翻书当成风在偷读",
+    "tone": "image",
+    "anchors": [
+      "书",
+      "翻页"
+    ],
+    "branches": [
+      {
+        "id": "ph3_122_a",
+        "label": "风比你读得快",
+        "player": "风比你读得快。",
+        "intent": "tease",
+        "guide": "和风比读书速度的玩笑"
+      },
+      {
+        "id": "ph3_122_b",
+        "label": "要帮你压住吗？",
+        "player": "要帮你压住吗？",
+        "intent": "offer",
+        "guide": "想请朋友用手压住书角"
+      },
+      {
+        "id": "ph3_122_c",
+        "label": "读到哪儿了？",
+        "player": "读到哪儿了？",
+        "intent": "ask",
+        "guide": "自己记得上一页，还没读完"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_123",
+    "theme": 5,
+    "title": "雨停之前不收伞",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "刚用过的湿伞正撑开晾在屋内一角，小粉听得到水滴落下的声音。",
+    "want": "说听起来屋里的伞也在下一场小雨。",
+    "cue": "说听起来屋里的伞也在下一场小雨",
+    "tone": "image",
+    "anchors": [
+      "伞"
+    ],
+    "branches": [
+      {
+        "id": "ph3_123_a",
+        "label": "屋里也下雨？",
+        "player": "屋里也下雨？",
+        "intent": "image",
+        "guide": "说明只是伞在滴水"
+      },
+      {
+        "id": "ph3_123_b",
+        "label": "要收起来吗？",
+        "player": "要收起来吗？",
+        "intent": "decline",
+        "guide": "等晾干再收"
+      },
+      {
+        "id": "ph3_123_c",
+        "label": "我听听",
+        "player": "我听听。",
+        "intent": "quiet",
+        "guide": "让朋友安静听水滴声"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_124",
+    "theme": 5,
+    "title": "舍不得叫醒自己",
+    "category": "夜话",
+    "place": "粉色卧室床边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "床边",
+    "state": [
+      "夜晚"
+    ],
+    "beat": "睡前还没有关灯",
+    "facts": "小粉梦到自己在卧室里睡得很熟，刚刚醒来还有点恍惚。",
+    "want": "说起自己梦见自己睡觉的怪事。",
+    "cue": "说起自己梦见自己睡觉的怪事",
+    "tone": "image",
+    "anchors": [
+      "梦"
+    ],
+    "branches": [
+      {
+        "id": "ph3_124_a",
+        "label": "梦里又做梦吗？",
+        "player": "梦里又做梦吗？",
+        "intent": "ask",
+        "guide": "承认不知道有没有下一层梦"
+      },
+      {
+        "id": "ph3_124_b",
+        "label": "醒了就好",
+        "player": "醒了就好。",
+        "intent": "near",
+        "guide": "看见朋友在旁边感到踏实"
+      },
+      {
+        "id": "ph3_124_c",
+        "label": "还想睡吗？",
+        "player": "还想睡吗？",
+        "intent": "taste",
+        "guide": "想先坐一会儿"
+      }
+    ],
+    "memory": null
+  },
+  {
+    "id": "ph3_125",
+    "theme": 5,
+    "title": "最后一声晚安",
+    "category": "夜话",
+    "place": "粉色房间窗边",
+    "time": "夜间",
+    "season": "不限",
+    "location": "窗边",
+    "state": [
+      "雨夜",
+      "室内暖"
+    ],
+    "beat": "夜里正在下雨，两人在室内",
+    "facts": "睡前两人在屋里听雨，小粉还想听朋友说一遍晚安。",
+    "want": "主动请朋友再对自己说一次晚安。",
+    "cue": "主动请朋友再对自己说一次晚安",
+    "tone": "image",
+    "anchors": [
+      "晚安"
+    ],
+    "branches": [
+      {
+        "id": "ph3_125_a",
+        "label": "晚安呀",
+        "player": "晚安呀。",
+        "intent": "near",
+        "guide": "也对朋友道晚安"
+      },
+      {
+        "id": "ph3_125_b",
+        "label": "你先说",
+        "player": "你先说。",
+        "intent": "agree",
+        "guide": "愿意先向朋友道晚安"
+      },
+      {
+        "id": "ph3_125_c",
+        "label": "我还不想睡",
+        "player": "我还不想睡。",
+        "intent": "accept",
+        "guide": "不催朋友，可以再坐一会"
+      }
+    ],
+    "memory": null
+  }
+]

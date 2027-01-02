@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>窗前与湖畔 · 小粉对白试读</title>
+<style>
+:root{--ink:#293c3a;--dim:#627571;--paper:#fffdf9;--bg:#f2f1ea;--line:#dfdfd6;--green:#2c6258;--rose:#a1495b;--pale:#f8e7e7;--ochre:#855318;--ochre-bg:#fcf1da;--serif:"Source Han Serif SC","Noto Serif SC","Songti SC","SimSun",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}button,select,.file{cursor:pointer;border:1px solid var(--line);border-radius:9px;background:var(--paper);padding:7px 13px;line-height:1.6}
+button:hover:not(:disabled),.file:hover,select:hover{border-color:var(--green);color:var(--green);background:#eef5f0}
+button:disabled{opacity:.43;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,.file:focus-within,summary:focus-visible,textarea:focus-visible{outline:3px solid #e1a999;outline-offset:2px}
+.primary,button.primary:hover:not(:disabled){color:white;background:var(--green);border-color:var(--green)}button.primary:hover:not(:disabled){background:#1c4d45}
+header{background:var(--paper);border-bottom:1px solid var(--line)}.bar{max-width:1420px;margin:auto;padding:15px 4%;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}h1,h2,h3,p{margin:0}h1{font:600 23px/1.4 var(--serif);letter-spacing:.08em}
+small,.muted{font-size:13px;color:var(--dim)}.brand small{letter-spacing:.1em}.flower{width:40px;height:40px}.small,.file,.bar button{font-size:13px}
+.track{height:5px;border-radius:6px;background:#e9e9e0;margin-top:5px;overflow:hidden}.track i{height:100%;display:block;background:var(--green);transition:width .2s}
+main{width:92%;max-width:1300px;margin:24px auto 32px;display:grid;grid-template-columns:285px minmax(0,1fr);gap:25px}
+nav{display:grid;gap:4px}.tab{display:flex;justify-content:space-between;text-align:left;background:transparent;border:0;padding:9px 12px}
+.tab.active,.tab.active:hover{color:white;background:var(--green)}.tab span{font-size:13px;font-variant-numeric:tabular-nums}
+aside{align-self:start;position:sticky;top:16px}#theme,#query{width:100%;background:var(--paper);border:1px solid var(--line);padding:9px 12px;border-radius:9px;margin-top:10px}
+#overview{padding:12px 3px;font-size:13px;color:var(--dim)}#contents{max-height:calc(100vh - 472px);min-height:155px;overflow:auto;scrollbar-width:thin}
+.toc{display:flex;align-items:center;width:100%;background:none;border:0;text-align:left;padding:9px;gap:8px;font-size:14px}.toc b{font:12px monospace;color:var(--dim)}.toc.active{background:var(--paper);box-shadow:inset 3px 0 var(--rose)}.toc span{margin-left:auto}
+.sheet{background:var(--paper);border-radius:16px;box-shadow:0 4px 22px #57594709;overflow:hidden;border:1px solid #dcded3}
+.hero{position:relative;background:linear-gradient(100deg,#fcf1e9,#f7e3db 61%,#ffe8d7);overflow:hidden;padding:24px 4.8%}
+.hero svg{position:absolute;width:52%;height:100%;right:0;top:0;pointer-events:none;opacity:.88}.hero>div{position:relative}.hero h2{font:600 clamp(25px,3vw,34px)/1.6 var(--serif);letter-spacing:.055em;color:#463632}
+.kicker{font-size:13px;color:#904f51;letter-spacing:.09em}.hero p{color:#665451}.subbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px 4.8%;border-bottom:1px solid var(--line)}
+.spacer{margin-left:auto}.summary{padding:12px 4.8%;font-size:14px;border-bottom:1px solid var(--line)}summary{cursor:pointer;color:var(--green)}.summary p{margin-top:9px}
+.line{padding:16px 4.8% 17px;border-bottom:1px solid var(--line)}.line.flag{box-shadow:inset 3px 0 #d59b52}
+.head,.foot,.buttons{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.head{font-size:14px;color:var(--dim)}.head b{color:var(--rose);font-weight:600}
+.speech{font:500 clamp(19px,1.75vw,24px)/1.72 var(--serif);margin:9px 0 10px;letter-spacing:.035em;word-break:break-word}
+.badge{display:inline-block;background:#eaf2ed;color:var(--green);font:12px/1.8 "Microsoft YaHei UI",sans-serif;border-radius:6px;padding:1px 8px}
+.pending,.notice{color:var(--ochre);background:var(--ochre-bg)}.author_modified,.author_reviewed{background:#d8ebde;color:#225144}.rejected{background:var(--pale);color:var(--rose)}
+.notice{padding:9px 13px;border-radius:6px;margin:7px 0;font-size:14px}.foot button,.buttons button{font-size:13px;padding:5px 11px}.textbtn{background:none;border-color:transparent;color:var(--green)}
+.alert{color:var(--rose)}.more{margin-top:12px;border:1px solid var(--line);padding:12px;border-radius:10px;background:#f7f6f0}
+.candidate{padding:13px 0;border-bottom:1px solid var(--line)}.candidate:last-child{border:0}.candidate p{margin:6px 0;font-size:17px;word-break:break-word}
+code{overflow-wrap:anywhere;font-size:12px}.more details{margin-top:5px;font-size:13px}textarea{border:1px solid #d3d7ce;width:100%;resize:vertical;border-radius:7px;padding:9px;background:var(--paper)}.edit{display:grid;gap:7px;margin-top:9px}
+.bottom{display:flex;justify-content:space-between;align-items:center;padding:17px 4.8%;gap:8px;flex-wrap:wrap}.bottom button{font-size:14px}.empty{padding:60px 7%;text-align:center}
+footer{margin:14px 6px;color:var(--dim);font-size:13px}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:10px;background:#243e38;color:white;padding:10px 20px;box-shadow:0 4px 25px #0002;z-index:5;max-width:90%}
+#warning{color:var(--rose);text-align:center;background:var(--pale)}.hide{display:none!important}::selection{background:#efd1d4}
+@media(max-width:850px){main{display:block;width:95%;margin-top:12px}.bar{gap:8px}.brand{width:100%}aside{position:static;margin-bottom:12px}nav{grid-template-columns:1fr 1fr;gap:4px}.tab{padding:7px 10px;background:#ffffff70;font-size:14px}.filters{display:flex;gap:6px}#theme,#query{width:50%;font-size:14px}#contents{display:flex;min-height:0;max-height:56px;gap:5px}.toc{width:auto;white-space:nowrap}#overview{padding:7px 4px}.hero svg{opacity:.5}.hero{padding:15px 4%}.line{padding:15px 4%}.foot{gap:3px}.foot button{padding:5px 8px}.subbar{padding:10px 4%}.bottom{padding:12px}.speech{margin:9px 0}.bar .progress{margin-right:auto}.bar button,.file{padding:6px 9px}.bar{padding:10px 3%}.badge{font-size:12px}}
+</style></head><body>
+<header><div class="bar"><div class="brand">
+<svg class="flower" viewBox="-22 -22 44 44" aria-hidden="true"><g fill="#d7989e" id="petal"><path d="M0 0Q-12-11-4-20L0-17L4-20Q12-11 0 0"/></g><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="4" fill="#946553"/></svg>
+<div><h1>窗前与湖畔</h1><small>小粉的家　/　第三册试读</small></div></div>
+<div class="progress"><small id="progress"></small><div class="track"><i id="meter"></i></div></div>
+<button id="import">导入进度</button><input id="file" type="file" accept=".json,application/json" hidden>
+<button class="primary" id="export">导出作者反馈</button></div></header>
+<div id="warning" role="alert"></div>
+<main><aside aria-label="试读目录">
+<nav id="tabs"></nav><div class="filters"><select id="theme" aria-label="按主题浏览"></select><input id="query" type="search" placeholder="查篇名、编号或对白" aria-label="查找"></div>
+<div id="overview"></div><div id="contents"></div></aside>
+<section><article class="sheet" id="page"></article><footer>本机评分偏高，仅供筛选。补抽复查记录单独保留。翻页不会记作认可，自动入选与作者亲选分开保存。导出只包含审阅记录，不授予训练或检索许可。离开前建议导出备份。</footer></section></main>
+<div id="toast" role="status" hidden></div>
+<template id="art"><svg viewBox="0 0 450 160" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white"/></linearGradient><mask id="sky"><rect width="450" height="160" fill="url(#fade)"/></mask></defs>
+<g mask="url(#sky)"><circle fill="#fff9e7" cx="305" cy="61" r="32"/>
+<path fill="#c0bbb0" d="M0 90Q57 70 95 76T182 68T265 76T365 62T450 63V112H0Z"/>
+<path fill="#a6b3aa" d="M0 95Q90 70 140 85T260 89Q295 101 350 82T450 78V101H0Z"/>
+<path d="M0 98H450V160H0Z" fill="#b5ccc3"/>
+<path d="M150 108H281M284 111h62m-170 12h110m35-5h100m-201 13h120m-155 10h82m68 10h55" stroke="#f7f4db" fill="none" stroke-linecap="round" stroke-width="2"/>
+<g fill="#ad5d50"><path d="M339 55q42 7 76 0l-2 6q-29 5-72 0zm8 15h60v4h-60zm9-9h5l-2 52h-6zm37 0h5l3 52h-6zm-18 0h4v10h-4z"/></g>
+<path d="M320 160Q366 105 450 105V160Z" fill="#7b9688"/><path d="M450 12Q379 10 310 32T166 11M354 20Q302 34 274 57" fill="none" stroke="#745954" stroke-width="3"/>
+<g fill="#df9394"><circle cx="278" cy="29" r="7"/><circle cx="269" cy="33" r="5"/><circle cx="242" cy="24" r="6"/><circle cx="348" cy="20" r="6"/><circle cx="396" cy="18" r="7"/><circle cx="364" cy="13" r="8"/><circle cx="288" cy="47" r="5"/><path d="M265 65q15 0 8-9q-6 1-8 9m-36 14q12 2 7-8q-7 1-7 8m102 37q14 2 7-8q-7 2-7 8"/></g>
+<g fill="#f4b7b4"><circle cx="236" cy="31" r="7"/><circle cx="250" cy="29" r="6"/><circle cx="267" cy="27" r="7"/><circle cx="293" cy="50" r="6"/><circle cx="386" cy="12" r="10"/><circle cx="354" cy="21" r="8"/><circle cx="343" cy="26" r="5"/></g></g></svg></template>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),D=JSON.parse($('data').textContent),stories=D.stories;
+const STATES={auto_selected:'自动入选',pending:'待判断',author_reviewed:'作者已选',author_modified:'作者改写',rejected:'已退回'};
+const names=['本轮清单','需要我判断','随机抽检','全部试读','补抽复查记录'],K='pink3.'+D.fingerprint, all=stories.flatMap(s=>s.slots);
+const esc=x=>String(x??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
+let saved={},tab=0,active=null,view=[],panel='',expanded=false,timer;
+const btn=(word,act,id='',cls='',more='')=>'<button class="'+cls+'" data-act="'+act+'" data-id="'+esc(id)+'" '+more+'>'+esc(word)+'</button>';
+const get=x=>saved[x.id]||{state:x.state,key:x.pick,text:x.text,note:''};
+const reviewed=x=>['author_reviewed','author_modified','rejected'].includes(get(x).state);
+const flagged=x=>x.state==='pending'||['pending','rejected'].includes(get(x).state);
+const sampled=s=>D.sample.includes(s.id);
+const sampleSet=stories.filter(sampled);
+const now=()=>new Date().toISOString();
+function msg(t){clearTimeout(timer);$('toast').textContent=t;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2600)}
+function persist(){try{localStorage.setItem(K,JSON.stringify(saved))}catch{$('warning').textContent='浏览器未能保存进度，请在关闭前导出反馈。'}}
+function check(rows){
+  if(!rows||typeof rows!=='object'||Array.isArray(rows))throw Error('反馈格式不对');
+  for(const [id,r] of Object.entries(rows)){
+    const x=all.find(t=>t.id===id);
+    if(!x||!r||!Object.hasOwn(STATES,r.state)||typeof r.text!=='string'||typeof r.note!=='string'||r.note.length>1200)throw Error('无效条目 '+id);
+    const z=x.candidates.find(a=>a.key===r.key);
+    if(!z||(!['author_modified','pending','rejected'].includes(r.state)&&z.text!==r.text)||!r.text.trim()||r.text.length>60||/[<>\n\r]/.test(r.text))throw Error('无效原稿 '+id);
+    if(r.state==='author_reviewed'&&blocked(z))throw Error('原稿被拦截 '+id);
+    if(r.state==='auto_selected'&&(x.state!=='auto_selected'||x.pick!==r.key))throw Error('状态不匹配 '+id);
+  }
+  return rows;
+}
+function blocked(z){return !!(z.hard.length||z.score.veto||z.score.grade==='C')}
+try{saved=check(JSON.parse(localStorage.getItem(K)||'{}'))}catch{$('warning').textContent='未读取到有效本地进度，可导入此前导出的反馈。'}
+function update(x,fields,action){
+  const before=get(x),v={...before,...fields,at:now(),action};
+  if(x===active.slots[0]&&(v.text!==before.text||v.state==='rejected'&&before.state!=='rejected')){
+    for(const c of active.slots.slice(1))saved[c.id]={...get(c),state:'pending',action:'opening_changed',at:now(),parentChanged:true};
+    msg('开场已变化，三个分支均需重新核对。');
+    expanded=true;
+  }
+  if(x!==active.slots[0]&&['pick','modify','accept'].includes(action)){
+    v.parentText=get(active.slots[0]).text;v.parentChanged=false;
+  }
+  saved[x.id]=v;persist();
+}
+function list(i){return stories.filter(s=>i===3||i===4&&s.slots.some(x=>x.extra_check)||i===2&&sampled(s)||i===1&&s.slots.some(flagged)||i===0&&(sampled(s)||s.slots.some(flagged)))}
+function navigation(){
+  const todo=list(0).flatMap(s=>sampled(s)?s.slots:s.slots.filter(flagged));
+  const done=todo.filter(reviewed).length;
+  $('progress').textContent='清单已处理 '+done+' / '+todo.length+' 句';
+  $('meter').style.width=100*done/Math.max(1,todo.length)+'%';
+  $('tabs').innerHTML=names.map((name,i)=>'<button class="tab '+(tab===i?'active':'')+'" data-act="tab" data-id="'+i+'" aria-pressed="'+(tab===i)+'">'+name+'<span>'+list(i).length+' 篇</span></button>').join('');
+  const q=$('query').value.trim(),t=Number($('theme').value);
+  view=list(tab).filter(s=>(!t||s.theme===t)&&[s.id,s.title,s.place,...s.branches.map(b=>b.label),...s.slots.map(x=>get(x).text)].join(' ').includes(q));
+  if(!view.includes(active)){active=view[0]||null;expanded=false;panel=''}
+  $('overview').textContent='当前 '+view.length+' 篇　全册已处理 '+all.filter(reviewed).length+' / '+all.length+' 句';
+  $('contents').innerHTML=view.map(s=>{
+    const group=tab<2&&!sampled(s)?s.slots.filter(flagged):s.slots;
+    const status=group.some(x=>get(x).state==='rejected')?'退回':group.every(reviewed)?'✓':s.slots.some(x=>get(x).state==='pending')?'待判断':sampled(s)?'抽检':'';
+    return '<button class="toc '+(s===active?'active':'')+'" data-act="go" data-id="'+s.id+'"><b>'+s.id.slice(-3)+'</b>'+esc(s.title)+'<span class="muted">'+status+'</span></button>';
+  }).join('');
+}
+function details(x,v){
+  return '<div class="more"><small>本机 '+esc(D.model)+'　·　分项依次为回应、事实、性格、口语、世界观、新鲜度</small><p>'+esc(x.extra_check?.passed?'复查后自动入选，仍保留补抽历史。':x.reason)+'</p>'+
+  (x.extra_check?'<p>独立复评 '+x.extra_check.score.total+' 分　'+esc(x.extra_check.reason)+'</p>':'')+
+  (x.parent_changed?'<p class="notice">开场已调整，已按新开场重新评估可用分支。</p>':'')+
+  x.candidates.map(z=>{
+    const q=z.score,notes=[...z.hard,...z.warnings,...z.risk,q.veto,z.exclude].filter(Boolean);
+    return '<div class="candidate"><div class="head"><b>稿 '+z.n+'</b><span class="badge">'+q.grade+' · '+q.total+'</span><small>'+q.dimensions.join(' / ')+'　'+(z.round?'补抽 '+z.round:'首轮')+'</small></div>'+
+    '<p>'+esc(z.text)+'</p><small>'+q.tags.join(' · ')+'</small>'+(notes.length?'<div class="notice">'+esc([...new Set(notes)].join(' · '))+'</div>':'')+
+    '<details><summary>查看生成来源</summary><code>'+esc(z.key)+'　seed '+z.seed+'　'+z.elapsed_s+' 秒<br>生成开场 '+esc(z.parent||'无')+'　环境卡 '+esc(z.card||'无')+'　示例 '+esc(z.examples.join('、'))+'<br>模型 '+esc(D.digest)+'<br>输入 '+z.input_hash+'<br>原稿 '+z.hash+'</code></details>'+
+    btn(blocked(z)?'规则拦截':v.text===z.text?'确认这句':'改选这句','pick',z.key,'small',blocked(z)?'disabled':'')+'</div>';
+  }).join('')+'</div>';
+}
+function line(x,i){
+  const v=get(x),z=x.candidates.find(c=>c.key===v.key),branch=active.branches[i-1];
+  let risk=v.parentChanged?'已更换开场，请结合新开场复核。':[...x.risks,x.review_note].filter(Boolean).join(' · ');
+  return '<section class="line '+(v.state==='pending'?'flag':'')+'" id="'+x.id+'"><div class="head"><b>'+(!i?'小粉先开口':'玩家 '+String.fromCharCode(64+i)+'　'+esc(branch.label))+'</b>'+
+   (x.extra_check?.passed?'<small>补抽已复查</small>':'')+'<span class="spacer badge '+v.state+'">'+STATES[v.state]+'</span></div><p class="speech">'+esc(v.text)+'</p>'+
+   (v.state==='pending'&&risk?'<div class="notice">'+esc(risk)+'</div>':'')+
+   (v.note?'<p class="muted">批注　'+esc(v.note)+'</p>':'')+
+   '<div class="foot">'+btn('保留','accept',x.id,'primary')+((tab===0||tab===1)&&!sampled(active)&&active.slots.filter(t=>flagged(t)&&!reviewed(t)).length===1&&!reviewed(x)&&view.indexOf(active)<view.length-1?btn('保留并继续','proceed',x.id):'')+btn('改稿与批注','edit',x.id)+btn('退回','reject',x.id,'textbtn alert')+
+   btn((panel==='sources'+x.id?'收起':'选稿与评分')+'　'+(v.text!==z.text?'原稿 ': '')+z.score.grade+' '+z.score.total,'sources',x.id,'textbtn spacer')+'</div>'+
+   (panel==='sources'+x.id?details(x,v):panel==='edit'+x.id?'<div class="edit"><label>改写台词<textarea id="words" rows="2" maxlength="60">'+esc(v.text)+'</textarea></label><label>批注，仅供本机审阅<textarea rows="2" id="note" maxlength="1200">'+esc(v.note)+'</textarea></label><div class="buttons">'+btn('保存并确认','save',x.id,'primary')+btn('只存批注','note',x.id)+btn('取消','close')+'</div></div>':'')+'</section>';
+}
+function draw(){
+  navigation();
+  if(!active){$('page').innerHTML='<div class="empty">当前条件下没有篇目。'+btn('查看全部','tab','3')+'</div>';return}
+  const s=active,idx=view.indexOf(s),short=tab<=1&&!sampled(s)&&!expanded;
+  $('page').innerHTML='<div class="hero">'+$('art').innerHTML+'<div><div class="kicker">'+String(s.theme).padStart(2,'0')+'　'+esc(D.themes[s.theme-1])+'　/　'+s.id.slice(-3)+'</div><h2>'+esc(s.title)+'</h2><p>'+esc(s.place)+'　·　'+esc(s.time)+(s.season==='不限'?'':'　·　'+s.season)+'</p></div></div>'+
+    '<div class="subbar"><span class="badge '+(sampled(s)?'':'pending')+'">'+(sampled(s)?'随机抽检':s.slots.some(flagged)?'重点复核':'自由试读')+'</span><small>'+ (idx+1)+' / '+view.length+' 篇</small>'+
+    '<span class="spacer"></span>'+btn('上一篇','prev','','small',idx===0?'disabled':'')+btn('下一篇','next','','small',idx+1===view.length?'disabled':'')+'</div>'+
+    '<details class="summary"><summary>查看情境、已知事实与本篇记忆</summary><p>'+esc(s.beat)+'。'+esc(s.facts)+' '+esc(s.want)+'</p>'+(s.memory?'<p>'+esc(s.memory)+'</p>':'')+s.branches.map(b=>'<p>'+esc(b.label)+'　·　'+esc(b.guide)+'</p>').join('')+'</details>'+
+    (short&&!flagged(s.slots[0])?'<p class="summary">开场　'+esc(get(s.slots[0]).text)+'</p>':'')+
+    s.slots.map((x,i)=>short&&!flagged(x)?'':line(x,i)).join('')+
+    '<div class="bottom">'+(short?btn('展开完整篇目','expand'):btn('保留本篇未处理的句子','whole','','primary'))+btn('下一篇 →','next','','',idx+1===view.length?'disabled':'')+'</div>';
+}
+function go(s){
+  active=s;panel='';expanded=false;draw();
+  const item=document.querySelector('.toc.active');
+  if(item)item.scrollIntoView({block:'nearest',inline:'nearest'});
+  $('page').scrollIntoView({block:'start'});
+}
+function switchTab(i){tab=i;$('query').value='';$('theme').value='0';active=null;expanded=false;panel='';draw()}
+function accepted(x){
+  const v=get(x),z=x.candidates.find(c=>c.key===v.key);
+  return z.text===v.text?'author_reviewed':'author_modified';
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]');if(!b)return;
+ const {act,id}=b.dataset,s=active;
+ if(act==='tab'){switchTab(Number(id));return}
+ if(act==='go'){go(view.find(v=>v.id===id));return}
+ if(act==='prev'||act==='next'){const t=view[view.indexOf(s)+(act==='next'?1:-1)];if(t)go(t);return}
+ const x=s.slots.find(x=>x.id===id||x.candidates.some(z=>z.key===id));
+ if(act==='sources'||act==='edit'){panel=panel===act+id?'':act+id;draw();return}
+ if(act==='expand')expanded=true;
+ if(act==='proceed'){const next=view[view.indexOf(s)+1];update(x,{state:accepted(x)},'accept');if(next)go(next);else draw();return}
+ if(act==='accept')update(x,{state:accepted(x)},'accept');
+ if(act==='pick'){
+   const z=x.candidates.find(a=>a.key===id);if(blocked(z))return;
+   update(x,{state:'author_reviewed',key:z.key,text:z.text},'pick');
+ }
+ if(act==='note')update(x,{note:$('note').value},'note');
+ if(act==='save'){
+   const text=$('words').value.trim();
+   if(!text||/[<>\n\r]/.test(text)){msg('请填写一行纯文字。');return}
+   const v=get(x),z=x.candidates.find(c=>c.key===v.key);
+   update(x,{text,note:$('note').value,state:text===z.text?'author_reviewed':'author_modified'},'modify');
+ }
+ if(act==='reject')update(x,{state:'rejected'},'reject');
+ if(act==='whole'){
+   if(get(s.slots[0]).state==='rejected'){msg('开场已退回，请先重新选稿。');return}
+   for(const x of s.slots)if(!reviewed(x))update(x,{state:accepted(x)},'accept');
+   msg('已确认本篇，保留已有的退回和改写记录。');
+ }
+ panel='';draw();
+});
+$('theme').innerHTML='<option value="0">按主题浏览</option>'+D.themes.map((x,i)=>'<option value="'+(i+1)+'">'+esc(x)+'</option>').join('');
+$('theme').onchange=()=>{tab=3;active=null;panel='';expanded=false;draw()};
+$('query').oninput=()=>{if($('query').value)tab=3;panel='';expanded=false;draw()};
+function feedback(){return {schema:'pink.phase3.feedback.v1',fingerprint:D.fingerprint,exported:now(),train_allowed:false,rag_allowed:false,sample:D.sample,decisions:saved,states:Object.fromEntries(all.map(x=>[x.id,get(x).state]))}}
+$('export').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([JSON.stringify(feedback(),null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='小粉第三册-'+new Date().toISOString().slice(0,10)+'.feedback.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);msg('已导出作者反馈。');
+};
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async()=>{
+ try{
+   const f=$('file').files[0];if(!f)return;if(f.size>5000000)throw Error('文件过大');
+   const r=JSON.parse(await f.text());
+   if(r.fingerprint!==D.fingerprint||r.schema!=='pink.phase3.feedback.v1'||r.train_allowed!==false||r.rag_allowed!==false)throw Error('文件不属于本版试读');
+   const rows=check(r.decisions);
+   if(Object.keys(saved).length&&!confirm('导入会替换此版本的本地进度，继续吗？'))return;
+   saved=rows;persist();switchTab(0);msg('已恢复进度。');
+ }catch(e){msg('未导入。'+e.message)}finally{$('file').value=''}
+};
+draw();
+</script></body></html>

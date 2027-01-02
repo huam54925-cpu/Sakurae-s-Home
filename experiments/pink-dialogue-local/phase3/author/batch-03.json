@@ -1,0 +1,1083 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_gemma_phase3_03",
+  "name": "小粉·偏不告诉你",
+  "version": "0.1.0",
+  "scenes": [
+    {
+      "id": "ph3_051",
+      "title": "只许笑一次",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你答应我，我做鬼脸的时候只能笑一次哦。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_051_a",
+          "label": "我保证不笑",
+          "lines": [
+            "那你可得看好表情呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_051_b",
+          "label": "笑两次呢？",
+          "lines": [
+            "那你就得许诺帮我捏个可爱的兔子耳朵呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_051_c",
+          "label": "我不想看",
+          "lines": [
+            "行吧，那我就不做了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_052",
+      "title": "我的那块饼干",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我更想先尝那个星星形状的饼干呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_052_a",
+          "label": "我也想要星星",
+          "lines": [
+            "那我们把它掰成两半一起吃吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_052_b",
+          "label": "我拿圆的",
+          "lines": [
+            "你拿圆的我就吃星星的了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_052_c",
+          "label": "味道有区别吗？",
+          "lines": [
+            "我还没尝过，只是觉得星星好看而已呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_053",
+      "title": "谁先说不行",
+      "category": "玩笑",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "咱俩玩个不能说好字的游戏怎么样？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_053_a",
+          "label": "好呀好呀",
+          "lines": [
+            "你刚才说两次了呀，这局还没开始呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_053_b",
+          "label": "你先开始",
+          "lines": [
+            "行啊，那我就从第一个词开始说吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_053_c",
+          "label": "换个游戏吧",
+          "lines": [
+            "行吧，那你想玩啥？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_054",
+      "title": "糖罐的小圈套",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你猜我这罐子里面还剩多少糖呢？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_054_a",
+          "label": "一颗也没了？",
+          "lines": [
+            "你猜得太准了，里面真的一个都没有。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_054_b",
+          "label": "至少有十颗",
+          "lines": [
+            "其实里面一颗都没有呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_054_c",
+          "label": "你先吃一颗吧",
+          "lines": [
+            "这可是个空罐子呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_055",
+      "title": "不借的毛毯",
+      "category": "玩笑",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "这个小毛毯今晚是我的专属啦。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_055_a",
+          "label": "就借一小会",
+          "lines": [
+            "不行，今晚我可不让它离开我。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_055_b",
+          "label": "我去拿另一条",
+          "lines": [
+            "那你就自己拿一条就好啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_055_c",
+          "label": "这么宝贝呀？",
+          "lines": [
+            "摸上去特别软乎，抱着它感觉就安心很多了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_056",
+      "title": "纸团投篮",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我的纸团怎么又弹出来了呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_056_a",
+          "label": "这球不算",
+          "lines": [
+            "这算不算？我还能再投一次吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_056_b",
+          "label": "再投一次",
+          "lines": [
+            "好吧，我再试试看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_056_c",
+          "label": "换我试试",
+          "lines": [
+            "行啊，你来投试试看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_057",
+      "title": "反方向的猜拳",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "要不咱玩个石头剪刀布，输的人反而赢？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_057_a",
+          "label": "我出石头",
+          "lines": [
+            "你这石头是故意的吧，还没出手呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_057_b",
+          "label": "平局呢？",
+          "lines": [
+            "那咱们再来一次吧！"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_057_c",
+          "label": "我怕弄混",
+          "lines": [
+            "那就按老规矩来吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_058",
+      "title": "别碰我的刘海",
+      "category": "玩笑",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "你可别碰我的刘海啊，它刚刚才到完美弧度呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_058_a",
+          "label": "就碰一下呢？",
+          "lines": [
+            "不行，这次绝对不许你动它。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_058_b",
+          "label": "只看不动",
+          "lines": [
+            "那你就站着欣赏我的成果吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_058_c",
+          "label": "给你打满分",
+          "lines": [
+            "就知道你会夸我，这弧度是不是超赞？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_059",
+      "title": "故意慢半拍",
+      "category": "玩笑",
+      "place": "湖边木栈道",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "要不我们来比比谁能慢一点？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_059_a",
+          "label": "我站着不动",
+          "lines": [
+            "那这不算数呀，你得动起来啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_059_b",
+          "label": "你一定会赢",
+          "lines": [
+            "别吹这么早嘛，夕阳一晃神，我可不一定能撑到最后。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_059_c",
+          "label": "我想快点回去",
+          "lines": [
+            "行吧，就这么走吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_060",
+      "title": "谁的画更圆",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我这圆是故意画得不匀称的嘛。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_060_a",
+          "label": "是颗土豆吧",
+          "lines": [
+            "才不是土豆，它是有灵魂的圆呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_060_b",
+          "label": "要不要用杯底？",
+          "lines": [
+            "不用了，我自己能用笔尖勾勒出更妙的弧线。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_060_c",
+          "label": "很有你的风格",
+          "lines": [
+            "哪里是风格，只是手抖了一下而已。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_061",
+      "title": "最后一张贴纸",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我这最后一张月牙贴纸，可真舍不得用掉呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_061_a",
+          "label": "贴在这里吧",
+          "lines": [
+            "我先留着看看它放在哪里好看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_061_b",
+          "label": "那你藏好",
+          "lines": [
+            "我就放在我口袋里揣着吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_061_c",
+          "label": "我用星星换",
+          "lines": [
+            "星星也不如这月牙来得有意思呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_r062",
+      "title": "不许替我拼",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "这块我自己能拼好，你别管了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r062_a",
+          "label": "我帮你放一块？",
+          "lines": [
+            "你别动了，我马上就能搞定的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r062_b",
+          "label": "那我在旁边看",
+          "lines": [
+            "你就在旁边看就行。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r062_c",
+          "label": "遇到困难怎么办",
+          "lines": [
+            "我换个角度再试看看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_063",
+      "title": "一笔画不完",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "哎呀，我画小鸟时笔尖不小心抬起来了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_063_a",
+          "label": "我没看见",
+          "lines": [
+            "笔尖真的就这么停在那儿了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_063_b",
+          "label": "重新画一只",
+          "lines": [
+            "行吧，我再画一次试试。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_063_c",
+          "label": "这只也很可爱",
+          "lines": [
+            "是吗，你觉得它可爱我就放心了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_064",
+      "title": "抢先占个角",
+      "category": "玩笑",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这块晒着太阳的圆地毯上，我先坐下了哦。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_064_a",
+          "label": "我也坐这里",
+          "lines": [
+            "过来这边坐，这里还挺暖和的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_064_b",
+          "label": "凭什么是最好？",
+          "lines": [
+            "因为我超喜欢这阳光晒在身上的感觉。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_064_c",
+          "label": "我要抢走它",
+          "lines": [
+            "想抢？你得先绕过我这块阳光呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_r065",
+      "title": "小小的胜负心",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "这一局牌我可真是稳赢了呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r065_a",
+          "label": "这次算你厉害",
+          "lines": [
+            "我就知道我的牌肯定不会出错的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r065_b",
+          "label": "再比一次",
+          "lines": [
+            "行啊，你敢再来一局试试？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r065_c",
+          "label": "到这儿吧",
+          "lines": [
+            "行，我把牌收起来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_r066",
+      "title": "只挑最脆的",
+      "category": "玩笑",
+      "place": "粉色房间矮桌旁",
+      "season": "不限",
+      "state": "早晨",
+      "style": "口语",
+      "lines": [
+        "我更喜欢那些烤得焦脆一点的饼干呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r066_a",
+          "label": "我喜欢软点的",
+          "lines": [
+            "软的吃起来就少了点嘎嘣脆的乐趣呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r066_b",
+          "label": "先给我挑一块",
+          "lines": [
+            "你更爱吃软的还是脆的呀？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r066_c",
+          "label": "这么喜欢呀？",
+          "lines": [
+            "咔嚓响的脆感才过瘾呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_r067",
+      "title": "背着手的秘密",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我这背后藏着什么，你猜得到吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_r067_a",
+          "label": "是不是空的？",
+          "lines": [
+            "你猜对了，我这里什么也没放呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r067_b",
+          "label": "一朵花吗？",
+          "lines": [
+            "哪有什么花，我这只有空气呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_r067_c",
+          "label": "给我点提示",
+          "lines": [
+            "它可轻了，你猜得到吗？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_068",
+      "title": "歪歪的纸帽",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "你觉得我这顶歪歪扭扭的纸帽好看吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_068_a",
+          "label": "我帮你扶正",
+          "lines": [
+            "别动呀，就这样歪着才够有范儿。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_068_b",
+          "label": "像个小船长",
+          "lines": [
+            "我的船舱已经准备好了，咱们启航去哪里呢？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_068_c",
+          "label": "我也要一顶",
+          "lines": [
+            "来，我教你怎么折，很简单哦。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_069",
+      "title": "从不吃最后一口",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我真是的，又在磨蹭这最后一口布丁了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_069_a",
+          "label": "不吃就给我",
+          "lines": [
+            "我还要呢，这口味道才刚刚好呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_069_b",
+          "label": "那就留一会儿",
+          "lines": [
+            "嗯，那就再慢慢品尝一下吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_069_c",
+          "label": "舍不得呀？",
+          "lines": [
+            "吃完了就真的没了呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_070",
+      "title": "闭着眼认颜色",
+      "category": "玩笑",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我赌你的纸片一定是那种亮眼的颜色呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_070_a",
+          "label": "那你猜呀",
+          "lines": [
+            "我猜它是灰色的吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_070_b",
+          "label": "你偷看了吧",
+          "lines": [
+            "我哪有偷看啊，纯粹是瞎猜而已呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_070_c",
+          "label": "我还没准备好",
+          "lines": [
+            "我闭着眼就等着你拿出来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_071",
+      "title": "不想当裁判",
+      "category": "玩笑",
+      "place": "粉色房间的地毯上",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我可不想只当裁判，我也要扔纸飞机呀！"
+      ],
+      "choices": [
+        {
+          "id": "ph3_071_a",
+          "label": "一起比吧",
+          "lines": [
+            "好啊，我可不服输的！"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_071_b",
+          "label": "谁来判输赢？",
+          "lines": [
+            "你来定标准，我们看哪个飞得更远呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_071_c",
+          "label": "我让你赢",
+          "lines": [
+            "可不能这么说，我要凭自己的本事赢才开心。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_072",
+      "title": "名字念反了",
+      "category": "玩笑",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你试过把我的名字倒过来念吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_072_a",
+          "label": "粉小？",
+          "lines": [
+            "对呀，就是这个感觉，你说得没错。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_072_b",
+          "label": "还是原来好听",
+          "lines": [
+            "那好吧，我还是喜欢我的名字呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_072_c",
+          "label": "以后这么叫你",
+          "lines": [
+            "你真要这么叫我呀？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_073",
+      "title": "软糖的颜色",
+      "category": "玩笑",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我就是喜欢先看颜色，味道什么的再说吧。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_073_a",
+          "label": "绿色什么味？",
+          "lines": [
+            "应该会是那种清爽的柠檬味吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_073_b",
+          "label": "我选红色的",
+          "lines": [
+            "那你的红色看起来就很甜呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_073_c",
+          "label": "我以为你选粉色",
+          "lines": [
+            "绿色看起来就特别亮眼呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_074",
+      "title": "挠痒的玩笑",
+      "category": "玩笑",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "要不要我用这根笔在你发梢上轻轻画个圈呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_074_a",
+          "label": "千万别碰我",
+          "lines": [
+            "好，我这就放下来。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_074_b",
+          "label": "我才不怕呢",
+          "lines": [
+            "真是大话呀，你可得让我瞧瞧你的底气。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_074_c",
+          "label": "拿去画画吧",
+          "lines": [
+            "嗯，我就拿它给你画点东西吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    },
+    {
+      "id": "ph3_075",
+      "title": "输给自己",
+      "category": "玩笑",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我这局棋，居然输给了我自己呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_075_a",
+          "label": "那你也赢啦",
+          "lines": [
+            "那可不完全是输呀，我可是研究了自己好几步呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_075_b",
+          "label": "我来陪你下",
+          "lines": [
+            "好呀，来试试看我的水平。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_075_c",
+          "label": "哪边赢了？",
+          "lines": [
+            "白棋可算拿下了呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Wink"
+      }
+    }
+  ]
+}

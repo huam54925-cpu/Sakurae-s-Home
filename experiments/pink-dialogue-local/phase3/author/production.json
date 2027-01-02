@@ -1,0 +1,100 @@
+{
+  "batches": [
+    {
+      "id": 1,
+      "theme": "屋里的小时光",
+      "scenes": 25,
+      "lines": 100,
+      "raw": 303,
+      "first": 37,
+      "retry": 17,
+      "pending": 9,
+      "removed": 0
+    },
+    {
+      "id": 2,
+      "theme": "沿湖散步",
+      "scenes": 25,
+      "lines": 100,
+      "raw": 270,
+      "first": 38,
+      "retry": 15,
+      "pending": 3,
+      "removed": 1
+    },
+    {
+      "id": 3,
+      "theme": "偏不告诉你",
+      "scenes": 25,
+      "lines": 100,
+      "raw": 375,
+      "first": 24,
+      "retry": 32,
+      "pending": 7,
+      "removed": 4
+    },
+    {
+      "id": 4,
+      "theme": "我们之间",
+      "scenes": 25,
+      "lines": 100,
+      "raw": 337,
+      "first": 39,
+      "retry": 21,
+      "pending": 8,
+      "removed": 2
+    },
+    {
+      "id": 5,
+      "theme": "夜里的想象",
+      "scenes": 25,
+      "lines": 100,
+      "raw": 359,
+      "first": 35,
+      "retry": 26,
+      "pending": 9,
+      "removed": 4
+    }
+  ],
+  "raw": {
+    "requests": 1644,
+    "seconds": 576.393,
+    "prompt_tokens": 705441,
+    "generated_tokens": 20407
+  },
+  "production_judges": {
+    "requests": 1264,
+    "seconds": 680.303,
+    "prompt_tokens": 500434,
+    "generated_tokens": 21714
+  },
+  "calibration": {
+    "requests": 615,
+    "seconds": 586.965,
+    "prompt_tokens": 256761,
+    "generated_tokens": 25961
+  },
+  "all_requests": {
+    "requests": 3523,
+    "seconds": 1843.661,
+    "prompt_tokens": 1462636,
+    "generated_tokens": 68082
+  },
+  "retry_draws": 450,
+  "retry_picks": 111,
+  "first": 173,
+  "other_initial": 216,
+  "vram_peak_mib": 3231,
+  "session_wall_s": 2007.752,
+  "total_observed_s": 2838.4,
+  "automatic": 464,
+  "pending": 36,
+  "review_lines": 76,
+  "revised_picks": 143,
+  "grades": {
+    "S": 496,
+    "A": 4
+  },
+  "scores_100": 402,
+  "diagnostic_flags": 114
+}

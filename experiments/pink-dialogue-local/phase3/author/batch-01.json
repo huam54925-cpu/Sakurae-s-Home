@@ -1,0 +1,1083 @@
+{
+  "format": "pink.scene-choices.v1",
+  "packId": "pink_gemma_phase3_01",
+  "name": "小粉·屋里的小时光",
+  "version": "0.1.0",
+  "scenes": [
+    {
+      "id": "ph3_001",
+      "title": "没画完的卷角",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看我这排小蜗牛，还差一个壳呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_001_a",
+          "label": "给它画个家",
+          "lines": [
+            "那就给它一个特别的蜗牛家吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_001_b",
+          "label": "我来补那个壳",
+          "lines": [
+            "不用啦，我自己能想个好看的来。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_001_c",
+          "label": "你等我时画的？",
+          "lines": [
+            "嗯，其实我就是有点兴致，趁着安静的时候画的。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_002",
+      "title": "起床的次序",
+      "category": "日常",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我得先好好伸个懒腰才肯挪下床呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_002_a",
+          "label": "我也伸一个",
+          "lines": [
+            "来吧，你也跟着我一起舒展一下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_002_b",
+          "label": "先起来嘛",
+          "lines": [
+            "我还没伸完呢，你催什么呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_002_c",
+          "label": "每天都这样？",
+          "lines": [
+            "没办法，这是我早上的小仪式呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_003",
+      "title": "铅笔的两头",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "你看我这双头笔，两边都能写呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_003_a",
+          "label": "换头就不用削了",
+          "lines": [
+            "那当然啦，省得我天天跑去削笔呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_003_b",
+          "label": "哪头好用？",
+          "lines": [
+            "我更喜欢用这个钝一点的来画这些细线。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_003_c",
+          "label": "借我画条线",
+          "lines": [
+            "拿着吧，记得两边都有尖哦。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_004",
+      "title": "靠垫晒过了",
+      "category": "日常",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这靠垫好暖和啊，我再抱着它一会儿行吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_004_a",
+          "label": "分我一点暖",
+          "lines": [
+            "来吧，你靠过来这边暖暖。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_004_b",
+          "label": "那我等会儿",
+          "lines": [
+            "等我抱完就让你摸摸它呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_004_c",
+          "label": "我拿别的去",
+          "lines": [
+            "好吧，那我就在这儿抱着它一会儿。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_005",
+      "title": "倒过来的画册",
+      "category": "日常",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我特意倒着看这本子，感觉山景都不一样了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_005_a",
+          "label": "山会掉下来吗？",
+          "lines": [
+            "那它可能只是在云雾里打了个盹呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_005_b",
+          "label": "正过来看看",
+          "lines": [
+            "不用转了，我还要看它倒着的样子呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_005_c",
+          "label": "教教我怎么看",
+          "lines": [
+            "来，你也试试这样翻过来看看呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_006",
+      "title": "给信纸挑颜色",
+      "category": "日常",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "这淡黄和紫的信纸，我到底该选哪一张呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_006_a",
+          "label": "我选淡黄的",
+          "lines": [
+            "嗯，淡黄确实很舒服，我也挺喜欢的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_006_b",
+          "label": "紫的比较像你",
+          "lines": [
+            "是吗，那我就选紫色的吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_006_c",
+          "label": "写给谁呀？",
+          "lines": [
+            "是写给未来的我的呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_007",
+      "title": "梳子旁的发圈",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我闲着的时候特别喜欢给这些发圈排队呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_007_a",
+          "label": "从浅到深吗？",
+          "lines": [
+            "是呀，我打算让它们像彩虹一样排在一起。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_007_b",
+          "label": "我打乱了哦",
+          "lines": [
+            "别动呀，我还没排好呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_007_c",
+          "label": "把粉的放前面",
+          "lines": [
+            "嗯，我还是更喜欢那条黄色的呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_008",
+      "title": "页边的小叉",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我总喜欢在看不懂的地方画个小叉。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_008_a",
+          "label": "要我讲讲吗？",
+          "lines": [
+            "算了，我想自己再琢磨琢磨看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_008_b",
+          "label": "好多看不懂的？",
+          "lines": [
+            "哪有那么多呀，就几个不明白的而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_008_c",
+          "label": "看懂就擦掉？",
+          "lines": [
+            "不擦掉，我想看看我下次会不会懂了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_009",
+      "title": "没有曲名的哼声",
+      "category": "日常",
+      "place": "粉色房间窗边",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我刚才哼的那些音，不算什么曲子啦。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_009_a",
+          "label": "继续呀",
+          "lines": [
+            "那我就再随便哼几声试试看。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_009_b",
+          "label": "叫什么名字？",
+          "lines": [
+            "哪有名字呀，随便哼的而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_009_c",
+          "label": "我给你打拍子",
+          "lines": [
+            "那就试试看，你给我打个节拍呗。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_010",
+      "title": "晚一点叠被子",
+      "category": "日常",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "这被子好像有点热，我先不叠了。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_010_a",
+          "label": "我来帮你叠",
+          "lines": [
+            "别动，我再让它凉快一下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_010_b",
+          "label": "那就晾一会",
+          "lines": [
+            "等会儿就够了，就让它透透气就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_010_c",
+          "label": "你是想偷懒吧",
+          "lines": [
+            "不全是懒，我只是想让它透透气。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_011",
+      "title": "细细的一圈皮",
+      "category": "日常",
+      "place": "卧室窗边小桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我正挑战把这橘皮完整地剥下来呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_011_a",
+          "label": "别分心哦",
+          "lines": [
+            "我可不敢分心呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_011_b",
+          "label": "断了也能吃",
+          "lines": [
+            "可不行，我一定要完整地剥出来。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_011_c",
+          "label": "分我一瓣",
+          "lines": [
+            "等我把这皮剥完了，给你一块好不好？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_012",
+      "title": "蓝墨水试色",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我涂的这蓝色块，还没完全干透呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_012_a",
+          "label": "我能摸摸吗？",
+          "lines": [
+            "你等一下，墨水还没完全干呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_012_b",
+          "label": "你喜欢深蓝？",
+          "lines": [
+            "我更喜欢那种带着一点点灰调的蓝呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_012_c",
+          "label": "我来扇扇风",
+          "lines": [
+            "你轻轻扇一下就好吗？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_013",
+      "title": "只剩一个结",
+      "category": "日常",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "这鞋带上的结怎么就这么不肯松开呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_013_a",
+          "label": "我来解吧",
+          "lines": [
+            "你别动，我再试一下就好。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_013_b",
+          "label": "剪掉多快啊",
+          "lines": [
+            "剪了就不好看啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_013_c",
+          "label": "慢慢来",
+          "lines": [
+            "嗯，我再试着捏一下那个最紧的地方。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_014",
+      "title": "挑一页当今天",
+      "category": "日常",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "你帮我随便翻一页图画书好吗？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_014_a",
+          "label": "我闭眼翻",
+          "lines": [
+            "嗯，那你随便翻吧，我看着呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_014_b",
+          "label": "想看什么？",
+          "lines": [
+            "随便看看那些有星星的图画就好啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_014_c",
+          "label": "今天你自己来",
+          "lines": [
+            "好吧，我先自己翻看看吧。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_015",
+      "title": "半杯水的规矩",
+      "category": "日常",
+      "place": "粉色房间小桌旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "我总是只给自己倒半杯水才觉得刚刚好呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_015_a",
+          "label": "怕洒出来吗？",
+          "lines": [
+            "嗯，就是怕弄洒了呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_015_b",
+          "label": "给你加满吧",
+          "lines": [
+            "不行，我就喜欢这个刚好能暖手的量。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_015_c",
+          "label": "我也有这习惯",
+          "lines": [
+            "真巧啊，我们好像都有这个习惯。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_016",
+      "title": "椅背上的小外套",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我把外套搭在这儿，不然明天找不到呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_016_a",
+          "label": "明早要出门？",
+          "lines": [
+            "嗯，只是习惯性地提前准备一下而已。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_016_b",
+          "label": "我给你挂起来",
+          "lines": [
+            "我自己搭着更方便拿。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_016_c",
+          "label": "还挺有条理",
+          "lines": [
+            "是啊，我总得为明天做点准备才放心呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_017",
+      "title": "两种橡皮",
+      "category": "日常",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我的新橡皮看起来好乖，我真舍不得把它弄圆呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_017_a",
+          "label": "旧的还好用？",
+          "lines": [
+            "圆了就不硌手了，拿在手里舒服多了。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_017_b",
+          "label": "借我新的",
+          "lines": [
+            "哎呀，这块新橡皮可不能随便给别人用啊。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_017_c",
+          "label": "我也喜欢新的",
+          "lines": [
+            "嗯，它确实很漂亮，比那个圆的好看多了。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_018",
+      "title": "慢吞吞的早饭",
+      "category": "日常",
+      "place": "粉色房间矮桌旁",
+      "season": "不限",
+      "state": "早晨",
+      "style": "口语",
+      "lines": [
+        "这块儿脆边我特意留着呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_018_a",
+          "label": "不喜欢吃边？",
+          "lines": [
+            "才不是不喜欢，我只是在等一个完美的时刻呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_018_b",
+          "label": "留给我的吗？",
+          "lines": [
+            "我只是想自己慢慢品尝一下味道呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_018_c",
+          "label": "我先吃边",
+          "lines": [
+            "你倒是直接，我这可是要慢慢品味的呀？"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_019",
+      "title": "绕着地毯走",
+      "category": "日常",
+      "place": "卧室圆地毯旁",
+      "season": "不限",
+      "state": "黄昏",
+      "style": "口语",
+      "lines": [
+        "我可要试着不踩到这圆地毯的边线呢。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_019_a",
+          "label": "我跟你走",
+          "lines": [
+            "那你就在我身后走就好啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_019_b",
+          "label": "绕了几圈？",
+          "lines": [
+            "我也不知道绕了多少圈啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_019_c",
+          "label": "歇一会儿吧",
+          "lines": [
+            "好吧，我就站着看看。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_020",
+      "title": "画笔的洗澡水",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我的洗笔水都变成浅绿色了呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_020_a",
+          "label": "像薄荷水",
+          "lines": [
+            "那可不是普通的薄荷绿啦。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_020_b",
+          "label": "这水该换啦",
+          "lines": [
+            "行，我这就把水倒掉。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_020_c",
+          "label": "画了什么？",
+          "lines": [
+            "是刚开始的嫩叶子呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_021",
+      "title": "被压扁的纸盒",
+      "category": "日常",
+      "place": "粉色房间的小桌前",
+      "season": "不限",
+      "state": "白天",
+      "style": "口语",
+      "lines": [
+        "我打算把这个空盒子改成个小书签呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_021_a",
+          "label": "剪成小鱼吧",
+          "lines": [
+            "小鱼听起来就特别可爱呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_021_b",
+          "label": "我来剪吧",
+          "lines": [
+            "不，我感觉我自己剪出来会更特别的。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_021_c",
+          "label": "送给我吗？",
+          "lines": [
+            "这第一枚，我想先自己留着呢。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_022",
+      "title": "耳边的滴答声",
+      "category": "日常",
+      "place": "粉色房间的书桌",
+      "season": "不限",
+      "state": "午后",
+      "style": "口语",
+      "lines": [
+        "我写字的时候，就特别喜欢听这小钟的滴答声。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_022_a",
+          "label": "嫌吵怎么办？",
+          "lines": [
+            "那我就把它挪到更远一点。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_022_b",
+          "label": "我也听一会",
+          "lines": [
+            "那就一起听着吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_022_c",
+          "label": "会跟着写快吗？",
+          "lines": [
+            "不一定，有时候就跟着那声音慢慢来。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_023",
+      "title": "一边高一边低",
+      "category": "日常",
+      "place": "粉色卧室镜前",
+      "season": "不限",
+      "state": "清晨",
+      "style": "口语",
+      "lines": [
+        "我的左右发结怎么不一样高呀？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_023_a",
+          "label": "要重新扎吗？",
+          "lines": [
+            "不用啦，就这么留着它吧。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_023_b",
+          "label": "挺俏皮的",
+          "lines": [
+            "你觉得这样好看吗？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_023_c",
+          "label": "我帮你调一下",
+          "lines": [
+            "别动，我喜欢它现在的样子。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_024",
+      "title": "留白的日历",
+      "category": "日常",
+      "place": "粉色房间的台灯旁",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "明天这块空白我可得好好留着，不能乱填呀。"
+      ],
+      "choices": [
+        {
+          "id": "ph3_024_a",
+          "label": "想睡到中午？",
+          "lines": [
+            "睡到中午也行呀？"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_024_b",
+          "label": "一起出去玩吧",
+          "lines": [
+            "明天再说吧，现在可不急着安排呢。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_024_c",
+          "label": "我也空出来",
+          "lines": [
+            "这样我们就都有个完全自由的明天了呀。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    },
+    {
+      "id": "ph3_025",
+      "title": "睡前的最后一页",
+      "category": "日常",
+      "place": "粉色卧室床边",
+      "season": "不限",
+      "state": "夜间",
+      "style": "口语",
+      "lines": [
+        "再看这一页，故事肯定更精彩一点吧？"
+      ],
+      "choices": [
+        {
+          "id": "ph3_025_a",
+          "label": "再看一页嘛",
+          "lines": [
+            "那就再看一页呀。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_025_b",
+          "label": "把书给我保管",
+          "lines": [
+            "不给，我看完这一页就放下。"
+          ],
+          "next": ""
+        },
+        {
+          "id": "ph3_025_c",
+          "label": "明天接着看",
+          "lines": [
+            "好吧，那我就先合上它啦。"
+          ],
+          "next": ""
+        }
+      ],
+      "presentation": {
+        "keepCurrentPose": true,
+        "action": "None",
+        "mood": "Smile"
+      }
+    }
+  ]
+}
